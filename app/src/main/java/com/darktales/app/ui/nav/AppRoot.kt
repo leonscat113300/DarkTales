@@ -1,0 +1,97 @@
+package com.darktales.app.ui.nav
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.DrawerValue
+import androidx.compose.material3.ModalDrawerSheet
+import androidx.compose.material3.ModalNavigationDrawer
+import androidx.compose.material3.rememberDrawerState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.darktales.app.ui.components.BottomNavBar
+import com.darktales.app.ui.components.DrawerContent
+import com.darktales.app.ui.screens.AboutScreen
+import com.darktales.app.ui.screens.CategoryScreen
+import com.darktales.app.ui.screens.FavoritesScreen
+import com.darktales.app.ui.screens.HistoryScreen
+import com.darktales.app.ui.screens.HomeScreen
+import com.darktales.app.ui.screens.SettingsScreen
+import com.darktales.app.ui.screens.StoryDetailScreen
+import kotlinx.coroutines.launch
+
+@Composable
+fun AppRoot(onExit: () -> Unit) {
+    var selected by remember { mutableStateOf("home") }
+    var openStoryId by remember { mutableStateOf<String?>(null) }
+    var openCategory by remember { mutableStateOf<String?>(null) }
+    val drawerState = rememberDrawerState(DrawerValue.Closed)
+    val scope = rememberCoroutineScope()
+
+    ModalNavigationDrawer(
+        drawerState = drawerState,
+        drawerContent = {
+            ModalDrawerSheet {
+                DrawerContent(
+                    onPopular = {
+                        scope.launch { drawerState.close() }
+                        openCategory = "crime"; selected = "category"
+                    },
+                    onHistory = { scope.launch { drawerState.close() }; selected = "history" },
+                    onAbout = { scope.launch { drawerState.close() }; selected = "about" },
+                    onExit = onExit
+                )
+            }
+        }
+    ) {
+        Scaffold(
+            containerColor = androidx.compose.ui.graphics.Color.Transparent,
+            bottomBar = {
+                if (openStoryId == null && selected != "about") {
+                    BottomNavBar(current = selected, onSelect = { selected = it })
+                }
+            }
+        ) { padding ->
+            Box(
+                Modifier
+                    .fillMaxSize()
+                    .padding(
+                        if (openStoryId == null) padding
+                        else PaddingValues(0.dp)
+                    )
+            ) {
+                val storyId = openStoryId
+                if (storyId != null) {
+                    StoryDetailScreen(
+                        storyId = storyId,
+                        onBack = { openStoryId = null }
+                    )
+                } else {
+                    when (selected) {
+                        "home" -> HomeScreen(
+                            onOpenStory = { openStoryId = it },
+                            onOpenCategory = { openCategory = it; selected = "category" }
+                        )
+                        "favorites" -> FavoritesScreen(onOpenStory = { openStoryId = it })
+                        "history" -> HistoryScreen(onOpenStory = { openStoryId = it })
+                        "settings" -> SettingsScreen()
+                        "about" -> AboutScreen()
+                        "category" -> CategoryScreen(
+                            catId = openCategory ?: "crime",
+                            onOpenStory = { openStoryId = it },
+                            onBack = { selected = "home" }
+                        )
+                    }
+                }
+            }
+        }
+    }
+}

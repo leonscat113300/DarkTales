@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about">درباره برنامه</string>
+    <string name="about_body">"داستانهای تاریک مجموعه‌ای از ۱۰۰۰ داستان ترسناکِ کامل در ده دسته‌بندی است؛ برای شب‌هایی که تاریکی، صدای خودش را دارد.
+
+در «قتل و جنایت»، روایت پرونده‌های تاریک جنایی؛ در «ارواح و اشباح» و «خانه‌های تسخیرشده»، تجربه‌های ثبت‌شده از آن‌سوی دیوارِ عادی؛ در «افسانه‌های محلی» و «آیین‌های مرموز»، ترس‌های کهن و مناسک فراموش‌شده؛ در «اشیای نفرین‌شده» و «جنگل‌های نفرین»، رازِ چیزهایی که نباید بیدار می‌ماندند؛ و در «موجودات ناشناخته»، «ترس دیجیتال» و «کابوس‌های بی‌پایان»، آوانگاردِ ترسِ امروز — از لاگِ سرورها تا راهروِ خواب‌ها.
+
+هر داستان به‌اندازه‌ی حدود ده صفحه‌ی A4 طول دارد و همه‌ی داستان‌ها به‌صورت کامل آفلاین درون برنامه قرار دارند. موسیقی مرموزِ پس‌زمینه، تاریخچه‌ی خواندن، علاقه‌مندی‌ها و تنظیمات شما نیز به‌صورت محلی ذخیره می‌شوند. این داستان‌ها تخیلی‌اند و باورهای گزارش‌شده‌ی عام نه؛ واقعیت‌های اثبات‌شده هم نیستند."</string>
+    <string name="about_screen_title">درباره برنامه</string>
+    <string name="about_text">"داستانهای تاریک
+نسخه ۱.۰.۱
+
+مجموعه‌ای از ۱۰۰۰ داستان ترسناکِ کامل در ده دسته‌بندی برای شب‌های تاریک؛ روایت‌هایی که در تاریکی زنده می‌شوند — همراه با موسیقی مرموزِ پس‌زمینه."</string>
+    <string name="about_version_note">نسخه ۱.۵.۰ — با بازنویسیِ کیفیتِ داستان‌ها</string>
+    <string name="all_stories">همه داستان‌ها</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_display_name">داستانهای تاریک</string>
+    <string name="app_name">داستانهای تاریک(ترسناک)</string>
+    <string name="app_subtitle">داستان‌های تاریک</string>
+    <string name="bookmark_add">ذخیره در علاقه‌مندی‌ها</string>
+    <string name="bookmark_saved">در علاقه‌مندی‌ها ذخیره شد</string>
+    <string name="cancel">انصراف</string>
+    <string name="cat_crime">قتل و جنایت</string>
+    <string name="cat_folk">افسانه‌های محلی</string>
+    <string name="cat_ghost">ارواح و اشباح</string>
+    <string name="cat_haunted">خانه‌های تسخیر شده</string>
+    <string name="cat_ritual">آیین‌های مرموز</string>
+    <string name="cat_doll">اشیای نفرین‌شده</string>
+    <string name="cat_forest">جنگل‌های نفرین</string>
+    <string name="cat_creature">موجودات ناشناخته</string>
+    <string name="cat_digital">ترس دیجیتال</string>
+    <string name="cat_dream">کابوس‌های بی‌پایان</string>
+    <string name="clear_confirm_title">تاریخچه‌ی خواندن پاک شود؟</string>
+    <string name="clear_history">پاک‌کردن تاریخچه</string>
+    <string name="clear_history_desc">همه‌ی داستان‌های خوانده‌شده حذف شوند</string>
+    <string name="clear_yes">پاک‌کن</string>
+    <string name="continue_reading">ادامه‌ی مطالعه</string>
+    <string name="default_error_message">Invalid input</string>
+    <string name="default_popup_window_title">Pop-Up Window</string>
+    <string name="drawer_about">درباره برنامه</string>
+    <string name="drawer_history">تاریخچه مطالعه</string>
+    <string name="drawer_popular">داستان‌های پرطرفدار</string>
+    <string name="drawer_tagline">روایت‌هایی از جهانِ دیگر</string>
+    <string name="exit_message">آیا مطمئن هستید که می‌خواهید از برنامه خارج شوید؟</string>
+    <string name="exit_no">خیر</string>
+    <string name="exit_title">خروج از برنامه</string>
+    <string name="exit_yes">بله، خروج</string>
+    <string name="favorites_empty">هنوز داستانی ذخیره نکرده‌اید</string>
+    <string name="favorites_empty_hint">با لمس آیکون نشانک، داستان‌های موردعلاقه‌تان را نگه دارید</string>
+    <string name="font_desc">برای متن داستان‌ها</string>
+    <string name="font_large">بزرگ</string>
+    <string name="font_medium">متوسط</string>
+    <string name="font_pref">اندازه‌ی فونت مطالعه</string>
+    <string name="font_small">کوچک</string>
+    <string name="hero1_subtitle">داستان‌هایی که در تاریکی زنده می‌شوند!</string>
+    <string name="hero1_title">"به دنیای تاریکی
+قدم بگذارید..."</string>
+    <string name="hero2_subtitle">صداهایی از عمق تاریکی، تو را صدا می‌زنند...</string>
+    <string name="hero2_title">جنگلِ نجواها</string>
+    <string name="hero3_subtitle">آنچه زیر خاک است، همیشه آرام نمی‌ماند...</string>
+    <string name="hero3_title">گورستانِ متروک</string>
+    <string name="history_cleared">تاریخچه پاک شد</string>
+    <string name="history_empty">هنوز داستانی نخوانده‌اید</string>
+    <string name="history_empty_hint">داستان‌هایی که می‌خوانید، اینجا نمایش داده می‌شوند</string>
+    <string name="in_progress">In progress</string>
+    <string name="indeterminate">Partially checked</string>
+    <string name="line_desc">فاصله‌ی بین خطوط متن داستان را تنظیم کنید</string>
+    <string name="line_medium">معمولی</string>
+    <string name="line_pref">فاصله‌ی خطوط</string>
+    <string name="line_tight">فشرده</string>
+    <string name="line_wide">باز</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="nav_favorites">علاقه‌مندی‌ها</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="no_results">داستانی یافت نشد</string>
+    <string name="no_results_hint">عبارت دیگری را امتحان کنید</string>
+    <string name="not_selected">Not selected</string>
+    <string name="notifications">اعلان‌ها</string>
+    <string name="notifications_desc">اطلاع از داستان‌های جدید</string>
+    <string name="off">Off</string>
+    <string name="ok">باشه</string>
+    <string name="on">On</string>
+    <string name="save_history_desc">داستان‌های خوانده‌شده در تاریخچه بمانند</string>
+    <string name="save_history_pref">ذخیره‌ی تاریخچه‌ی خواندن</string>
+    <string name="music_pref">موسیقی پس‌زمینه</string>
+    <string name="music_desc">موسیقی مرموزِ محیطی در طول برنامه پخش می‌شود</string>
+    <string name="search_hint">جستجوی داستان‌ها...</string>
+    <string name="search_results">نتایج جستجو</string>
+    <string name="section_categories">دسته‌بندی‌ها</string>
+    <string name="section_new">تازه‌ترین داستان‌ها</string>
+    <string name="section_popular">داستان‌های پرطرفدار</string>
+    <string name="selected">Selected</string>
+    <string name="story_count_format">%1$d داستان</string>
+    <string name="switch_role">Switch</string>
+    <string name="tab">Tab</string>
+    <string name="template_percent">%1$d percent.</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="theme_desc">تغییر فوری؛ انتخاب شما ذخیره می‌شود</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_pref">پوسته‌ی برنامه</string>
+    <string name="version_text">نسخه ۱.۵.۰</string>
+</resources>
