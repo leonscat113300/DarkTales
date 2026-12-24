@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about">About the app</string>
+    <string name="about_body">"Dark Tales is a collection of 1000 complete horror stories in ten categories, told as first-person true accounts from small towns across America, Britain, Germany, Japan, Russia and Mexico; for nights when the dark has a voice of its own.
+
+In \"Murder and Crime\" you follow dark case files; in \"Ghosts and Apparitions\" and \"Haunted Houses\", recorded experiences from beyond the ordinary wall; in \"Local Legends\" and \"Strange Rituals\", old fears and forgotten rites; in \"Cursed Objects\" and \"Cursed Forests\", the secret of things that should not have stayed awake; and in \"Unknown Creatures\", \"Digital Fear\" and \"Endless Nightmares\", today\'s vanguard of fear — from server logs to the corridors of sleep.
+
+Every story runs roughly ten A4 pages long and all stories live offline inside the app, in Persian and English. The mysterious background music, reading history, favorites and your settings are stored locally. These stories are fiction — neither reported folk belief nor proven fact."</string>
+    <string name="about_screen_title">About the app</string>
+    <string name="about_text">"Dark Tales
+Version 2.0.0
+
+A collection of 1000 complete horror stories in ten categories for dark nights; accounts that come alive in the dark — in Persian and English, with mysterious background music."</string>
+    <string name="about_version_note">Version 2.0.0 — rewritten true-account stories, real photos, bilingual interface</string>
+    <string name="all_stories">All stories</string>
+    <string name="app_display_name">Dark Tales</string>
+    <string name="app_name">Dark Tales (Horror)</string>
+    <string name="app_subtitle">Dark stories</string>
+    <string name="bookmark_add">Save to favorites</string>
+    <string name="bookmark_saved">Saved to favorites</string>
+    <string name="cancel">Cancel</string>
+    <string name="cat_crime">Murder and Crime</string>
+    <string name="cat_folk">Local Legends</string>
+    <string name="cat_ghost">Ghosts and Apparitions</string>
+    <string name="cat_haunted">Haunted Houses</string>
+    <string name="cat_ritual">Strange Rituals</string>
+    <string name="cat_doll">Cursed Objects</string>
+    <string name="cat_forest">Cursed Forests</string>
+    <string name="cat_creature">Unknown Creatures</string>
+    <string name="cat_digital">Digital Fear</string>
+    <string name="cat_dream">Endless Nightmares</string>
+    <string name="clear_confirm_title">Clear reading history?</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_desc">Remove all stories marked as read</string>
+    <string name="clear_yes">Clear</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="drawer_about">About the app</string>
+    <string name="drawer_history">Reading history</string>
+    <string name="drawer_popular">Popular stories</string>
+    <string name="drawer_tagline">Accounts from another world</string>
+    <string name="exit_message">Are you sure you want to leave the app?</string>
+    <string name="exit_no">No</string>
+    <string name="exit_title">Exit the app</string>
+    <string name="exit_yes">Yes, exit</string>
+    <string name="favorites_empty">You haven\'t saved any stories yet</string>
+    <string name="favorites_empty_hint">Tap the bookmark icon to keep the stories you love</string>
+    <string name="font_desc">For story text</string>
+    <string name="font_large">Large</string>
+    <string name="font_medium">Medium</string>
+    <string name="font_pref">Reading font size</string>
+    <string name="font_small">Small</string>
+    <string name="hero1_subtitle">Stories that live in the dark!</string>
+    <string name="hero1_title">"Step into the world
+of darkness..."</string>
+    <string name="hero2_subtitle">Voices from deep darkness are calling you...</string>
+    <string name="hero2_title">The Whispering Forest</string>
+    <string name="hero3_subtitle">What lies beneath the soil never stays quiet...</string>
+    <string name="hero3_title">The Abandoned Graveyard</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="history_empty">You haven\'t read any stories yet</string>
+    <string name="history_empty_hint">The stories you read will appear here</string>
+    <string name="language_desc">Interface and story language; the switch is instant</string>
+    <string name="language_en">English</string>
+    <string name="language_fa">فارسی</string>
+    <string name="hero_slide1_sub">Case files that open at night</string>
+    <string name="hero_slide2_sub">Of springs and legendary mountains</string>
+    <string name="hero_slide3_sub">Closed doors that must never open</string>
+    <string name="language_pref">Language</string>
+    <string name="line_desc">Adjust the spacing between story text lines</string>
+    <string name="line_medium">Normal</string>
+    <string name="line_pref">Line spacing</string>
+    <string name="line_tight">Tight</string>
+    <string name="line_wide">Wide</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="just_now">Just now</string>
+    <string name="minutes_ago">%1$d minutes ago</string>
+    <string name="hours_ago">%1$d hours ago</string>
+    <string name="days_ago">%1$d days ago</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_history">History</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="no_results">No stories found</string>
+    <string name="no_results_hint">Try another phrase</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_desc">Learn about new stories</string>
+    <string name="ok">OK</string>
+    <string name="save_history_desc">Keep read stories in history</string>
+    <string name="save_history_pref">Save reading history</string>
+    <string name="music_pref">Background music</string>
+    <string name="music_desc">Mysterious ambient music plays throughout the app</string>
+    <string name="search_hint">Search stories...</string>
+    <string name="search_results">Search results</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_new">Latest stories</string>
+    <string name="section_popular">Popular stories</string>
+    <string name="story_count_format">%1$d stories</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_desc">Instant switch; your choice is saved</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_pref">App theme</string>
+    <string name="version_text">Version 2.0.0</string>
+</resources>
