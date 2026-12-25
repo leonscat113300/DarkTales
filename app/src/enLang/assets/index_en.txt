@@ -1,0 +1,1000 @@
+story_crime_01|crime|The Case of the stopped wall clock|A true report-style story: Tessa Vernon, and nights when a dry knock like a bone joint came in the rhythm of a sentence.|1966
+story_crime_02|crime|The Written Statement of Arthur Blake|A written statement by Arthur Blake, late-night cafe owner, about the old green flashlight and the rule "nobody stays in the storage at night; no exceptions"; a case that wouldn't close.|2020
+story_crime_03|crime|Four Keys for Three Doors|A true report-style story: Louise Gardiner, and nights when the latch of a door opening came in the rhythm of a sentence.|1970
+story_crime_04|crime|The Midnight Transcript of Ashford|From an extra key to the sound of clicks from a switched-off phone; a night worker's first-hand report from the scrap storage yard; nobody in Ashford said it out loud.|1948
+story_crime_05|crime|A Page Dated Tomorrow|A true report-style story: Dimitri Volkov, and nights when clicks from a switched-off phone came in the rhythm of a sentence.|1972
+story_crime_06|crime|The Case of the numbered keys|From an extra key to the sound of a long breath fogging a closed window; a night worker's first-hand report from the old police station; nobody in Grayfield said it out loud.|1953
+story_crime_07|crime|The Written Statement of Bianca Moretti|The complete transcript of Bianca Moretti's notes; from the missing-file envelope to the peak at 3:13 AM; nothing cut.|1942
+story_crime_08|crime|The Hallway Longer Than the Building|The complete transcript of Nikolai Baranov's notes; from the numbered keys to the peak at 3:07 AM; nothing cut.|1931
+story_crime_09|crime|The Fourth Key of the old murder-case house|From the night register to a page dated tomorrow; this is Michael Trent's account from Millbrook; simple, documented, complete.|1974
+story_crime_10|crime|The Case of the night register|The complete transcript of Eleanor Price's notes; from the night register to the peak at 3:13 AM; nothing cut.|1902
+story_crime_11|crime|The Written Statement of Robert Kelsey|The complete transcript of Robert Kelsey's notes; from the old green flashlight to the peak at 2:40 AM; nothing cut.|1956
+story_crime_12|crime|The Night That Wasn't Registered|From the night register to a page dated tomorrow; this is Luca Ferretti's account from Grayfield; simple, documented, complete.|1905
+story_crime_13|crime|The Midnight Transcript of Grayfield|A documentary account by Fiona Campbell from the abandoned freight warehouse; from the first sign to the peak at 3:13 AM; everything the report never had is here in full.|1892
+story_crime_14|crime|The Written Statement of George Mallory|The case of the abandoned freight warehouse in Cedar Falls; the first-hand account of a village forest ranger who stayed three nights and came back; not entirely.|1921
+story_crime_15|crime|The Fourth Key of the scrap storage yard|From an extra key to the sound of a ship horn from a place with no sea; a night worker's first-hand report from the scrap storage yard; nobody in Cedar Falls said it out loud.|1919
+story_crime_16|crime|The Written Statement of Peter Winton|A true report-style story: Peter Winton, and nights when a long breath fogging a closed window came in the rhythm of a sentence.|2010
+story_crime_17|crime|The Written Statement of Diego Salazar|A true report-style story: Diego Salazar, and nights when a whisper below hearing came in the rhythm of a sentence.|1924
+story_crime_18|crime|The Midnight Transcript of Blackwater|The complete transcript of Abigail Turner's notes; from the numbered keys to the peak at 3:07 AM; nothing cut.|1957
+story_crime_19|crime|The Case That Closed Three Times|The case of the closed-down print shop in Cedar Falls; the first-hand account of a cold-case researcher who stayed three nights and came back; not entirely.|1975
+story_crime_20|crime|3:07 AM, My Report|It happened in Ashford, in the midsummer of 2008; Mateo Ortega wrote it three times; this is the third version.|1930
+story_crime_21|crime|The Midnight Transcript of Millbrook|A true report-style story: Daniel Croft, and nights when the latch of a door opening came in the rhythm of a sentence.|1946
+story_crime_22|crime|The Fourth Key of the abandoned freight warehouse|From the night register to a page dated tomorrow; this is Peter Winton's account from Wolf Creek; simple, documented, complete.|1934
+story_crime_23|crime|The Case of the unlabeled case envelope|A written statement by Peter Winton, old-book translator, about the unlabeled case envelope and the rule "don't open the door at the end of the hallway; whatever happens"; a case that wouldn't close.|1927
+story_crime_24|crime|1:50 AM, My Report|From the night register to a page dated tomorrow; this is Liam O'Connor's account from Wolf Creek; simple, documented, complete.|1946
+story_crime_25|crime|The Written Statement of Aaron Bishop|It happened in Millbrook, in the midsummer of 2016; Aaron Bishop wrote it three times; this is the third version.|1959
+story_crime_26|crime|The Written Statement of James Whitaker|A documentary account by James Whitaker from the scrap storage yard; from the first sign to the peak at 3:13 AM; everything the report never had is here in full.|1894
+story_crime_27|crime|The Fourth Key of the old hospital morgue|From an extra key to the sound of a dry knock like a bone joint; a night worker's first-hand report from the old hospital morgue; nobody in Blackwater said it out loud.|1982
+story_crime_28|crime|The Written Statement of Rebecca Sawyer|A true report-style story: Rebecca Sawyer, and nights when a ship horn from a place with no sea came in the rhythm of a sentence.|1953
+story_crime_29|crime|3:13 AM, My Report|A written statement by Kenji Nakamura, cold-case researcher, about the stopped wall clock and the rule "don't open the door at the end of the hallway; whatever happens"; a case that wouldn't close.|1967
+story_crime_30|crime|The Case of the old green flashlight|A true report-style story: Peter Winton, and nights when the sound of something dragged on the floor came in the rhythm of a sentence.|1931
+story_crime_31|crime|The Case of the missing-file envelope|The case of the scrap storage yard in Grayfield; the first-hand account of a magazine seller's sister who stayed three nights and came back; not entirely.|1953
+story_crime_32|crime|The Written Statement of Louise Gardiner|From the night register to a page dated tomorrow; this is Louise Gardiner's account from Millbrook; simple, documented, complete.|1940
+story_crime_33|crime|The Fourth Key of the old police station|It happened in Wolf Creek, in the midsummer of 2005; Anya Petrova wrote it three times; this is the third version.|2000
+story_crime_34|crime|4:05 AM, My Report|A documentary account by George Mallory from the abandoned freight warehouse; from the first sign to the peak at 4:05 AM; everything the report never had is here in full.|1977
+story_crime_35|crime|2:40 AM, My Report|A true report-style story: Hiroshi Tanaka, and nights when a long breath fogging a closed window came in the rhythm of a sentence.|1970
+story_crime_36|crime|The Written Statement of Margaret Holloway|From the night register to a page dated tomorrow; this is Margaret Holloway's account from Millbrook; simple, documented, complete.|1932
+story_crime_37|crime|The Written Statement of Greta Schuller|The case of the old police station in Millbrook; the first-hand account of a telephone company technician who stayed three nights and came back; not entirely.|1945
+story_crime_38|crime|The Written Statement of Carmen Iglesias|From an extra key to the sound of a dry knock like a bone joint; a night worker's first-hand report from the old police station; nobody in Blackwater said it out loud.|1931
+story_crime_39|crime|The Written Statement of Helen Marsh|It happened in Blackwater, in the early spring of 2011; Helen Marsh wrote it three times; this is the third version.|1961
+story_crime_40|crime|The Midnight Transcript of Cedar Falls|The complete transcript of Alistair Murray's notes; from the unlabeled case envelope to the peak at 4:05 AM; nothing cut.|1947
+story_crime_41|crime|The Midnight Transcript of Millbrook — 41|A true report-style story: Robert Kelsey, and nights when clicks from a switched-off phone came in the rhythm of a sentence.|2003
+story_crime_42|crime|The Written Statement of Abigail Turner|A documentary account by Abigail Turner from the old hospital morgue; from the first sign to the peak at 3:07 AM; everything the report never had is here in full.|1958
+story_crime_43|crime|The Written Statement of Daniel Croft|The complete transcript of Daniel Croft's notes; from the old green flashlight to the peak at 4:05 AM; nothing cut.|1989
+story_crime_44|crime|The Written Statement of Siobhan Byrne|From the night register to a page dated tomorrow; this is Siobhan Byrne's account from Millbrook; simple, documented, complete.|1970
+story_crime_45|crime|The Midnight Transcript of Grayfield — 45|The case of the old police station in Grayfield; the first-hand account of a the librarian's daughter who stayed three nights and came back; not entirely.|1948
+story_crime_46|crime|The Fourth Key of the closed-down print shop|From the night register to a page dated tomorrow; this is Jonathan Pike's account from Grayfield; simple, documented, complete.|1931
+story_crime_47|crime|The Written Statement of Henry Basker|The case of the old murder-case house in Ashford; the first-hand account of a medical device technician who stayed three nights and came back; not entirely.|2012
+story_crime_48|crime|The Written Statement of Alistair Murray|It happened in Grayfield, in the midsummer of 2008; Alistair Murray wrote it three times; this is the third version.|1924
+story_crime_49|crime|The Written Statement of Michael Trent|From an extra key to the sound of the sound of something dragged on the floor; a night worker's first-hand report from the old hospital morgue; nobody in Millbrook said it out loud.|1964
+story_crime_50|crime|The Written Statement of Otto Brandt|A true report-style story: Otto Brandt, and nights when the creak of wet wood came in the rhythm of a sentence.|1931
+story_crime_51|crime|The Midnight Transcript of Millbrook — 51|It happened in Millbrook, in the midsummer of 2008; James Whitaker wrote it three times; this is the third version.|1944
+story_crime_52|crime|The Midnight Transcript of Wolf Creek|The complete transcript of Helen Marsh's notes; from the stopped wall clock to the peak at 3:07 AM; nothing cut.|1926
+story_crime_53|crime|The Written Statement of Ingrid Sorensen|A true report-style story: Ingrid Sorensen, and nights when a long breath fogging a closed window came in the rhythm of a sentence.|1952
+story_crime_54|crime|The Midnight Transcript of Blackwater — 54|It happened in Blackwater, in the early spring of 2013; Otto Brandt wrote it three times; this is the third version.|1923
+story_crime_55|crime|The Written Statement of Naoko Ishida|From the night register to a page dated tomorrow; this is Naoko Ishida's account from Cedar Falls; simple, documented, complete.|1958
+story_crime_56|crime|The Written Statement of Dimitri Volkov|A documentary account by Dimitri Volkov from the old police station; from the first sign to the peak at 1:50 AM; everything the report never had is here in full.|1929
+story_crime_57|crime|The Written Statement of Hiroshi Tanaka|It happened in Millbrook, in the late autumn of 2008; Hiroshi Tanaka wrote it three times; this is the third version.|1958
+story_crime_58|crime|The Written Statement of Miles Harrow|It happened in Ashford, in the late autumn of 2016; Miles Harrow wrote it three times; this is the third version.|1947
+story_crime_59|crime|The Written Statement of Nathaniel Ward|From the night register to a page dated tomorrow; this is Nathaniel Ward's account from Ashford; simple, documented, complete.|1953
+story_crime_60|crime|The Midnight Transcript of Ashford — 60|A documentary account by Miles Harrow from the closed-down print shop; from the first sign to the peak at 2:40 AM; everything the report never had is here in full.|1970
+story_crime_61|crime|The Written Statement of Nora Ellison|From the night register to a page dated tomorrow; this is Nora Ellison's account from Millbrook; simple, documented, complete.|1884
+story_crime_62|crime|The Written Statement of Yuki Aoyama|A true report-style story: Yuki Aoyama, and nights when a ship horn from a place with no sea came in the rhythm of a sentence.|1936
+story_crime_63|crime|The Midnight Transcript of Millbrook — 63|The case of the closed-down print shop in Millbrook; the first-hand account of a the librarian's daughter who stayed three nights and came back; not entirely.|1971
+story_crime_64|crime|The Written Statement of Emily Carter|A true report-style story: Emily Carter, and nights when a dry knock like a bone joint came in the rhythm of a sentence.|1940
+story_crime_65|crime|The Midnight Transcript of Wolf Creek — 65|The case of the old hospital morgue in Wolf Creek; the first-hand account of a electrician who stayed three nights and came back; not entirely.|1966
+story_crime_66|crime|The Written Statement of Melanie Stark|A written statement by Melanie Stark, village forest ranger, about the unlabeled case envelope and the rule "nobody stays in the storage at night; no exceptions"; a case that wouldn't close.|1965
+story_crime_67|crime|The Written Statement of Julia Fenwick|A documentary account by Julia Fenwick from the old murder-case house; from the first sign to the peak at 1:50 AM; everything the report never had is here in full.|1950
+story_crime_68|crime|The Midnight Transcript of Wolf Creek — 68|A documentary account by Miles Harrow from the old murder-case house; from the first sign to the peak at 3:13 AM; everything the report never had is here in full.|1940
+story_crime_69|crime|The Written Statement of Thomas Reed|It happened in Millbrook, in the last autumn of 2021; Thomas Reed wrote it three times; this is the third version.|1937
+story_crime_70|crime|The Written Statement of Anya Petrova|The complete transcript of Anya Petrova's notes; from the unlabeled case envelope to the peak at 1:50 AM; nothing cut.|1977
+story_crime_71|crime|The Midnight Transcript of Wolf Creek — 71|It happened in Wolf Creek, in the early spring of 1999; Siobhan Byrne wrote it three times; this is the third version.|1943
+story_crime_72|crime|The Written Statement of Sarah Whitmore|A documentary account by Sarah Whitmore from the scrap storage yard; from the first sign to the peak at 2:40 AM; everything the report never had is here in full.|1947
+story_crime_73|crime|The Midnight Transcript of Cedar Falls — 73|A documentary account by Dimitri Volkov from the old police station; from the first sign to the peak at 2:40 AM; everything the report never had is here in full.|1950
+story_crime_74|crime|The Midnight Transcript of Grayfield — 74|The case of the scrap storage yard in Grayfield; the first-hand account of a cold-case researcher who stayed three nights and came back; not entirely.|1919
+story_crime_75|crime|The Midnight Transcript of Cedar Falls — 75|A true report-style story: Greta Schuller, and nights when a dry knock like a bone joint came in the rhythm of a sentence.|1946
+story_crime_76|crime|The Midnight Transcript of Grayfield — 76|The case of the closed-down print shop in Grayfield; the first-hand account of a auto mechanic who stayed three nights and came back; not entirely.|1943
+story_crime_77|crime|The Written Statement of Silas Grant|It happened in Millbrook, in the late autumn of 2008; Silas Grant wrote it three times; this is the third version.|1942
+story_crime_78|crime|The Midnight Transcript of Cedar Falls — 78|A true report-style story: Siobhan Byrne, and nights when the latch of a door opening came in the rhythm of a sentence.|1974
+story_crime_79|crime|The Written Statement of Sergei Malinov|A written statement by Sergei Malinov, night-shift nurse, about the numbered keys and the rule "return before 3:07 AM; or return half"; a case that wouldn't close.|1920
+story_crime_80|crime|The Written Statement of Vera Lindqvist|From an extra key to the sound of the sound of something dragged on the floor; a night worker's first-hand report from the abandoned freight warehouse; nobody in Blackwater said it out loud.|1946
+story_crime_81|crime|The Midnight Transcript of Grayfield — 81|From an extra key to the sound of the sound of something dragged on the floor; a night worker's first-hand report from the closed-down print shop; nobody in Grayfield said it out loud.|1942
+story_crime_82|crime|The Written Statement of Clara Sutton|The complete transcript of Clara Sutton's notes; from the missing-file envelope to the peak at 2:40 AM; nothing cut.|1962
+story_crime_83|crime|The Midnight Transcript of Blackwater — 83|From the night register to a page dated tomorrow; this is Sergei Malinov's account from Blackwater; simple, documented, complete.|1926
+story_crime_84|crime|The Midnight Transcript of Cedar Falls — 84|A written statement by Silas Grant, village forest ranger, about the stopped wall clock and the rule "nobody stays in the storage at night; no exceptions"; a case that wouldn't close.|1968
+story_crime_85|crime|The Written Statement of Lars Andersen|The case of the old hospital morgue in Blackwater; the first-hand account of a old-book translator who stayed three nights and came back; not entirely.|1972
+story_crime_86|crime|The Written Statement of Alice Pemberton|A documentary account by Alice Pemberton from the scrap storage yard; from the first sign to the peak at 3:13 AM; everything the report never had is here in full.|1972
+story_crime_87|crime|The Midnight Transcript of Ashford — 87|From the night register to a page dated tomorrow; this is Lars Andersen's account from Ashford; simple, documented, complete.|1928
+story_crime_88|crime|The Midnight Transcript of Blackwater — 88|A written statement by Silas Grant, electrician, about the stopped wall clock and the rule "return before 2:40 AM; or return half"; a case that wouldn't close.|1955
+story_crime_89|crime|The Written Statement of Grace Ashford|A documentary account by Grace Ashford from the old police station; from the first sign to the peak at 2:40 AM; everything the report never had is here in full.|1991
+story_crime_90|crime|The Midnight Transcript of Grayfield — 90|From an extra key to the sound of the latch of a door opening; a night worker's first-hand report from the abandoned freight warehouse; nobody in Grayfield said it out loud.|1913
+story_crime_91|crime|The Midnight Transcript of Blackwater — 91|A true report-style story: Siobhan Byrne, and nights when the sound of something dragged on the floor came in the rhythm of a sentence.|2037
+story_crime_92|crime|The Written Statement of Katya Orlova|From the night register to a page dated tomorrow; this is Katya Orlova's account from Blackwater; simple, documented, complete.|1987
+story_crime_93|crime|The Midnight Transcript of Blackwater — 93|A documentary account by Nathaniel Ward from the old police station; from the first sign to the peak at 4:05 AM; everything the report never had is here in full.|1978
+story_crime_94|crime|The Midnight Transcript of Millbrook — 94|The complete transcript of Bianca Moretti's notes; from the night register to the peak at 4:05 AM; nothing cut.|1910
+story_crime_95|crime|The Midnight Transcript of Millbrook — 95|A documentary account by Miles Harrow from the old police station; from the first sign to the peak at 4:05 AM; everything the report never had is here in full.|1959
+story_crime_96|crime|The Midnight Transcript of Millbrook — 96|A documentary account by Abigail Turner from the abandoned freight warehouse; from the first sign to the peak at 4:05 AM; everything the report never had is here in full.|1923
+story_crime_97|crime|The Midnight Transcript of Cedar Falls — 97|From the night register to a page dated tomorrow; this is Michael Trent's account from Cedar Falls; simple, documented, complete.|1933
+story_crime_98|crime|The Midnight Transcript of Ashford — 98|A true report-style story: Aaron Bishop, and nights when the sound of something dragged on the floor came in the rhythm of a sentence.|1936
+story_crime_99|crime|The Written Statement of Walter Hodge|From the night register to a page dated tomorrow; this is Walter Hodge's account from Grayfield; simple, documented, complete.|1969
+story_crime_100|crime|The Written Statement of Douglas Kerr|A written statement by Douglas Kerr, local reporter, about the numbered keys and the rule "if you hear a missing person's name, don't answer with your own"; a case that wouldn't close.|1976
+story_ghost_01|ghost|The Victorian House of Maple Hollow|From the sound of a rhythmless lullaby to fog on the outside of the glass; a first-hand report from the closed seaside guesthouse; a house with a standing guest.|2038
+story_ghost_02|ghost|Three Owners, One Guest|A house with three owners and one guest; this is the account of a schoolteacher who stayed a year.|2021
+story_ghost_03|ghost|Fog on the Outside of the Glass|It happened in Dunmore, in the midsummer of 2011; Nathaniel Ward wrote it three times; this is the third version.|1996
+story_ghost_04|ghost|Ethan Cross and the Hallway Mirror|From the warm key to the hallway mirror; this is Ethan Cross's account from Harbor's End; without drama.|2007
+story_ghost_05|ghost|The Always-Warm Key|A house with three owners and one guest; this is the account of a night guard who stayed a year.|1944
+story_ghost_06|ghost|The Seventh Step of my grandfather's house on Ninth Lane|A true report-style story: Louise Gardiner, and nights when a dry cough from upstairs knew the rhythm of sentences.|2000
+story_ghost_07|ghost|The White Woman at the Window|A statement by Sergei Malinov about the key without a door and the rule "don't turn off the hallway light before 2:20 AM"; a guest whose leaving was never registered.|2021
+story_ghost_08|ghost|Silas Grant and the Hallway Mirror|The complete account of Silas Grant; from the girl on the poster to the peak at 3:04 AM; simple and documented.|2004
+story_ghost_09|ghost|The Victorian House of Dunmore|A house with three owners and one guest; this is the account of a city hall clerk who stayed a year.|2068
+story_ghost_10|ghost|The Victorian House of Pinewatch|From the sound of wordless humming to fog on the outside of the glass; a first-hand report from the Victorian house on Second Street; a house with a standing guest.|2011
+story_ghost_11|ghost|The Night Guest of the fourth-floor flat on Short Lane|From the warm key to the hallway mirror; this is Naoko Ishida's account from Maple Hollow; without drama.|2015
+story_ghost_12|ghost|The Night Guest of the wooden house by the rail line|A statement by Diego Salazar about the old powerless radio and the rule "don't close the curtains at night; leave them open"; a guest whose leaving was never registered.|1994
+story_ghost_13|ghost|The Seventh Step of the wooden house by the rail line|The account of Yuki Aoyama, electrician, from the wooden house by the rail line in Maple Hollow; from half-open curtains to the peak at 4:44 AM; nothing left out.|2054
+story_ghost_14|ghost|The Door Upstairs|The account of Nathan Caldwell, magazine seller's sister, from the fourth-floor flat on Short Lane in Old Sutter; from half-open curtains to the peak at 3:33 AM; nothing left out.|2058
+story_ghost_15|ghost|Fiona Campbell and the Hallway Mirror|The complete account of Fiona Campbell; from the key without a door to the peak at 1:11 AM; simple and documented.|1985
+story_ghost_16|ghost|The Voice That Repeated My Answer|A house with three owners and one guest; this is the account of a cold-case researcher who stayed a year.|1993
+story_ghost_17|ghost|Alice Pemberton and the Hallway Mirror|A house with three owners and one guest; this is the account of a cold-case researcher who stayed a year.|2059
+story_ghost_18|ghost|The Seventh Step of the fourth-floor flat on Short Lane|The complete account of Alistair Murray; from the girl on the poster to the peak at 2:20 AM; simple and documented.|1989
+story_ghost_19|ghost|The Night Guest of the old villa across the bridge|The complete account of Bianca Moretti; from the girl on the poster to the peak at 2:20 AM; simple and documented.|2033
+story_ghost_20|ghost|Beatrice Lane and the Hallway Mirror|The account of Beatrice Lane, magazine seller's sister, from the wooden house by the rail line in Ridgeway; from half-open curtains to the peak at 4:44 AM; nothing left out.|2122
+story_ghost_21|ghost|The Night Guest of the Victorian house on Second Street|From the sound of a rhythmless lullaby to fog on the outside of the glass; a first-hand report from the Victorian house on Second Street; a house with a standing guest.|2081
+story_ghost_22|ghost|The Victorian House of Ridgeway|The account of Alice Pemberton, local reporter, from the wooden house by the rail line in Ridgeway; from half-open curtains to the peak at 1:11 AM; nothing left out.|2051
+story_ghost_23|ghost|Bianca Moretti and the Hallway Mirror|The account of Bianca Moretti, village forest ranger, from the fourth-floor flat on Short Lane in Old Sutter; from half-open curtains to the peak at 1:11 AM; nothing left out.|2052
+story_ghost_24|ghost|The Victorian House of Harbor's End|The account of Alice Pemberton, telephone company technician, from the fourth-floor flat on Short Lane in Harbor's End; from half-open curtains to the peak at 3:33 AM; nothing left out.|2052
+story_ghost_25|ghost|Daniel Croft and the Hallway Mirror|The account of Daniel Croft, medical device technician, from the fourth-floor flat on Short Lane in Harbor's End; from half-open curtains to the peak at 2:20 AM; nothing left out.|2076
+story_ghost_26|ghost|Sergei Malinov and the Hallway Mirror|From the warm key to the hallway mirror; this is Sergei Malinov's account from Harbor's End; without drama.|2051
+story_ghost_27|ghost|The Night Guest of the closed seaside guesthouse|A statement by George Mallory about the old powerless radio and the rule "don't face the mirrors toward each other"; a guest whose leaving was never registered.|1968
+story_ghost_28|ghost|The Victorian House of Old Sutter|It happened in Old Sutter, in the first winter of 2018; Peter Winton wrote it three times; this is the third version.|2028
+story_ghost_29|ghost|Julia Fenwick and the Hallway Mirror|From the warm key to the hallway mirror; this is Julia Fenwick's account from Harbor's End; without drama.|1983
+story_ghost_30|ghost|Mateo Ortega and the Hallway Mirror|From the warm key to the hallway mirror; this is Mateo Ortega's account from Old Sutter; without drama.|2045
+story_ghost_31|ghost|George Mallory and the Hallway Mirror|A house with three owners and one guest; this is the account of a telephone company technician who stayed a year.|2064
+story_ghost_32|ghost|The Seventh Step of the closed seaside guesthouse|The complete account of Beatrice Lane; from the hallway mirror to the peak at 1:11 AM; simple and documented.|2036
+story_ghost_33|ghost|Kenji Nakamura and the Hallway Mirror|From the warm key to the hallway mirror; this is Kenji Nakamura's account from Harbor's End; without drama.|2047
+story_ghost_34|ghost|Greta Schuller and the Hallway Mirror|A true report-style story: Greta Schuller, and nights when a dry cough from upstairs knew the rhythm of sentences.|2047
+story_ghost_35|ghost|The Victorian House of Harbor's End — 35|From the warm key to the hallway mirror; this is Greta Schuller's account from Harbor's End; without drama.|2018
+story_ghost_36|ghost|Rebecca Sawyer and the Hallway Mirror|A statement by Rebecca Sawyer about the old powerless radio and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|2059
+story_ghost_37|ghost|The Seventh Step of the Victorian house on Second Street|A true report-style story: Silas Grant, and nights when a long breath fogging the window knew the rhythm of sentences.|2030
+story_ghost_38|ghost|Nikolai Baranov and the Hallway Mirror|It happened in Maple Hollow, in the first winter of 2013; Nikolai Baranov wrote it three times; this is the third version.|2032
+story_ghost_39|ghost|Nathaniel Ward and the Hallway Mirror|The account of Nathaniel Ward, old-book translator, from the fourth-floor flat on Short Lane in Pinewatch; from half-open curtains to the peak at 3:04 AM; nothing left out.|2069
+story_ghost_40|ghost|Anya Petrova and the Hallway Mirror|A house with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2019
+story_ghost_41|ghost|Liam O'Connor and the Hallway Mirror|From the warm key to the hallway mirror; this is Liam O'Connor's account from Old Sutter; without drama.|2059
+story_ghost_42|ghost|Yuki Aoyama and the Hallway Mirror|The complete account of Yuki Aoyama; from the hallway mirror to the peak at 2:20 AM; simple and documented.|2078
+story_ghost_43|ghost|Douglas Kerr and the Hallway Mirror|It happened in Harbor's End, in the late autumn of 2013; Douglas Kerr wrote it three times; this is the third version.|2026
+story_ghost_44|ghost|Abigail Turner and the Hallway Mirror|A true report-style story: Abigail Turner, and nights when the slow clink of cups knew the rhythm of sentences.|2052
+story_ghost_45|ghost|Walter Hodge and the Hallway Mirror|A statement by Walter Hodge about the key without a door and the rule "don't face the mirrors toward each other"; a guest whose leaving was never registered.|2010
+story_ghost_46|ghost|Jonathan Pike and the Hallway Mirror|The complete account of Jonathan Pike; from the key without a door to the peak at 2:20 AM; simple and documented.|2027
+story_ghost_47|ghost|Imogen Fletcher and the Hallway Mirror|It happened in Maple Hollow, in the last autumn of 2021; Imogen Fletcher wrote it three times; this is the third version.|2036
+story_ghost_48|ghost|Eleanor Price and the Hallway Mirror|From the warm key to the hallway mirror; this is Eleanor Price's account from Pinewatch; without drama.|2067
+story_ghost_49|ghost|The Night Guest of my grandfather's house on Ninth Lane|It happened in Dunmore, in the midsummer of 2018; Thomas Reed wrote it three times; this is the third version.|2017
+story_ghost_50|ghost|Hiroshi Tanaka and the Hallway Mirror|A true report-style story: Hiroshi Tanaka, and nights when a broom on the floorboards knew the rhythm of sentences.|2020
+story_ghost_51|ghost|Siobhan Byrne and the Hallway Mirror|A true report-style story: Siobhan Byrne, and nights when a rhythmless lullaby knew the rhythm of sentences.|1999
+story_ghost_52|ghost|The Seventh Step of the old villa across the bridge|A statement by Abigail Turner about the hallway mirror and the rule "don't turn off the hallway light before 3:04 AM"; a guest whose leaving was never registered.|2039
+story_ghost_53|ghost|Alistair Murray and the Hallway Mirror|The account of Alistair Murray, schoolteacher, from the fourth-floor flat on Short Lane in Old Sutter; from half-open curtains to the peak at 3:33 AM; nothing left out.|2045
+story_ghost_54|ghost|Henry Basker and the Hallway Mirror|A house with three owners and one guest; this is the account of a archive clerk who stayed a year.|2105
+story_ghost_55|ghost|Vera Lindqvist and the Hallway Mirror|The account of Vera Lindqvist, old-book translator, from my grandfather's house on Ninth Lane in Dunmore; from half-open curtains to the peak at 2:20 AM; nothing left out.|2022
+story_ghost_56|ghost|Diego Salazar and the Hallway Mirror|A house with three owners and one guest; this is the account of a electrician who stayed a year.|2060
+story_ghost_57|ghost|Otto Brandt and the Hallway Mirror|The account of Otto Brandt, cold-case researcher, from the Victorian house on Second Street in Ridgeway; from half-open curtains to the peak at 2:20 AM; nothing left out.|2012
+story_ghost_58|ghost|The Victorian House of Old Sutter — 58|From the sound of a dry cough from upstairs to fog on the outside of the glass; a first-hand report from the closed seaside guesthouse; a house with a standing guest.|2055
+story_ghost_59|ghost|The Victorian House of Pinewatch — 59|From the warm key to the hallway mirror; this is Sergei Malinov's account from Pinewatch; without drama.|2070
+story_ghost_60|ghost|The Victorian House of Pinewatch — 60|A true report-style story: Beatrice Lane, and nights when a long breath fogging the window knew the rhythm of sentences.|2093
+story_ghost_61|ghost|The Victorian House of Pinewatch — 61|The complete account of Walter Hodge; from the girl on the poster to the peak at 2:20 AM; simple and documented.|1972
+story_ghost_62|ghost|The Victorian House of Dunmore — 62|A true report-style story: Anya Petrova, and nights when a dry cough from upstairs knew the rhythm of sentences.|2028
+story_ghost_63|ghost|Aaron Bishop and the Hallway Mirror|A true report-style story: Aaron Bishop, and nights when wordless humming knew the rhythm of sentences.|2009
+story_ghost_64|ghost|Nora Ellison and the Hallway Mirror|The account of Nora Ellison, household goods seller, from the wooden house by the rail line in Dunmore; from half-open curtains to the peak at 4:44 AM; nothing left out.|2044
+story_ghost_65|ghost|Louise Gardiner and the Hallway Mirror|It happened in Old Sutter, in the first winter of 2008; Louise Gardiner wrote it three times; this is the third version.|2047
+story_ghost_66|ghost|The Victorian House of Maple Hollow — 66|From the warm key to the hallway mirror; this is Hiroshi Tanaka's account from Maple Hollow; without drama.|2076
+story_ghost_67|ghost|The Victorian House of Maple Hollow — 67|The account of Vera Lindqvist, late-night cafe owner, from the fourth-floor flat on Short Lane in Maple Hollow; from half-open curtains to the peak at 3:04 AM; nothing left out.|2055
+story_ghost_68|ghost|Lars Andersen and the Hallway Mirror|A true report-style story: Lars Andersen, and nights when a rhythmless lullaby knew the rhythm of sentences.|2004
+story_ghost_69|ghost|The Victorian House of Maple Hollow — 69|The complete account of Imogen Fletcher; from the always-full teacup to the peak at 1:11 AM; simple and documented.|2024
+story_ghost_70|ghost|The Victorian House of Ridgeway — 70|A house with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2055
+story_ghost_71|ghost|Margaret Holloway and the Hallway Mirror|From the warm key to the hallway mirror; this is Margaret Holloway's account from Ridgeway; without drama.|2031
+story_ghost_72|ghost|The Victorian House of Dunmore — 72|From the warm key to the hallway mirror; this is Margaret Holloway's account from Dunmore; without drama.|1972
+story_ghost_73|ghost|Michael Trent and the Hallway Mirror|The account of Michael Trent, electrician, from my grandfather's house on Ninth Lane in Harbor's End; from half-open curtains to the peak at 1:11 AM; nothing left out.|2004
+story_ghost_74|ghost|The Victorian House of Maple Hollow — 74|A statement by Silas Grant about the old powerless radio and the rule "don't close the curtains at night; leave them open"; a guest whose leaving was never registered.|2037
+story_ghost_75|ghost|Grace Ashford and the Hallway Mirror|A statement by Grace Ashford about the cold box under the stairs and the rule "don't face the mirrors toward each other"; a guest whose leaving was never registered.|2088
+story_ghost_76|ghost|The Victorian House of Dunmore — 76|From the warm key to the hallway mirror; this is Silas Grant's account from Dunmore; without drama.|2026
+story_ghost_77|ghost|Tessa Vernon and the Hallway Mirror|From the sound of a dry cough from upstairs to fog on the outside of the glass; a first-hand report from the wooden house by the rail line; a house with a standing guest.|1980
+story_ghost_78|ghost|The Victorian House of Old Sutter — 78|From the sound of a long breath fogging the window to fog on the outside of the glass; a first-hand report from the closed seaside guesthouse; a house with a standing guest.|2051
+story_ghost_79|ghost|The Victorian House of Pinewatch — 79|A statement by Fiona Campbell about the key without a door and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|2044
+story_ghost_80|ghost|The Victorian House of Old Sutter — 80|The complete account of Nikolai Baranov; from the key without a door to the peak at 1:11 AM; simple and documented.|2029
+story_ghost_81|ghost|The Victorian House of Dunmore — 81|The complete account of Imogen Fletcher; from the always-full teacup to the peak at 2:20 AM; simple and documented.|2004
+story_ghost_82|ghost|The Victorian House of Pinewatch — 82|From the sound of the latch of the house key to fog on the outside of the glass; a first-hand report from the wooden house by the rail line; a house with a standing guest.|2044
+story_ghost_83|ghost|The Victorian House of Ridgeway — 83|The complete account of Daniel Croft; from the cold box under the stairs to the peak at 1:11 AM; simple and documented.|2030
+story_ghost_84|ghost|The Victorian House of Old Sutter — 84|The complete account of Anya Petrova; from the girl on the poster to the peak at 3:04 AM; simple and documented.|2024
+story_ghost_85|ghost|The Victorian House of Dunmore — 85|A true report-style story: Otto Brandt, and nights when a piano nobody played knew the rhythm of sentences.|2047
+story_ghost_86|ghost|The Victorian House of Ridgeway — 86|A true report-style story: Otto Brandt, and nights when a piano nobody played knew the rhythm of sentences.|2084
+story_ghost_87|ghost|Sarah Whitmore and the Hallway Mirror|A statement by Sarah Whitmore about the always-full teacup and the rule "don't turn off the hallway light before 3:33 AM"; a guest whose leaving was never registered.|1973
+story_ghost_88|ghost|The Victorian House of Pinewatch — 88|The complete account of Lars Andersen; from the always-full teacup to the peak at 4:44 AM; simple and documented.|1996
+story_ghost_89|ghost|Melanie Stark and the Hallway Mirror|A statement by Melanie Stark about the key without a door and the rule "don't turn off the hallway light before 3:04 AM"; a guest whose leaving was never registered.|2082
+story_ghost_90|ghost|The Victorian House of Dunmore — 90|A statement by Jonathan Pike about the old powerless radio and the rule "don't turn off the hallway light before 3:04 AM"; a guest whose leaving was never registered.|2023
+story_ghost_91|ghost|The Victorian House of Harbor's End — 91|A house with three owners and one guest; this is the account of a the librarian's daughter who stayed a year.|2061
+story_ghost_92|ghost|The Victorian House of Dunmore — 92|A house with three owners and one guest; this is the account of a biology student who stayed a year.|2060
+story_ghost_93|ghost|The Victorian House of Maple Hollow — 93|It happened in Maple Hollow, in the last autumn of 2005; Walter Hodge wrote it three times; this is the third version.|2021
+story_ghost_94|ghost|The Victorian House of Old Sutter — 94|From the warm key to the hallway mirror; this is Yuki Aoyama's account from Old Sutter; without drama.|1987
+story_ghost_95|ghost|The Victorian House of Ridgeway — 95|A house with three owners and one guest; this is the account of a auto mechanic who stayed a year.|2022
+story_ghost_96|ghost|The Victorian House of Dunmore — 96|The account of Eleanor Price, night guard, from the fourth-floor flat on Short Lane in Dunmore; from half-open curtains to the peak at 3:04 AM; nothing left out.|2012
+story_ghost_97|ghost|The Victorian House of Dunmore — 97|From the warm key to the hallway mirror; this is Fiona Campbell's account from Dunmore; without drama.|2039
+story_ghost_98|ghost|Callum Rhodes and the Hallway Mirror|From the sound of the latch of the house key to fog on the outside of the glass; a first-hand report from the old villa across the bridge; a house with a standing guest.|2087
+story_ghost_99|ghost|The Victorian House of Pinewatch — 99|From the sound of a rhythmless lullaby to fog on the outside of the glass; a first-hand report from the fourth-floor flat on Short Lane; a house with a standing guest.|2049
+story_ghost_100|ghost|Miles Harrow and the Hallway Mirror|From the warm key to the hallway mirror; this is Miles Harrow's account from Pinewatch; without drama.|1998
+story_folk_01|folk|The Rule of "Don't Look at the Well"|A statement by Fiona Campbell about the square well chain and the rule "if you hear the cowbell, stay home until morning"; a contract renewed every ten years.|1970
+story_folk_02|folk|Ten Fewer Apples a Year|The complete account of Lars Andersen; from the keeper's apple basket to the peak at 5 AM; simple and documented.|1997
+story_folk_03|folk|The Well on the Square of Fernvale|From the leaf circle to the tall man of the road; this is Siobhan Byrne's account from Fernvale; without drama.|1986
+story_folk_04|folk|The Hundred-Year Contract|The account of Sergei Malinov, city hall clerk, from the stone well on the square in Fernvale; from the growing chain to the peak at 5 AM; nothing left out.|2052
+story_folk_05|folk|The Door Behind the Church|The complete account of George Mallory; from the key without a door to the peak at 3 AM; simple and documented.|2024
+story_folk_06|folk|The Voice Under the Soil|It happened in Stonebrook, in the last autumn of 1999; Louise Gardiner wrote it three times; this is the third version.|1994
+story_folk_07|folk|The Stone Circle of Briar Glen|From the leaf circle to the tall man of the road; this is Kenji Nakamura's account from Briar Glen; without drama.|2061
+story_folk_08|folk|The Stone Circle of Cider Mill|A true report-style story: Henry Basker, and nights when leaves rustling on stone came from under the soil.|2036
+story_folk_09|folk|Rebecca Sawyer and the Narrow Lane|It happened in Fernvale, in the late autumn of 2003; Rebecca Sawyer wrote it three times; this is the third version.|2002
+story_folk_10|folk|The Tall Man of the Farm Road|It happened in Marlbrook, in the late autumn of 2008; Grace Ashford wrote it three times; this is the third version.|1978
+story_folk_11|folk|The Chain That Grew Longer|The account of Katya Orlova, city hall clerk, from the stone well on the square in Fernvale; from the growing chain to the peak at 3 AM; nothing left out.|2053
+story_folk_12|folk|The Stone Circle of Fernvale|From a cowbell with no cow to the extra stone of the twenty-seventh night; a first-hand report from the old farm road; a quiet town with a contract.|1961
+story_folk_13|folk|Lars Andersen and the Narrow Lane|A statement by Lars Andersen about the south stone circle and the rule "don't ask the tall man's name; don't know the name"; a contract renewed every ten years.|1979
+story_folk_14|folk|The Stone Circle of Hollow Pines|A statement by Miles Harrow about the lane door behind the church and the rule "leave the narrow lane before midnight"; a contract renewed every ten years.|2010
+story_folk_15|folk|The Well on the Square of Briar Glen|A true report-style story: Hiroshi Tanaka, and nights when leaves rustling on stone came from under the soil.|1970
+story_folk_16|folk|The Stone Circle of Stonebrook|From the heartbeat of the well to the extra stone of the twenty-seventh night; a first-hand report from the old wooden bridge; a quiet town with a contract.|1968
+story_folk_17|folk|The Well on the Square of Stonebrook|A true report-style story: Callum Rhodes, and nights when the dry tapping of the wooden bridge came from under the soil.|2058
+story_folk_18|folk|Louise Gardiner and the Narrow Lane|From the leaf circle to the tall man of the road; this is Louise Gardiner's account from Stonebrook; without drama.|1954
+story_folk_19|folk|The Well on the Square of Fernvale — 19|From the leaf circle to the tall man of the road; this is Rebecca Sawyer's account from Fernvale; without drama.|2025
+story_folk_20|folk|Jonathan Pike and the Narrow Lane|From a rhythmless children's song to the extra stone of the twenty-seventh night; a first-hand report from the old farm road; a quiet town with a contract.|1989
+story_folk_21|folk|Diego Salazar and the Narrow Lane|A statement by Diego Salazar about the lane door behind the church and the rule "don't ask the tall man's name; don't know the name"; a contract renewed every ten years.|1955
+story_folk_22|folk|Nathan Caldwell and the Narrow Lane|From the leaf circle to the tall man of the road; this is Nathan Caldwell's account from Cider Mill; without drama.|1997
+story_folk_23|folk|Alice Pemberton and the Narrow Lane|A statement by Alice Pemberton about the south stone circle and the rule "don't ask the tall man's name; don't know the name"; a contract renewed every ten years.|2008
+story_folk_24|folk|Naoko Ishida and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the cold-case researcher who wrote those nights down.|1978
+story_folk_25|folk|The Well on the Square of Cider Mill|The complete account of Abigail Turner; from the square well chain to the peak at 3 AM; simple and documented.|2012
+story_folk_26|folk|Robert Kelsey and the Narrow Lane|The account of Robert Kelsey, old-book translator, from the old farm road in Hollow Pines; from the growing chain to the peak at 5 AM; nothing left out.|1942
+story_folk_27|folk|Henry Basker and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the night-shift nurse who wrote those nights down.|1941
+story_folk_28|folk|Carmen Iglesias and the Narrow Lane|The complete account of Carmen Iglesias; from the keeper's apple basket to the peak at 5 AM; simple and documented.|1957
+story_folk_29|folk|The Well on the Square of Marlbrook|A statement by Robert Kelsey about the lane door behind the church and the rule "if you hear the cowbell, stay home until morning"; a contract renewed every ten years.|2027
+story_folk_30|folk|Eleanor Price and the Narrow Lane|The complete account of Eleanor Price; from the square well chain to the peak at 1 AM; simple and documented.|2087
+story_folk_31|folk|Dimitri Volkov and the Narrow Lane|From leaves rustling on stone to the extra stone of the twenty-seventh night; a first-hand report from the south stone circle; a quiet town with a contract.|1976
+story_folk_32|folk|The Well on the Square of Cider Mill — 32|A small town that heard a cowbell with no cow every night; this is the account of the biology student who wrote those nights down.|1982
+story_folk_33|folk|Sergei Malinov and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the village forest ranger who wrote those nights down.|1971
+story_folk_34|folk|The Well on the Square of Briar Glen — 34|The complete account of Carmen Iglesias; from the south stone circle to the peak at 5 AM; simple and documented.|2040
+story_folk_35|folk|Melanie Stark and the Narrow Lane|A true report-style story: Melanie Stark, and nights when the murmuring of two people, one missing came from under the soil.|2084
+story_folk_36|folk|Liam O'Connor and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the village forest ranger who wrote those nights down.|2000
+story_folk_37|folk|The Stone Circle of Marlbrook|It happened in Marlbrook, in the last autumn of 2003; Diego Salazar wrote it three times; this is the third version.|2055
+story_folk_38|folk|The Well on the Square of Stonebrook — 38|A small town that heard a cowbell with no cow every night; this is the account of the night-shift nurse who wrote those nights down.|1990
+story_folk_39|folk|Ethan Cross and the Narrow Lane|A true report-style story: Ethan Cross, and nights when the heartbeat of the well came from under the soil.|2022
+story_folk_40|folk|The Well on the Square of Hollow Pines|The complete account of Naoko Ishida; from the keeper's apple basket to the peak at midnight; simple and documented.|1992
+story_folk_41|folk|Otto Brandt and the Narrow Lane|From the leaf circle to the tall man of the road; this is Otto Brandt's account from Cider Mill; without drama.|2008
+story_folk_42|folk|The Well on the Square of Stonebrook — 42|From the dry tapping of the wooden bridge to the extra stone of the twenty-seventh night; a first-hand report from the south stone circle; a quiet town with a contract.|1990
+story_folk_43|folk|Silas Grant and the Narrow Lane|From the leaf circle to the tall man of the road; this is Silas Grant's account from Fernvale; without drama.|2015
+story_folk_44|folk|The Well on the Square of Briar Glen — 44|A small town that heard a cowbell with no cow every night; this is the account of the archive clerk who wrote those nights down.|2041
+story_folk_45|folk|Clara Sutton and the Narrow Lane|From the leaf circle to the tall man of the road; this is Clara Sutton's account from Fernvale; without drama.|1983
+story_folk_46|folk|The Well on the Square of Briar Glen — 46|It happened in Briar Glen, in the early spring of 2021; Liam O'Connor wrote it three times; this is the third version.|1973
+story_folk_47|folk|The Well on the Square of Cider Mill — 47|A statement by Eleanor Price about the nightly map of the stones and the rule "don't ask the tall man's name; don't know the name"; a contract renewed every ten years.|2026
+story_folk_48|folk|The Well on the Square of Briar Glen — 48|From leaves rustling on stone to the extra stone of the twenty-seventh night; a first-hand report from the abandoned apple orchard; a quiet town with a contract.|1944
+story_folk_49|folk|Callum Rhodes and the Narrow Lane|It happened in Marlbrook, in the early spring of 2021; Callum Rhodes wrote it three times; this is the third version.|1953
+story_folk_50|folk|Luca Ferretti and the Narrow Lane|The complete account of Luca Ferretti; from the lane door behind the church to the peak at 3 AM; simple and documented.|1992
+story_folk_51|folk|Beatrice Lane and the Narrow Lane|It happened in Briar Glen, in the midsummer of 2005; Beatrice Lane wrote it three times; this is the third version.|1971
+story_folk_52|folk|The Well on the Square of Hollow Pines — 52|From a rhythmless children's song to the extra stone of the twenty-seventh night; a first-hand report from the abandoned apple orchard; a quiet town with a contract.|1993
+story_folk_53|folk|The Well on the Square of Briar Glen — 53|From a ship horn from a place with no sea to the extra stone of the twenty-seventh night; a first-hand report from the narrow lane behind the church; a quiet town with a contract.|2034
+story_folk_54|folk|Emily Carter and the Narrow Lane|It happened in Cider Mill, in the first winter of 2011; Emily Carter wrote it three times; this is the third version.|2011
+story_folk_55|folk|Kenji Nakamura and the Narrow Lane|A true report-style story: Kenji Nakamura, and nights when water seeping under the soil came from under the soil.|1961
+story_folk_56|folk|Daniel Croft and the Narrow Lane|From a ship horn from a place with no sea to the extra stone of the twenty-seventh night; a first-hand report from the stone well on the square; a quiet town with a contract.|2081
+story_folk_57|folk|Hiroshi Tanaka and the Narrow Lane|A true report-style story: Hiroshi Tanaka, and nights when leaves rustling on stone came from under the soil.|1942
+story_folk_58|folk|The Well on the Square of Stonebrook — 58|From the heartbeat of the well to the extra stone of the twenty-seventh night; a first-hand report from the south stone circle; a quiet town with a contract.|1973
+story_folk_59|folk|The Well on the Square of Cider Mill — 59|The account of Hiroshi Tanaka, magazine seller's sister, from the south stone circle in Cider Mill; from the growing chain to the peak at 1 AM; nothing left out.|2030
+story_folk_60|folk|The Well on the Square of Stonebrook — 60|The account of Eleanor Price, electrician, from the old wooden bridge in Stonebrook; from the growing chain to the peak at 3 AM; nothing left out.|1990
+story_folk_61|folk|The Well on the Square of Stonebrook — 61|It happened in Stonebrook, in the late autumn of 2005; Kenji Nakamura wrote it three times; this is the third version.|2012
+story_folk_62|folk|Katya Orlova and the Narrow Lane|A statement by Katya Orlova about the south stone circle and the rule "leave the narrow lane before 1 AM"; a contract renewed every ten years.|1962
+story_folk_63|folk|Walter Hodge and the Narrow Lane|A statement by Walter Hodge about the key without a door and the rule "leave the narrow lane before 1 AM"; a contract renewed every ten years.|2001
+story_folk_64|folk|The Well on the Square of Cider Mill — 64|A statement by Lars Andersen about the key without a door and the rule "don't look at the well; the well looks back"; a contract renewed every ten years.|2031
+story_folk_65|folk|The Well on the Square of Stonebrook — 65|A small town that heard a cowbell with no cow every night; this is the account of the household goods seller who wrote those nights down.|1996
+story_folk_66|folk|Douglas Kerr and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the night-shift nurse who wrote those nights down.|1984
+story_folk_67|folk|Margaret Holloway and the Narrow Lane|The complete account of Margaret Holloway; from the keeper's apple basket to the peak at 1 AM; simple and documented.|2060
+story_folk_68|folk|The Well on the Square of Cider Mill — 68|A small town that heard a cowbell with no cow every night; this is the account of the late-night cafe owner who wrote those nights down.|1993
+story_folk_69|folk|The Well on the Square of Marlbrook — 69|A statement by Carmen Iglesias about the lane door behind the church and the rule "leave the narrow lane before 3 AM"; a contract renewed every ten years.|2027
+story_folk_70|folk|The Well on the Square of Marlbrook — 70|It happened in Marlbrook, in the midsummer of 2003; Walter Hodge wrote it three times; this is the third version.|1969
+story_folk_71|folk|The Well on the Square of Stonebrook — 71|From the heartbeat of the well to the extra stone of the twenty-seventh night; a first-hand report from the old wooden bridge; a quiet town with a contract.|1962
+story_folk_72|folk|Mateo Ortega and the Narrow Lane|The complete account of Mateo Ortega; from the lane door behind the church to the peak at 5 AM; simple and documented.|2046
+story_folk_73|folk|Nikolai Baranov and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the local reporter who wrote those nights down.|2031
+story_folk_74|folk|The Well on the Square of Marlbrook — 74|The complete account of Robert Kelsey; from the lane door behind the church to the peak at 3 AM; simple and documented.|2012
+story_folk_75|folk|The Well on the Square of Hollow Pines — 75|A true report-style story: Douglas Kerr, and nights when a ship horn from a place with no sea came from under the soil.|1987
+story_folk_76|folk|The Well on the Square of Marlbrook — 76|A small town that heard a cowbell with no cow every night; this is the account of the city hall clerk who wrote those nights down.|2013
+story_folk_77|folk|Aaron Bishop and the Narrow Lane|It happened in Briar Glen, in the last autumn of 2008; Aaron Bishop wrote it three times; this is the third version.|1993
+story_folk_78|folk|Greta Schuller and the Narrow Lane|The account of Greta Schuller, night guard, from the south stone circle in Fernvale; from the growing chain to the peak at 5 AM; nothing left out.|1979
+story_folk_79|folk|The Well on the Square of Briar Glen — 79|From the leaf circle to the tall man of the road; this is Eleanor Price's account from Briar Glen; without drama.|2028
+story_folk_80|folk|Tessa Vernon and the Narrow Lane|The account of Tessa Vernon, cold-case researcher, from the old farm road in Fernvale; from the growing chain to the peak at midnight; nothing left out.|1959
+story_folk_81|folk|Vera Lindqvist and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the telephone company technician who wrote those nights down.|1964
+story_folk_82|folk|The Well on the Square of Marlbrook — 82|The complete account of Aaron Bishop; from the key without a door to the peak at 5 AM; simple and documented.|2009
+story_folk_83|folk|Siobhan Byrne and the Narrow Lane|From the leaf circle to the tall man of the road; this is Siobhan Byrne's account from Hollow Pines; without drama.|1993
+story_folk_84|folk|Helen Marsh and the Narrow Lane|The account of Helen Marsh, night-shift nurse, from the narrow lane behind the church in Fernvale; from the growing chain to the peak at 1 AM; nothing left out.|2000
+story_folk_85|folk|The Well on the Square of Cider Mill — 85|It happened in Cider Mill, in the early spring of 2021; Henry Basker wrote it three times; this is the third version.|1982
+story_folk_86|folk|The Well on the Square of Cider Mill — 86|The complete account of Daniel Croft; from the lane door behind the church to the peak at 3 AM; simple and documented.|1965
+story_folk_87|folk|Imogen Fletcher and the Narrow Lane|The complete account of Imogen Fletcher; from the keeper's apple basket to the peak at 1 AM; simple and documented.|1974
+story_folk_88|folk|The Well on the Square of Stonebrook — 88|The complete account of Eleanor Price; from the keeper's apple basket to the peak at 1 AM; simple and documented.|2010
+story_folk_89|folk|Grace Ashford and the Narrow Lane|It happened in Hollow Pines, in the early spring of 1997; Grace Ashford wrote it three times; this is the third version.|2022
+story_folk_90|folk|The Well on the Square of Stonebrook — 90|The account of Nikolai Baranov, electrician, from the narrow lane behind the church in Stonebrook; from the growing chain to the peak at sunset; nothing left out.|2077
+story_folk_91|folk|The Well on the Square of Cider Mill — 91|A statement by Katya Orlova about the square well chain and the rule "don't ask the tall man's name; don't know the name"; a contract renewed every ten years.|1995
+story_folk_92|folk|Fiona Campbell and the Narrow Lane|The complete account of Fiona Campbell; from the south stone circle to the peak at sunset; simple and documented.|1993
+story_folk_93|folk|Michael Trent and the Narrow Lane|The account of Michael Trent, the librarian's daughter, from the old wooden bridge in Marlbrook; from the growing chain to the peak at midnight; nothing left out.|1969
+story_folk_94|folk|The Well on the Square of Marlbrook — 94|From the heartbeat of the well to the extra stone of the twenty-seventh night; a first-hand report from the south stone circle; a quiet town with a contract.|1967
+story_folk_95|folk|Bianca Moretti and the Narrow Lane|From the leaf circle to the tall man of the road; this is Bianca Moretti's account from Fernvale; without drama.|1989
+story_folk_96|folk|Sarah Whitmore and the Narrow Lane|It happened in Cider Mill, in the last autumn of 1999; Sarah Whitmore wrote it three times; this is the third version.|1995
+story_folk_97|folk|The Well on the Square of Briar Glen — 97|A statement by Fiona Campbell about the square well chain and the rule "leave the narrow lane before midnight"; a contract renewed every ten years.|1971
+story_folk_98|folk|The Well on the Square of Fernvale — 98|It happened in Fernvale, in the last autumn of 2016; Siobhan Byrne wrote it three times; this is the third version.|1995
+story_folk_99|folk|Arthur Blake and the Narrow Lane|A statement by Arthur Blake about the nightly map of the stones and the rule "don't look at the well; the well looks back"; a contract renewed every ten years.|2000
+story_folk_100|folk|Julia Fenwick and the Narrow Lane|A small town that heard a cowbell with no cow every night; this is the account of the cold-case researcher who wrote those nights down.|1991
+story_haunted_01|haunted|The Always-Warm Key|From the sound of wet steps on the stairs to scratched paint; a first-hand report from the old farmhouse; a house with a standing guest.|2006
+story_haunted_02|haunted|Three Owners, One Guest|A statement by Liam O'Connor about the family photo missing one person and the rule "don't turn off the hallway light"; a guest whose leaving was never registered.|2005
+story_haunted_03|haunted|The Door Upstairs|A house with three owners and one guest; this is the account of a night guard who stayed a year.|2011
+story_haunted_04|haunted|The Wet Man on the Seventh Step|The complete account of George Mallory; from the hallway lamp without a bulb to the peak at 3:15 AM; simple and documented.|2030
+story_haunted_05|haunted|Siobhan Byrne and the Hallway Lamp|A true report-style story: Siobhan Byrne, and nights when wet steps on the stairs knew the rhythm of stairs.|2048
+story_haunted_06|haunted|The Villa on Flower Street|A true report-style story: Ethan Cross, and nights when a broom on the floorboards knew the rhythm of stairs.|2037
+story_haunted_07|haunted|Fresh Paint, Fresh Scratch|A house with three owners and one guest; this is the account of a city hall clerk who stayed a year.|1982
+story_haunted_08|haunted|Mateo Ortega and the Hallway Lamp|The account of Mateo Ortega, night guard, from the stone house by the river in Grayfield; from wet stairs to the peak at 1:45 AM; nothing left out.|2015
+story_haunted_09|haunted|Luca Ferretti and the Hallway Lamp|It happened in Grayfield, in the midsummer of 2013; Luca Ferretti wrote it three times; this is the third version.|2004
+story_haunted_10|haunted|Fog on the Outside of the Glass|From the warm key to the hallway mirror; this is Nathan Caldwell's account from Grayfield; without drama.|2003
+story_haunted_11|haunted|The Voice That Repeated My Answer|From the sound of wordless humming to scratched paint; a first-hand report from the three-floor villa at the end of Flower Street; a house with a standing guest.|2021
+story_haunted_12|haunted|Carmen Iglesias and the Hallway Lamp|From the warm key to the hallway mirror; this is Carmen Iglesias's account from Blackwater; without drama.|1990
+story_haunted_13|haunted|Liam O'Connor and the Hallway Lamp|A true report-style story: Liam O'Connor, and nights when a broom on the floorboards knew the rhythm of stairs.|2111
+story_haunted_14|haunted|Yuki Aoyama and the Hallway Lamp|From the warm key to the hallway mirror; this is Yuki Aoyama's account from Grayfield; without drama.|2057
+story_haunted_15|haunted|Ethan Cross and the Hallway Lamp|The account of Ethan Cross, schoolteacher, from the old farmhouse in Maple Hollow; from wet stairs to the peak at 4:07 AM; nothing left out.|1956
+story_haunted_16|haunted|The House Without Its Seventh Step|The account of Helen Marsh, night guard, from the wooden house at the edge of the woods in Cedar Falls; from wet stairs to the peak at 4:07 AM; nothing left out.|2112
+story_haunted_17|haunted|The Villa on Flower Street — 17|A house with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2029
+story_haunted_18|haunted|Melanie Stark and the Hallway Lamp|It happened in Wolf Creek, in the last autumn of 1999; Melanie Stark wrote it three times; this is the third version.|2017
+story_haunted_19|haunted|Dimitri Volkov and the Hallway Lamp|A statement by Dimitri Volkov about the key without a door and the rule "don't cross the hallway before 1:45 AM"; a guest whose leaving was never registered.|2089
+story_haunted_20|haunted|The Villa on Flower Street — 20|A house with three owners and one guest; this is the account of a night guard who stayed a year.|2011
+story_haunted_21|haunted|Walter Hodge and the Hallway Lamp|From the warm key to the hallway mirror; this is Walter Hodge's account from Harbor's End; without drama.|2024
+story_haunted_22|haunted|Katya Orlova and the Hallway Lamp|It happened in Maple Hollow, in the last autumn of 2018; Katya Orlova wrote it three times; this is the third version.|2078
+story_haunted_23|haunted|Sarah Whitmore and the Hallway Lamp|The complete account of Sarah Whitmore; from the hallway lamp without a bulb to the peak at 3:03 AM; simple and documented.|2011
+story_haunted_24|haunted|Douglas Kerr and the Hallway Lamp|It happened in Harbor's End, in the midsummer of 2008; Douglas Kerr wrote it three times; this is the third version.|2012
+story_haunted_25|haunted|The Villa on Flower Street — 25|It happened in Wolf Creek, in the late autumn of 2018; Siobhan Byrne wrote it three times; this is the third version.|2011
+story_haunted_26|haunted|The Villa on Flower Street — 26|The complete account of Douglas Kerr; from the hallway mirror to the peak at 2:50 AM; simple and documented.|2039
+story_haunted_27|haunted|Naoko Ishida and the Hallway Lamp|A statement by Naoko Ishida about the always-full teacup and the rule "don't turn off the hallway light"; a guest whose leaving was never registered.|2015
+story_haunted_28|haunted|Diego Salazar and the Hallway Lamp|From the warm key to the hallway mirror; this is Diego Salazar's account from Blackwater; without drama.|2062
+story_haunted_29|haunted|Louise Gardiner and the Hallway Lamp|The account of Louise Gardiner, city hall clerk, from the old farmhouse in Blackwater; from wet stairs to the peak at 3:15 AM; nothing left out.|1923
+story_haunted_30|haunted|Jonathan Pike and the Hallway Lamp|A statement by Jonathan Pike about the hallway lamp without a bulb and the rule "count the stairs; the seventh step's sound is not yours"; a guest whose leaving was never registered.|2060
+story_haunted_31|haunted|Margaret Holloway and the Hallway Lamp|From the sound of a rhythmless lullaby to scratched paint; a first-hand report from the three-floor villa at the end of Flower Street; a house with a standing guest.|2070
+story_haunted_32|haunted|Beatrice Lane and the Hallway Lamp|The account of Beatrice Lane, archive clerk, from the double house on North Lane in Blackwater; from wet stairs to the peak at 1:45 AM; nothing left out.|2050
+story_haunted_33|haunted|Michael Trent and the Hallway Lamp|A statement by Michael Trent about the old powerless radio and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|2011
+story_haunted_34|haunted|The Villa on Flower Street — 34|From the sound of a rhythmless lullaby to scratched paint; a first-hand report from the farmstead on the main road; a house with a standing guest.|2025
+story_haunted_35|haunted|Julia Fenwick and the Hallway Lamp|The account of Julia Fenwick, household goods seller, from the old farmhouse in Blackwater; from wet stairs to the peak at 1:45 AM; nothing left out.|2011
+story_haunted_36|haunted|Peter Winton and the Hallway Lamp|The complete account of Peter Winton; from the old powerless radio to the peak at 1:45 AM; simple and documented.|1973
+story_haunted_37|haunted|Daniel Croft and the Hallway Lamp|The complete account of Daniel Croft; from the hallway lamp without a bulb to the peak at 4:07 AM; simple and documented.|2054
+story_haunted_38|haunted|The Villa on Flower Street — 38|A true report-style story: Douglas Kerr, and nights when a dry cough from upstairs knew the rhythm of stairs.|2068
+story_haunted_39|haunted|The Villa on Flower Street — 39|It happened in Wolf Creek, in the early spring of 1997; Jonathan Pike wrote it three times; this is the third version.|2076
+story_haunted_40|haunted|The Villa on Flower Street — 40|From the sound of wet steps on the stairs to scratched paint; a first-hand report from the double house on North Lane; a house with a standing guest.|2013
+story_haunted_41|haunted|Rebecca Sawyer and the Hallway Lamp|The complete account of Rebecca Sawyer; from the key without a door to the peak at 3:15 AM; simple and documented.|2070
+story_haunted_42|haunted|The Villa on Flower Street — 42|It happened in Wolf Creek, in the midsummer of 2016; Daniel Croft wrote it three times; this is the third version.|2020
+story_haunted_43|haunted|The Villa on Flower Street — 43|A house with three owners and one guest; this is the account of a archive clerk who stayed a year.|2074
+story_haunted_44|haunted|Vera Lindqvist and the Hallway Lamp|A statement by Vera Lindqvist about the family photo missing one person and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|1985
+story_haunted_45|haunted|Helen Marsh and the Hallway Lamp|From the warm key to the hallway mirror; this is Helen Marsh's account from Wolf Creek; without drama.|1996
+story_haunted_46|haunted|Fiona Campbell and the Hallway Lamp|A statement by Fiona Campbell about the hallway mirror and the rule "count the stairs; the seventh step's sound is not yours"; a guest whose leaving was never registered.|2047
+story_haunted_47|haunted|Clara Sutton and the Hallway Lamp|It happened in Wolf Creek, in the last autumn of 1999; Clara Sutton wrote it three times; this is the third version.|2029
+story_haunted_48|haunted|Robert Kelsey and the Hallway Lamp|A true report-style story: Robert Kelsey, and nights when the slow clink of cups knew the rhythm of stairs.|1959
+story_haunted_49|haunted|Hiroshi Tanaka and the Hallway Lamp|From the sound of a dry cough from upstairs to scratched paint; a first-hand report from the farmstead on the main road; a house with a standing guest.|2038
+story_haunted_50|haunted|The Villa on Flower Street — 50|A house with three owners and one guest; this is the account of a magazine seller's sister who stayed a year.|1975
+story_haunted_51|haunted|Nora Ellison and the Hallway Lamp|It happened in Wolf Creek, in the late autumn of 2003; Nora Ellison wrote it three times; this is the third version.|2034
+story_haunted_52|haunted|The Villa on Flower Street — 52|It happened in Wolf Creek, in the midsummer of 2008; Yuki Aoyama wrote it three times; this is the third version.|2050
+story_haunted_53|haunted|Alice Pemberton and the Hallway Lamp|From the warm key to the hallway mirror; this is Alice Pemberton's account from Wolf Creek; without drama.|2079
+story_haunted_54|haunted|The Villa on Flower Street — 54|From the warm key to the hallway mirror; this is Nora Ellison's account from Maple Hollow; without drama.|2046
+story_haunted_55|haunted|Grace Ashford and the Hallway Lamp|From the warm key to the hallway mirror; this is Grace Ashford's account from Wolf Creek; without drama.|1952
+story_haunted_56|haunted|The Villa on Flower Street — 56|From the warm key to the hallway mirror; this is Rebecca Sawyer's account from Harbor's End; without drama.|2035
+story_haunted_57|haunted|James Whitaker and the Hallway Lamp|A statement by James Whitaker about the hallway lamp without a bulb and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|2048
+story_haunted_58|haunted|The Villa on Flower Street — 58|From the warm key to the hallway mirror; this is Katya Orlova's account from Blackwater; without drama.|1982
+story_haunted_59|haunted|The Villa on Flower Street — 59|A house with three owners and one guest; this is the account of a the librarian's daughter who stayed a year.|2002
+story_haunted_60|haunted|The Villa on Flower Street — 60|The account of Luca Ferretti, the librarian's daughter, from the farmstead on the main road in Cedar Falls; from wet stairs to the peak at 1:45 AM; nothing left out.|1999
+story_haunted_61|haunted|The Villa on Flower Street — 61|The complete account of Julia Fenwick; from the hallway mirror to the peak at 3:15 AM; simple and documented.|2060
+story_haunted_62|haunted|The Villa on Flower Street — 62|A true report-style story: Diego Salazar, and nights when three soft knocks on the door knew the rhythm of stairs.|2051
+story_haunted_63|haunted|The Villa on Flower Street — 63|The account of Nora Ellison, local reporter, from the wooden house at the edge of the woods in Cedar Falls; from wet stairs to the peak at 1:45 AM; nothing left out.|2042
+story_haunted_64|haunted|Otto Brandt and the Hallway Lamp|It happened in Blackwater, in the last autumn of 2018; Otto Brandt wrote it three times; this is the third version.|2027
+story_haunted_65|haunted|The Villa on Flower Street — 65|A statement by Katya Orlova about the hallway mirror and the rule "don't face the mirrors toward each other"; a guest whose leaving was never registered.|2013
+story_haunted_66|haunted|The Villa on Flower Street — 66|A true report-style story: Fiona Campbell, and nights when a dry cough from upstairs knew the rhythm of stairs.|2040
+story_haunted_67|haunted|The Villa on Flower Street — 67|A true report-style story: Helen Marsh, and nights when wordless humming knew the rhythm of stairs.|2094
+story_haunted_68|haunted|The Villa on Flower Street — 68|From the warm key to the hallway mirror; this is James Whitaker's account from Blackwater; without drama.|1971
+story_haunted_69|haunted|George Mallory and the Hallway Lamp|From the warm key to the hallway mirror; this is George Mallory's account from Blackwater; without drama.|2041
+story_haunted_70|haunted|Aaron Bishop and the Hallway Lamp|The complete account of Aaron Bishop; from the hallway lamp without a bulb to the peak at 4:07 AM; simple and documented.|2049
+story_haunted_71|haunted|The Villa on Flower Street — 71|A statement by Walter Hodge about the hallway lamp without a bulb and the rule "don't cross the hallway before 3:03 AM"; a guest whose leaving was never registered.|2000
+story_haunted_72|haunted|The Villa on Flower Street — 72|A house with three owners and one guest; this is the account of a city hall clerk who stayed a year.|2008
+story_haunted_73|haunted|Emily Carter and the Hallway Lamp|From the sound of three soft knocks on the door to scratched paint; a first-hand report from the old farmhouse; a house with a standing guest.|2023
+story_haunted_74|haunted|The Villa on Flower Street — 74|It happened in Cedar Falls, in the early spring of 1997; Hiroshi Tanaka wrote it three times; this is the third version.|2023
+story_haunted_75|haunted|Callum Rhodes and the Hallway Lamp|A house with three owners and one guest; this is the account of a old-book translator who stayed a year.|1995
+story_haunted_76|haunted|William Grayson and the Hallway Lamp|From the sound of wet steps on the stairs to scratched paint; a first-hand report from the old farmhouse; a house with a standing guest.|2025
+story_haunted_77|haunted|Nathaniel Ward and the Hallway Lamp|From the warm key to the hallway mirror; this is Nathaniel Ward's account from Blackwater; without drama.|2064
+story_haunted_78|haunted|Sergei Malinov and the Hallway Lamp|A statement by Sergei Malinov about the hallway mirror and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|2062
+story_haunted_79|haunted|Tessa Vernon and the Hallway Lamp|The complete account of Tessa Vernon; from the hallway mirror to the peak at 3:15 AM; simple and documented.|2122
+story_haunted_80|haunted|The Villa on Flower Street — 80|It happened in Harbor's End, in the midsummer of 1999; James Whitaker wrote it three times; this is the third version.|2000
+story_haunted_81|haunted|The Villa on Flower Street — 81|A house with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2035
+story_haunted_82|haunted|The Villa on Flower Street — 82|A true report-style story: Alice Pemberton, and nights when a rhythmless lullaby knew the rhythm of stairs.|2062
+story_haunted_83|haunted|Arthur Blake and the Hallway Lamp|A house with three owners and one guest; this is the account of a household goods seller who stayed a year.|2014
+story_haunted_84|haunted|The Villa on Flower Street — 84|From the sound of three soft knocks on the door to scratched paint; a first-hand report from the three-floor villa at the end of Flower Street; a house with a standing guest.|2033
+story_haunted_85|haunted|The Villa on Flower Street — 85|The complete account of Tessa Vernon; from the key without a door to the peak at 1:45 AM; simple and documented.|2071
+story_haunted_86|haunted|The Villa on Flower Street — 86|The account of James Whitaker, biology student, from the old farmhouse in Cedar Falls; from wet stairs to the peak at 2:50 AM; nothing left out.|1979
+story_haunted_87|haunted|The Villa on Flower Street — 87|A true report-style story: Mateo Ortega, and nights when wet steps on the stairs knew the rhythm of stairs.|2011
+story_haunted_88|haunted|Nikolai Baranov and the Hallway Lamp|A house with three owners and one guest; this is the account of a local reporter who stayed a year.|1994
+story_haunted_89|haunted|The Villa on Flower Street — 89|The account of Aaron Bishop, the librarian's daughter, from the double house on North Lane in Blackwater; from wet stairs to the peak at 4:07 AM; nothing left out.|2032
+story_haunted_90|haunted|The Villa on Flower Street — 90|The complete account of Luca Ferretti; from the hallway lamp without a bulb to the peak at 3:03 AM; simple and documented.|2131
+story_haunted_91|haunted|Alistair Murray and the Hallway Lamp|A house with three owners and one guest; this is the account of a local reporter who stayed a year.|2024
+story_haunted_92|haunted|The Villa on Flower Street — 92|From the warm key to the hallway mirror; this is Yuki Aoyama's account from Wolf Creek; without drama.|2025
+story_haunted_93|haunted|The Villa on Flower Street — 93|From the sound of wordless humming to scratched paint; a first-hand report from the farmstead on the main road; a house with a standing guest.|1985
+story_haunted_94|haunted|The Villa on Flower Street — 94|A statement by Beatrice Lane about the hallway lamp without a bulb and the rule "don't turn off the hallway light"; a guest whose leaving was never registered.|2010
+story_haunted_95|haunted|Kenji Nakamura and the Hallway Lamp|The account of Kenji Nakamura, auto mechanic, from the three-floor villa at the end of Flower Street in Cedar Falls; from wet stairs to the peak at 3:03 AM; nothing left out.|2091
+story_haunted_96|haunted|Thomas Reed and the Hallway Lamp|A statement by Thomas Reed about the always-full teacup and the rule "if they call your name, don't answer with your own"; a guest whose leaving was never registered.|2058
+story_haunted_97|haunted|Abigail Turner and the Hallway Lamp|A house with three owners and one guest; this is the account of a night guard who stayed a year.|2058
+story_haunted_98|haunted|The Villa on Flower Street — 98|A true report-style story: Thomas Reed, and nights when wordless humming knew the rhythm of stairs.|2045
+story_haunted_99|haunted|Ingrid Sorensen and the Hallway Lamp|It happened in Blackwater, in the midsummer of 2003; Ingrid Sorensen wrote it three times; this is the third version.|2042
+story_haunted_100|haunted|The Villa on Flower Street — 100|It happened in Maple Hollow, in the last autumn of 2013; Jonathan Pike wrote it three times; this is the third version.|2008
+story_ritual_01|ritual|The Cellar of Briar Glen|The account of Ingrid Sorensen, late-night cafe owner, from the cellar under the farmhouse in Briar Glen; from self-lit candles to the peak at 5 AM; nothing left out.|1993
+story_ritual_02|ritual|The Hundred-Year Contract|A village that heard a twelve-person hum every night; this is the account of the auto mechanic who wrote those nights down.|1964
+story_ritual_03|ritual|The Ring of Twelve Candles of Old Sutter|The account of Tessa Vernon, schoolteacher, from the attic room in Old Sutter; from self-lit candles to the peak at exact midnight; nothing left out.|1976
+story_ritual_04|ritual|The Rule of "Don't Light the Candles"|A village that heard a twelve-person hum every night; this is the account of the auto mechanic who wrote those nights down.|2007
+story_ritual_05|ritual|Nathan Caldwell and the Quiet Room|A true report-style story: Nathan Caldwell, and nights when clicks from a switched-off phone came from under the soil.|1986
+story_ritual_06|ritual|Miles Harrow and the Quiet Room|A true report-style story: Miles Harrow, and nights when leaves rustling on stone came from under the soil.|2014
+story_ritual_07|ritual|The Tall Man Under the Soil|A true report-style story: Henry Basker, and nights when a ship horn from a place with no sea came from under the soil.|1994
+story_ritual_08|ritual|Nikolai Baranov and the Quiet Room|A true report-style story: Nikolai Baranov, and nights when leaves rustling on stone came from under the soil.|2011
+story_ritual_09|ritual|The Cellar Door|A statement by Nora Ellison about the ring of twelve candles and the rule "don't light the candles"; a contract renewed every ten years.|1977
+story_ritual_10|ritual|Mateo Ortega and the Quiet Room|From the soil circle to the tall man under the soil; this is Mateo Ortega's account from Fernvale; without drama.|1951
+story_ritual_11|ritual|The Cellar of Old Sutter|It happened in Old Sutter, in the last autumn of 2008; Henry Basker wrote it three times; this is the third version.|1943
+story_ritual_12|ritual|The Candle That Lit Itself|From clicks from a switched-off phone to candles lit by no hand of mine; a first-hand report from the attic room; a village that heard singing under the soil.|1951
+story_ritual_13|ritual|Robert Kelsey and the Quiet Room|It happened in Hollow Pines, in the late autumn of 2011; Robert Kelsey wrote it three times; this is the third version.|1957
+story_ritual_14|ritual|Twelve People, One Was Me|The complete account of Otto Brandt; from the night book that turned back to the peak at 4 AM; simple and documented.|1937
+story_ritual_15|ritual|The Ring of Twelve Candles of Hollow Pines|From the soil circle to the tall man under the soil; this is Julia Fenwick's account from Hollow Pines; without drama.|1964
+story_ritual_16|ritual|George Mallory and the Quiet Room|The account of George Mallory, cold-case researcher, from the roadside tool shed in Briar Glen; from self-lit candles to the peak at 3 AM; nothing left out.|2024
+story_ritual_17|ritual|The Cellar of Hollow Pines|A statement by Yuki Aoyama about the always-second teacup and the rule "don't sweep the ceiling soil; don't know the soil"; a contract renewed every ten years.|1967
+story_ritual_18|ritual|The Cellar of Fernvale|The complete account of Diego Salazar; from the wall writings to the peak at exact midnight; simple and documented.|1958
+story_ritual_19|ritual|Alistair Murray and the Quiet Room|A statement by Alistair Murray about the wall writings and the rule "leave the cellar before 3 AM"; a contract renewed every ten years.|1955
+story_ritual_20|ritual|The Voice Under the Soil|The complete account of Melanie Stark; from the stone table of the cellar to the peak at 5 AM; simple and documented.|1914
+story_ritual_21|ritual|The Ring of Twelve Candles of Briar Glen|The account of Naoko Ishida, night-shift nurse, from the cellar under the farmhouse in Briar Glen; from self-lit candles to the peak at exact midnight; nothing left out.|1974
+story_ritual_22|ritual|The Cellar of Stonebrook|A statement by Margaret Holloway about the night book that turned back and the rule "don't sweep the ceiling soil; don't know the soil"; a contract renewed every ten years.|1949
+story_ritual_23|ritual|The Ring of Twelve Candles of Fernvale|A village that heard a twelve-person hum every night; this is the account of the telephone company technician who wrote those nights down.|2063
+story_ritual_24|ritual|Naoko Ishida and the Quiet Room|From the soil circle to the tall man under the soil; this is Naoko Ishida's account from Briar Glen; without drama.|2031
+story_ritual_25|ritual|Lars Andersen and the Quiet Room|A statement by Lars Andersen about the ring of twelve candles and the rule "if you hear the children's song, stay home until morning"; a contract renewed every ten years.|1980
+story_ritual_26|ritual|Vera Lindqvist and the Quiet Room|A true report-style story: Vera Lindqvist, and nights when a rhythmless children's song came from under the soil.|1957
+story_ritual_27|ritual|Louise Gardiner and the Quiet Room|It happened in Hollow Pines, in the midsummer of 2018; Louise Gardiner wrote it three times; this is the third version.|1975
+story_ritual_28|ritual|Helen Marsh and the Quiet Room|From the heartbeat of the cellar to candles lit by no hand of mine; a first-hand report from the small church basement; a village that heard singing under the soil.|1969
+story_ritual_29|ritual|The Ring of Twelve Candles of Marlbrook|The account of James Whitaker, biology student, from the abandoned grain barn in Marlbrook; from self-lit candles to the peak at exact midnight; nothing left out.|2000
+story_ritual_30|ritual|Arthur Blake and the Quiet Room|The account of Arthur Blake, biology student, from the attic room in Stonebrook; from self-lit candles to the peak at 5 AM; nothing left out.|1954
+story_ritual_31|ritual|The Ring of Twelve Candles of Stonebrook|From the soil circle to the tall man under the soil; this is Arthur Blake's account from Stonebrook; without drama.|1965
+story_ritual_32|ritual|The Cellar of Marlbrook|A statement by Sergei Malinov about the night book that turned back and the rule "don't answer the humming; not even with a nod"; a contract renewed every ten years.|1924
+story_ritual_33|ritual|Clara Sutton and the Quiet Room|It happened in Old Sutter, in the first winter of 1997; Clara Sutton wrote it three times; this is the third version.|1962
+story_ritual_34|ritual|Siobhan Byrne and the Quiet Room|The complete account of Siobhan Byrne; from the ring of twelve candles to the peak at 4 AM; simple and documented.|2001
+story_ritual_35|ritual|The Ring of Twelve Candles of Old Sutter — 35|A village that heard a twelve-person hum every night; this is the account of the cold-case researcher who wrote those nights down.|1958
+story_ritual_36|ritual|William Grayson and the Quiet Room|From the soil circle to the tall man under the soil; this is William Grayson's account from Fernvale; without drama.|1960
+story_ritual_37|ritual|Aaron Bishop and the Quiet Room|A statement by Aaron Bishop about the key without a door and the rule "don't answer the humming; not even with a nod"; a contract renewed every ten years.|1955
+story_ritual_38|ritual|Douglas Kerr and the Quiet Room|The complete account of Douglas Kerr; from the ring of twelve candles to the peak at the new moon's dusk; simple and documented.|1981
+story_ritual_39|ritual|Nathaniel Ward and the Quiet Room|A true report-style story: Nathaniel Ward, and nights when soil falling from the ceiling came from under the soil.|1948
+story_ritual_40|ritual|Otto Brandt and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the night-shift nurse who wrote those nights down.|1958
+story_ritual_41|ritual|Dimitri Volkov and the Quiet Room|A true report-style story: Dimitri Volkov, and nights when the heartbeat of the cellar came from under the soil.|1953
+story_ritual_42|ritual|Thomas Reed and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the cold-case researcher who wrote those nights down.|2000
+story_ritual_43|ritual|The Ring of Twelve Candles of Hollow Pines — 43|A village that heard a twelve-person hum every night; this is the account of the librarian's daughter who wrote those nights down.|2010
+story_ritual_44|ritual|Eleanor Price and the Quiet Room|From the soil circle to the tall man under the soil; this is Eleanor Price's account from Marlbrook; without drama.|1989
+story_ritual_45|ritual|Anya Petrova and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the late-night cafe owner who wrote those nights down.|1961
+story_ritual_46|ritual|Yuki Aoyama and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the cold-case researcher who wrote those nights down.|1937
+story_ritual_47|ritual|Ethan Cross and the Quiet Room|From the soil circle to the tall man under the soil; this is Ethan Cross's account from Old Sutter; without drama.|1992
+story_ritual_48|ritual|The Ring of Twelve Candles of Briar Glen — 48|The complete account of Alistair Murray; from the night book that turned back to the peak at 5 AM; simple and documented.|1980
+story_ritual_49|ritual|Rebecca Sawyer and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the night-shift nurse who wrote those nights down.|1951
+story_ritual_50|ritual|Silas Grant and the Quiet Room|The account of Silas Grant, night-shift nurse, from the roadside tool shed in Hollow Pines; from self-lit candles to the peak at the new moon's dusk; nothing left out.|1981
+story_ritual_51|ritual|The Ring of Twelve Candles of Old Sutter — 51|From the soil circle to the tall man under the soil; this is Helen Marsh's account from Old Sutter; without drama.|2014
+story_ritual_52|ritual|James Whitaker and the Quiet Room|A statement by James Whitaker about the key without a door and the rule "don't sweep the ceiling soil; don't know the soil"; a contract renewed every ten years.|1964
+story_ritual_53|ritual|Nora Ellison and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the cold-case researcher who wrote those nights down.|1982
+story_ritual_54|ritual|Daniel Croft and the Quiet Room|From the soil circle to the tall man under the soil; this is Daniel Croft's account from Fernvale; without drama.|1928
+story_ritual_55|ritual|The Ring of Twelve Candles of Old Sutter — 55|A village that heard a twelve-person hum every night; this is the account of the telephone company technician who wrote those nights down.|2021
+story_ritual_56|ritual|The Ring of Twelve Candles of Stonebrook — 56|The account of George Mallory, night-shift nurse, from the cellar under the farmhouse in Stonebrook; from self-lit candles to the peak at the new moon's dusk; nothing left out.|1994
+story_ritual_57|ritual|The Ring of Twelve Candles of Stonebrook — 57|It happened in Stonebrook, in the late autumn of 2011; Rebecca Sawyer wrote it three times; this is the third version.|2000
+story_ritual_58|ritual|The Ring of Twelve Candles of Hollow Pines — 58|It happened in Hollow Pines, in the first winter of 2011; Lars Andersen wrote it three times; this is the third version.|1966
+story_ritual_59|ritual|The Ring of Twelve Candles of Stonebrook — 59|From the soil circle to the tall man under the soil; this is Eleanor Price's account from Stonebrook; without drama.|2028
+story_ritual_60|ritual|Jonathan Pike and the Quiet Room|A statement by Jonathan Pike about the key without a door and the rule "leave the cellar before 5 AM"; a contract renewed every ten years.|1932
+story_ritual_61|ritual|The Ring of Twelve Candles of Fernvale — 61|A statement by Ethan Cross about the ring of twelve candles and the rule "don't sweep the ceiling soil; don't know the soil"; a contract renewed every ten years.|1984
+story_ritual_62|ritual|The Ring of Twelve Candles of Stonebrook — 62|A true report-style story: Nathan Caldwell, and nights when the dry tapping of the wooden table came from under the soil.|1981
+story_ritual_63|ritual|The Ring of Twelve Candles of Stonebrook — 63|The complete account of Clara Sutton; from the key without a door to the peak at 3 AM; simple and documented.|1956
+story_ritual_64|ritual|The Ring of Twelve Candles of Hollow Pines — 64|It happened in Hollow Pines, in the midsummer of 2011; Ethan Cross wrote it three times; this is the third version.|2017
+story_ritual_65|ritual|The Ring of Twelve Candles of Briar Glen — 65|The account of Ethan Cross, schoolteacher, from the cellar under the farmhouse in Briar Glen; from self-lit candles to the peak at the new moon's dusk; nothing left out.|1956
+story_ritual_66|ritual|The Ring of Twelve Candles of Hollow Pines — 66|The complete account of Silas Grant; from the key without a door to the peak at 3 AM; simple and documented.|1950
+story_ritual_67|ritual|Imogen Fletcher and the Quiet Room|A statement by Imogen Fletcher about the key without a door and the rule "don't light the candles"; a contract renewed every ten years.|1962
+story_ritual_68|ritual|The Ring of Twelve Candles of Stonebrook — 68|From the soil circle to the tall man under the soil; this is Ethan Cross's account from Stonebrook; without drama.|1973
+story_ritual_69|ritual|The Ring of Twelve Candles of Marlbrook — 69|From the soil circle to the tall man under the soil; this is Vera Lindqvist's account from Marlbrook; without drama.|1971
+story_ritual_70|ritual|Diego Salazar and the Quiet Room|From the soil circle to the tall man under the soil; this is Diego Salazar's account from Stonebrook; without drama.|1961
+story_ritual_71|ritual|Henry Basker and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the schoolteacher who wrote those nights down.|1950
+story_ritual_72|ritual|The Ring of Twelve Candles of Old Sutter — 72|A statement by Vera Lindqvist about the ring of twelve candles and the rule "don't answer the humming; not even with a nod"; a contract renewed every ten years.|1986
+story_ritual_73|ritual|Sergei Malinov and the Quiet Room|From soil falling from the ceiling to candles lit by no hand of mine; a first-hand report from the attic room; a village that heard singing under the soil.|1909
+story_ritual_74|ritual|Walter Hodge and the Quiet Room|From the humming of a group that wasn't a group to candles lit by no hand of mine; a first-hand report from the small church basement; a village that heard singing under the soil.|2025
+story_ritual_75|ritual|Kenji Nakamura and the Quiet Room|The account of Kenji Nakamura, night-shift nurse, from the attic room in Fernvale; from self-lit candles to the peak at the new moon's dusk; nothing left out.|1955
+story_ritual_76|ritual|Sarah Whitmore and the Quiet Room|From the soil circle to the tall man under the soil; this is Sarah Whitmore's account from Briar Glen; without drama.|1980
+story_ritual_77|ritual|The Ring of Twelve Candles of Old Sutter — 77|From the soil circle to the tall man under the soil; this is Thomas Reed's account from Old Sutter; without drama.|1964
+story_ritual_78|ritual|The Ring of Twelve Candles of Marlbrook — 78|The account of Nathaniel Ward, cold-case researcher, from the old house of the southern village in Marlbrook; from self-lit candles to the peak at the new moon's dusk; nothing left out.|2045
+story_ritual_79|ritual|Carmen Iglesias and the Quiet Room|A statement by Carmen Iglesias about the night book that turned back and the rule "don't answer the humming; not even with a nod"; a contract renewed every ten years.|2052
+story_ritual_80|ritual|The Ring of Twelve Candles of Old Sutter — 80|The complete account of Anya Petrova; from the stone table of the cellar to the peak at the new moon's dusk; simple and documented.|1946
+story_ritual_81|ritual|Michael Trent and the Quiet Room|It happened in Stonebrook, in the early spring of 2005; Michael Trent wrote it three times; this is the third version.|1927
+story_ritual_82|ritual|Emily Carter and the Quiet Room|A true report-style story: Emily Carter, and nights when clicks from a switched-off phone came from under the soil.|1999
+story_ritual_83|ritual|The Ring of Twelve Candles of Fernvale — 83|From the soil circle to the tall man under the soil; this is Nathan Caldwell's account from Fernvale; without drama.|1951
+story_ritual_84|ritual|Margaret Holloway and the Quiet Room|From the heartbeat of the cellar to candles lit by no hand of mine; a first-hand report from the abandoned grain barn; a village that heard singing under the soil.|1980
+story_ritual_85|ritual|The Ring of Twelve Candles of Fernvale — 85|A statement by Daniel Croft about the night book that turned back and the rule "don't answer the humming; not even with a nod"; a contract renewed every ten years.|1935
+story_ritual_86|ritual|Beatrice Lane and the Quiet Room|A village that heard a twelve-person hum every night; this is the account of the city hall clerk who wrote those nights down.|2001
+story_ritual_87|ritual|Callum Rhodes and the Quiet Room|The account of Callum Rhodes, the librarian's daughter, from the roadside tool shed in Fernvale; from self-lit candles to the peak at 4 AM; nothing left out.|1933
+story_ritual_88|ritual|The Ring of Twelve Candles of Briar Glen — 88|A true report-style story: Daniel Croft, and nights when the dry tapping of the wooden table came from under the soil.|1980
+story_ritual_89|ritual|The Ring of Twelve Candles of Fernvale — 89|The account of Aaron Bishop, biology student, from the cellar under the farmhouse in Fernvale; from self-lit candles to the peak at exact midnight; nothing left out.|1985
+story_ritual_90|ritual|The Ring of Twelve Candles of Hollow Pines — 90|The complete account of Emily Carter; from the always-second teacup to the peak at 4 AM; simple and documented.|2030
+story_ritual_91|ritual|Grace Ashford and the Quiet Room|A true report-style story: Grace Ashford, and nights when the humming of a group that wasn't a group came from under the soil.|1966
+story_ritual_92|ritual|The Ring of Twelve Candles of Briar Glen — 92|The complete account of Walter Hodge; from the ring of twelve candles to the peak at exact midnight; simple and documented.|1971
+story_ritual_93|ritual|The Ring of Twelve Candles of Hollow Pines — 93|From the soil circle to the tall man under the soil; this is Kenji Nakamura's account from Hollow Pines; without drama.|1933
+story_ritual_94|ritual|Abigail Turner and the Quiet Room|The complete account of Abigail Turner; from the night book that turned back to the peak at 3 AM; simple and documented.|1993
+story_ritual_95|ritual|The Ring of Twelve Candles of Fernvale — 95|A true report-style story: Emily Carter, and nights when a rhythmless children's song came from under the soil.|1920
+story_ritual_96|ritual|The Ring of Twelve Candles of Briar Glen — 96|It happened in Briar Glen, in the late autumn of 2011; Arthur Blake wrote it three times; this is the third version.|1999
+story_ritual_97|ritual|The Ring of Twelve Candles of Hollow Pines — 97|A true report-style story: Miles Harrow, and nights when the heartbeat of the cellar came from under the soil.|1975
+story_ritual_98|ritual|The Ring of Twelve Candles of Fernvale — 98|The complete account of Nathan Caldwell; from the key without a door to the peak at 5 AM; simple and documented.|1987
+story_ritual_99|ritual|The Ring of Twelve Candles of Stonebrook — 99|A true report-style story: Aaron Bishop, and nights when leaves rustling on stone came from under the soil.|1994
+story_ritual_100|ritual|The Ring of Twelve Candles of Marlbrook — 100|A true report-style story: Sergei Malinov, and nights when soil falling from the ceiling came from under the soil.|1966
+story_doll_01|doll|The Doll's Sixth Finger|From the sound of a small cloth laugh to the sixth finger; a first-hand report from the old-house storage depot; a shop with a standing guest.|2012
+story_doll_02|doll|Three Owners, One Guest|The account of Liam O'Connor, local reporter, from grandmother's attic room in Dunmore; from the turned doll to the peak at 3 AM; nothing left out.|2015
+story_doll_03|doll|The Always-Warm Key|The complete account of Ingrid Sorensen; from the cloth doll of the last case to the peak at 3 AM; simple and documented.|1961
+story_doll_04|doll|Fog on the Inside of the Glass|A display with three owners and one guest; this is the account of a telephone company technician who stayed a year.|2140
+story_doll_05|doll|The Voice That Repeated My Answer|From the warm key to the display mirror; this is Liam O'Connor's account from Ridgeway; without drama.|1993
+story_doll_06|doll|The Arm That Rose|It happened in Pinewatch, in the midsummer of 2018; Siobhan Byrne wrote it three times; this is the third version.|2060
+story_doll_07|doll|Emily Carter and the Last Case|It happened in Dunmore, in the early spring of 2018; Emily Carter wrote it three times; this is the third version.|2059
+story_doll_08|doll|The Cloth Girl of the old-house storage depot|From the sound of cloth rustling against glass to the sixth finger; a first-hand report from the old-house storage depot; a shop with a standing guest.|2016
+story_doll_09|doll|The Cloth Girl of the old school storeroom|A display with three owners and one guest; this is the account of a telephone company technician who stayed a year.|2074
+story_doll_10|doll|The Small Cloth Laugh|A display with three owners and one guest; this is the account of a city hall clerk who stayed a year.|1997
+story_doll_11|doll|The Cloth Girl of the closed shop window|It happened in Fernvale, in the early spring of 2016; Dimitri Volkov wrote it three times; this is the third version.|2072
+story_doll_12|doll|Aaron Bishop and the Last Case|A statement by Aaron Bishop about the display mirror and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|2024
+story_doll_13|doll|The Last Display Case of Dunmore|A statement by Clara Sutton about the display mirror and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|2066
+story_doll_14|doll|Ethan Cross and the Last Case|A display with three owners and one guest; this is the account of a auto mechanic who stayed a year.|2109
+story_doll_15|doll|Kenji Nakamura and the Last Case|The complete account of Kenji Nakamura; from the key without a case to the peak at 1:15 AM; simple and documented.|2131
+story_doll_16|doll|Callum Rhodes and the Last Case|A true report-style story: Callum Rhodes, and nights when the latch of a display case opening knew the rhythm of the case.|2038
+story_doll_17|doll|Nathaniel Ward and the Last Case|From the sound of a dry cough from behind the shelf to the sixth finger; a first-hand report from the old school storeroom; a shop with a standing guest.|2074
+story_doll_18|doll|The Last Display Case of Pinewatch|It happened in Pinewatch, in the last autumn of 2005; Daniel Croft wrote it three times; this is the third version.|1989
+story_doll_19|doll|Miles Harrow and the Last Case|A display with three owners and one guest; this is the account of a village forest ranger who stayed a year.|2079
+story_doll_20|doll|The Last Display Case of Cider Mill|The complete account of Daniel Croft; from the display mirror to the peak at 4 AM; simple and documented.|2041
+story_doll_21|doll|Fiona Campbell and the Last Case|The account of Fiona Campbell, old-book translator, from the old-house storage depot in Ridgeway; from the turned doll to the peak at 3 AM; nothing left out.|2091
+story_doll_22|doll|The Last Display Case of Fernvale|It happened in Fernvale, in the midsummer of 1997; Miles Harrow wrote it three times; this is the third version.|2058
+story_doll_23|doll|The Cloth Girl of the antique shop on Main Street|The account of Melanie Stark, late-night cafe owner, from the antique shop on Main Street in Ridgeway; from the turned doll to the peak at 3 AM; nothing left out.|2099
+story_doll_24|doll|Greta Schuller and the Last Case|From the sound of wordless humming to the sixth finger; a first-hand report from the antique shop on Main Street; a shop with a standing guest.|2049
+story_doll_25|doll|Carmen Iglesias and the Last Case|The account of Carmen Iglesias, city hall clerk, from the antique shop on Main Street in Dunmore; from the turned doll to the peak at 1:15 AM; nothing left out.|2063
+story_doll_26|doll|Liam O'Connor and the Last Case|It happened in Fernvale, in the late autumn of 2013; Liam O'Connor wrote it three times; this is the third version.|2076
+story_doll_27|doll|The Last Display Case of Pinewatch — 27|A display with three owners and one guest; this is the account of a biology student who stayed a year.|2069
+story_doll_28|doll|Sergei Malinov and the Last Case|A true report-style story: Sergei Malinov, and nights when the latch of a display case opening knew the rhythm of the case.|2022
+story_doll_29|doll|The Cloth Girl of the small town museum|It happened in Dunmore, in the late autumn of 2021; Margaret Holloway wrote it three times; this is the third version.|2035
+story_doll_30|doll|The Cloth Girl of grandmother's attic room|A statement by Diego Salazar about the cloth doll of the last case and the rule "don't leave the doll facing the door at night"; a guest whose leaving was never registered.|2011
+story_doll_31|doll|Silas Grant and the Last Case|A statement by Silas Grant about the photo missing one person and the rule "don't open the last case; whatever happens"; a guest whose leaving was never registered.|1993
+story_doll_32|doll|The Last Display Case of Cider Mill — 32|A statement by Fiona Campbell about the backward wooden clock and the rule "don't leave the doll facing the door at night"; a guest whose leaving was never registered.|1994
+story_doll_33|doll|William Grayson and the Last Case|A statement by William Grayson about the photo missing one person and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|1999
+story_doll_34|doll|Abigail Turner and the Last Case|From the warm key to the display mirror; this is Abigail Turner's account from Ridgeway; without drama.|2021
+story_doll_35|doll|Louise Gardiner and the Last Case|The complete account of Louise Gardiner; from the cloth doll of the last case to the peak at 3 AM; simple and documented.|2034
+story_doll_36|doll|The Last Display Case of Cider Mill — 36|The account of Silas Grant, city hall clerk, from the small town museum in Cider Mill; from the turned doll to the peak at 3:20 AM; nothing left out.|1998
+story_doll_37|doll|Alistair Murray and the Last Case|The complete account of Alistair Murray; from the key without a case to the peak at 2:30 AM; simple and documented.|2039
+story_doll_38|doll|Thomas Reed and the Last Case|A true report-style story: Thomas Reed, and nights when the ring of a small metal bell knew the rhythm of the case.|2040
+story_doll_39|doll|Vera Lindqvist and the Last Case|A true report-style story: Vera Lindqvist, and nights when a dry cough from behind the shelf knew the rhythm of the case.|1962
+story_doll_40|doll|The Last Display Case of Dunmore — 40|It happened in Dunmore, in the early spring of 1997; Carmen Iglesias wrote it three times; this is the third version.|2035
+story_doll_41|doll|Siobhan Byrne and the Last Case|A display with three owners and one guest; this is the account of a biology student who stayed a year.|2040
+story_doll_42|doll|The Last Display Case of Pinewatch — 42|The account of Liam O'Connor, city hall clerk, from the small town museum in Pinewatch; from the turned doll to the peak at 3 AM; nothing left out.|2020
+story_doll_43|doll|Grace Ashford and the Last Case|From the sound of the slow clink of cups to the sixth finger; a first-hand report from the old-house storage depot; a shop with a standing guest.|2016
+story_doll_44|doll|The Last Display Case of Old Sutter|A display with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2048
+story_doll_45|doll|The Last Display Case of Dunmore — 45|A display with three owners and one guest; this is the account of a auto mechanic who stayed a year.|2053
+story_doll_46|doll|Sarah Whitmore and the Last Case|The account of Sarah Whitmore, old-book translator, from the old-house storage depot in Fernvale; from the turned doll to the peak at 2:30 AM; nothing left out.|2064
+story_doll_47|doll|George Mallory and the Last Case|It happened in Pinewatch, in the midsummer of 2018; George Mallory wrote it three times; this is the third version.|2016
+story_doll_48|doll|Michael Trent and the Last Case|It happened in Pinewatch, in the first winter of 2018; Michael Trent wrote it three times; this is the third version.|2021
+story_doll_49|doll|The Last Display Case of Ridgeway|From the warm key to the display mirror; this is Rebecca Sawyer's account from Ridgeway; without drama.|2048
+story_doll_50|doll|The Last Display Case of Ridgeway — 50|From the warm key to the display mirror; this is Silas Grant's account from Ridgeway; without drama.|2061
+story_doll_51|doll|Robert Kelsey and the Last Case|From the sound of a dry cough from behind the shelf to the sixth finger; a first-hand report from the small town museum; a shop with a standing guest.|2016
+story_doll_52|doll|The Last Display Case of Pinewatch — 52|A true report-style story: Aaron Bishop, and nights when the slow clink of cups knew the rhythm of the case.|2070
+story_doll_53|doll|Otto Brandt and the Last Case|A display with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2005
+story_doll_54|doll|Peter Winton and the Last Case|It happened in Pinewatch, in the last autumn of 1997; Peter Winton wrote it three times; this is the third version.|2020
+story_doll_55|doll|The Last Display Case of Cider Mill — 55|From the warm key to the display mirror; this is Alistair Murray's account from Cider Mill; without drama.|2059
+story_doll_56|doll|Dimitri Volkov and the Last Case|A statement by Dimitri Volkov about the display mirror and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|2051
+story_doll_57|doll|Rebecca Sawyer and the Last Case|A true report-style story: Rebecca Sawyer, and nights when wordless humming knew the rhythm of the case.|2062
+story_doll_58|doll|The Last Display Case of Fernvale — 58|A true report-style story: James Whitaker, and nights when wordless humming knew the rhythm of the case.|2020
+story_doll_59|doll|The Last Display Case of Dunmore — 59|The account of Rebecca Sawyer, the librarian's daughter, from grandmother's attic room in Dunmore; from the turned doll to the peak at 1:15 AM; nothing left out.|1986
+story_doll_60|doll|Yuki Aoyama and the Last Case|From the warm key to the display mirror; this is Yuki Aoyama's account from Old Sutter; without drama.|2028
+story_doll_61|doll|The Last Display Case of Dunmore — 61|The account of Peter Winton, night guard, from the old-house storage depot in Dunmore; from the turned doll to the peak at 1:15 AM; nothing left out.|2047
+story_doll_62|doll|Margaret Holloway and the Last Case|From the warm key to the display mirror; this is Margaret Holloway's account from Old Sutter; without drama.|2112
+story_doll_63|doll|The Last Display Case of Fernvale — 63|A statement by Michael Trent about the photo missing one person and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|2052
+story_doll_64|doll|The Last Display Case of Cider Mill — 64|A statement by Ethan Cross about the cloth doll of the last case and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|2021
+story_doll_65|doll|Nathan Caldwell and the Last Case|From the warm key to the display mirror; this is Nathan Caldwell's account from Fernvale; without drama.|2058
+story_doll_66|doll|The Last Display Case of Pinewatch — 66|A display with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2069
+story_doll_67|doll|Nikolai Baranov and the Last Case|A display with three owners and one guest; this is the account of a biology student who stayed a year.|2016
+story_doll_68|doll|The Last Display Case of Fernvale — 68|A statement by Peter Winton about the backward wooden clock and the rule "don't open the last case; whatever happens"; a guest whose leaving was never registered.|2013
+story_doll_69|doll|Naoko Ishida and the Last Case|The account of Naoko Ishida, archive clerk, from the old-house storage depot in Pinewatch; from the turned doll to the peak at 1:15 AM; nothing left out.|2047
+story_doll_70|doll|The Last Display Case of Cider Mill — 70|The complete account of William Grayson; from the cloth doll of the last case to the peak at 4 AM; simple and documented.|2045
+story_doll_71|doll|Helen Marsh and the Last Case|From the sound of clicks from a switched-off phone to the sixth finger; a first-hand report from the small town museum; a shop with a standing guest.|2003
+story_doll_72|doll|Nora Ellison and the Last Case|A true report-style story: Nora Ellison, and nights when clicks from a switched-off phone knew the rhythm of the case.|2019
+story_doll_73|doll|The Last Display Case of Ridgeway — 73|The complete account of Nikolai Baranov; from the photo missing one person to the peak at 4 AM; simple and documented.|2001
+story_doll_74|doll|The Last Display Case of Dunmore — 74|It happened in Dunmore, in the midsummer of 2011; Callum Rhodes wrote it three times; this is the third version.|2034
+story_doll_75|doll|The Last Display Case of Dunmore — 75|A true report-style story: Naoko Ishida, and nights when a small cloth laugh knew the rhythm of the case.|2018
+story_doll_76|doll|The Last Display Case of Fernvale — 76|A true report-style story: Otto Brandt, and nights when cloth rustling against glass knew the rhythm of the case.|2023
+story_doll_77|doll|The Last Display Case of Pinewatch — 77|It happened in Pinewatch, in the late autumn of 1999; Aaron Bishop wrote it three times; this is the third version.|2029
+story_doll_78|doll|The Last Display Case of Dunmore — 78|A display with three owners and one guest; this is the account of a late-night cafe owner who stayed a year.|2005
+story_doll_79|doll|Douglas Kerr and the Last Case|The complete account of Douglas Kerr; from the photo missing one person to the peak at 4 AM; simple and documented.|2068
+story_doll_80|doll|The Last Display Case of Cider Mill — 80|The complete account of Nathan Caldwell; from the display mirror to the peak at 4 AM; simple and documented.|2048
+story_doll_81|doll|The Last Display Case of Old Sutter — 81|The account of Naoko Ishida, cold-case researcher, from grandmother's attic room in Old Sutter; from the turned doll to the peak at 2:30 AM; nothing left out.|2023
+story_doll_82|doll|The Last Display Case of Dunmore — 82|A display with three owners and one guest; this is the account of a night-shift nurse who stayed a year.|2059
+story_doll_83|doll|The Last Display Case of Ridgeway — 83|A statement by Vera Lindqvist about the key without a case and the rule "don't lower the doll's arm; lowering means inviting"; a guest whose leaving was never registered.|1998
+story_doll_84|doll|Luca Ferretti and the Last Case|The complete account of Luca Ferretti; from the always-full teacup to the peak at 1:15 AM; simple and documented.|2113
+story_doll_85|doll|The Last Display Case of Cider Mill — 85|A display with three owners and one guest; this is the account of a medical device technician who stayed a year.|2104
+story_doll_86|doll|The Last Display Case of Cider Mill — 86|A display with three owners and one guest; this is the account of a old-book translator who stayed a year.|2061
+story_doll_87|doll|The Last Display Case of Pinewatch — 87|It happened in Pinewatch, in the midsummer of 2021; Abigail Turner wrote it three times; this is the third version.|2039
+story_doll_88|doll|Katya Orlova and the Last Case|The complete account of Katya Orlova; from the cloth doll of the last case to the peak at 1:15 AM; simple and documented.|2017
+story_doll_89|doll|Hiroshi Tanaka and the Last Case|A statement by Hiroshi Tanaka about the display mirror and the rule "don't leave the doll facing the door at night"; a guest whose leaving was never registered.|2089
+story_doll_90|doll|The Last Display Case of Old Sutter — 90|A statement by Michael Trent about the cloth doll of the last case and the rule "don't open the last case; whatever happens"; a guest whose leaving was never registered.|2007
+story_doll_91|doll|The Last Display Case of Fernvale — 91|The complete account of Alistair Murray; from the backward wooden clock to the peak at 3 AM; simple and documented.|2031
+story_doll_92|doll|The Last Display Case of Fernvale — 92|A true report-style story: Thomas Reed, and nights when clicks from a switched-off phone knew the rhythm of the case.|1989
+story_doll_93|doll|Jonathan Pike and the Last Case|A display with three owners and one guest; this is the account of a city hall clerk who stayed a year.|1997
+story_doll_94|doll|The Last Display Case of Ridgeway — 94|It happened in Ridgeway, in the early spring of 2021; Kenji Nakamura wrote it three times; this is the third version.|2074
+story_doll_95|doll|The Last Display Case of Pinewatch — 95|From the sound of a small cloth laugh to the sixth finger; a first-hand report from the closed shop window; a shop with a standing guest.|2033
+story_doll_96|doll|The Last Display Case of Ridgeway — 96|From the sound of the latch of a display case opening to the sixth finger; a first-hand report from the small town museum; a shop with a standing guest.|1992
+story_doll_97|doll|The Last Display Case of Dunmore — 97|It happened in Dunmore, in the first winter of 2018; Fiona Campbell wrote it three times; this is the third version.|2057
+story_doll_98|doll|The Last Display Case of Dunmore — 98|From the warm key to the display mirror; this is Sergei Malinov's account from Dunmore; without drama.|2053
+story_doll_99|doll|Melanie Stark and the Last Case|A true report-style story: Melanie Stark, and nights when the ring of a small metal bell knew the rhythm of the case.|1987
+story_doll_100|doll|Henry Basker and the Last Case|The account of Henry Basker, household goods seller, from the small town museum in Fernvale; from the turned doll to the peak at 4 AM; nothing left out.|2046
+story_forest_01|forest|The Voice Behind the Trees|A statement by Mateo Ortega about the key without a gate and the rule "don't answer the second footprint"; a contract renewed every ten years.|2010
+story_forest_02|forest|The Tall Man of Pinewatch's Woods|The account of Nora Ellison, night-shift nurse, from the woods at the village edge in Pinewatch; from the growing path to the peak at 5 AM; nothing left out.|2025
+story_forest_03|forest|The Rule of "Before 5 AM"|Woods that gained one tree every night; this is the account of the archive clerk who wrote those nights down.|2000
+story_forest_04|forest|James Whitaker and the Pine Woods|Woods that gained one tree every night; this is the account of the telephone company technician who wrote those nights down.|2042
+story_forest_05|forest|The Second Footprint|From the leaf circle to the tall man of the woods; this is Miles Harrow's account from Marlbrook; without drama.|1985
+story_forest_06|forest|The Rule of "Before 3 AM"|The complete account of Thomas Reed; from the night book that turned back to the peak at 3 AM; simple and documented.|2027
+story_forest_07|forest|The Hundred-Year Contract|The complete account of Greta Schuller; from the key without a gate to the peak at 1 AM; simple and documented.|1953
+story_forest_08|forest|The Tree That Counted Short|A statement by Alice Pemberton about the nightly map of the path and the rule "count the path; don't forget to count the way back"; a contract renewed every ten years.|2062
+story_forest_09|forest|Road Number Seven of Cider Mill|A statement by Nora Ellison about the key without a gate and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|1965
+story_forest_10|forest|The Rule of "Before the last dusk of autumn"|From the leaf circle to the tall man of the woods; this is Imogen Fletcher's account from Marlbrook; without drama.|2033
+story_forest_11|forest|The Tall Man of Wolf Creek's Woods|The complete account of Nora Ellison; from the night book that turned back to the peak at 3 AM; simple and documented.|1966
+story_forest_12|forest|The Forest Gate|From the leaf circle to the tall man of the woods; this is Arthur Blake's account from Marlbrook; without drama.|1959
+story_forest_13|forest|The Tall Man of Cider Mill's Woods|A true report-style story: Jonathan Pike, and nights when the ring of a small metal bell came from behind the trees.|2017
+story_forest_14|forest|Road Number Seven of Pinewatch|From the leaf circle to the tall man of the woods; this is Alice Pemberton's account from Pinewatch; without drama.|2013
+story_forest_15|forest|The Path That Grew Longer|A true report-style story: Callum Rhodes, and nights when a small cloth laugh came from behind the trees.|2019
+story_forest_16|forest|The Rule of "Before 1 AM"|From wet steps on leaves to the extra curve of the seventh night; a first-hand report from the northern pine woods; a village whose woods grew longer.|2006
+story_forest_17|forest|Road Number Seven of Wolf Creek|It happened in Wolf Creek, in the first winter of 2013; Peter Winton wrote it three times; this is the third version.|1990
+story_forest_18|forest|Road Number Seven of Marlbrook|It happened in Marlbrook, in the late autumn of 2016; Kenji Nakamura wrote it three times; this is the third version.|2014
+story_forest_19|forest|Road Number Seven of Hollow Pines|The account of James Whitaker, local reporter, from the woods at the village edge in Hollow Pines; from the growing path to the peak at 1 AM; nothing left out.|2031
+story_forest_20|forest|The Tall Man of Hollow Pines's Woods|From the ring of a small metal bell to the extra curve of the seventh night; a first-hand report from the woods at the village edge; a village whose woods grew longer.|2057
+story_forest_21|forest|Naoko Ishida and the Pine Woods|Woods that gained one tree every night; this is the account of the household goods seller who wrote those nights down.|2067
+story_forest_22|forest|Bianca Moretti and the Pine Woods|From leaves rustling on leaves to the extra curve of the seventh night; a first-hand report from the woods at the village edge; a village whose woods grew longer.|2012
+story_forest_23|forest|Kenji Nakamura and the Pine Woods|Woods that gained one tree every night; this is the account of the city hall clerk who wrote those nights down.|2038
+story_forest_24|forest|The Tall Man of Marlbrook's Woods|Woods that gained one tree every night; this is the account of the late-night cafe owner who wrote those nights down.|1970
+story_forest_25|forest|Diego Salazar and the Pine Woods|From a rhythmless lullaby to the extra curve of the seventh night; a first-hand report from the woods at the village edge; a village whose woods grew longer.|2007
+story_forest_26|forest|George Mallory and the Pine Woods|From a small cloth laugh to the extra curve of the seventh night; a first-hand report from the old lumberjack path; a village whose woods grew longer.|2027
+story_forest_27|forest|Sarah Whitmore and the Pine Woods|The account of Sarah Whitmore, medical device technician, from the old lumberjack path in Wolf Creek; from the growing path to the peak at 1 AM; nothing left out.|1962
+story_forest_28|forest|Sergei Malinov and the Pine Woods|A statement by Sergei Malinov about the trunk note and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|2067
+story_forest_29|forest|Road Number Seven of Pinewatch — 29|The complete account of Bianca Moretti; from the second footprint to the peak at 5 AM; simple and documented.|1983
+story_forest_30|forest|Fiona Campbell and the Pine Woods|It happened in Cider Mill, in the early spring of 2003; Fiona Campbell wrote it three times; this is the third version.|1962
+story_forest_31|forest|William Grayson and the Pine Woods|From wet steps on leaves to the extra curve of the seventh night; a first-hand report from the field of bent cedars; a village whose woods grew longer.|1990
+story_forest_32|forest|Katya Orlova and the Pine Woods|From the leaf circle to the tall man of the woods; this is Katya Orlova's account from Marlbrook; without drama.|1996
+story_forest_33|forest|Mateo Ortega and the Pine Woods|A statement by Mateo Ortega about the key without a gate and the rule "count the path; don't forget to count the way back"; a contract renewed every ten years.|2005
+story_forest_34|forest|Road Number Seven of Marlbrook — 34|From the leaf circle to the tall man of the woods; this is Sarah Whitmore's account from Marlbrook; without drama.|2024
+story_forest_35|forest|Julia Fenwick and the Pine Woods|The account of Julia Fenwick, late-night cafe owner, from the old lumberjack path in Hollow Pines; from the growing path to the peak at 3 AM; nothing left out.|1967
+story_forest_36|forest|Daniel Croft and the Pine Woods|The account of Daniel Croft, archive clerk, from the woods below the stone mountain in Cider Mill; from the growing path to the peak at midnight; nothing left out.|1999
+story_forest_37|forest|Road Number Seven of Briar Glen|The account of Fiona Campbell, local reporter, from the woods below the stone mountain in Briar Glen; from the growing path to the peak at 1 AM; nothing left out.|1973
+story_forest_38|forest|Road Number Seven of Hollow Pines — 38|From the leaf circle to the tall man of the woods; this is Fiona Campbell's account from Hollow Pines; without drama.|1987
+story_forest_39|forest|Nora Ellison and the Pine Woods|From the leaf circle to the tall man of the woods; this is Nora Ellison's account from Wolf Creek; without drama.|1990
+story_forest_40|forest|Nathan Caldwell and the Pine Woods|From the leaf circle to the tall man of the woods; this is Nathan Caldwell's account from Pinewatch; without drama.|1963
+story_forest_41|forest|Tessa Vernon and the Pine Woods|The account of Tessa Vernon, old-book translator, from the northern pine woods in Wolf Creek; from the growing path to the peak at 1 AM; nothing left out.|1958
+story_forest_42|forest|The Tall Man of Briar Glen's Woods|The account of Walter Hodge, auto mechanic, from the woods below the stone mountain in Briar Glen; from the growing path to the peak at the last dusk of autumn; nothing left out.|2029
+story_forest_43|forest|Thomas Reed and the Pine Woods|From the leaf circle to the tall man of the woods; this is Thomas Reed's account from Briar Glen; without drama.|2009
+story_forest_44|forest|Rebecca Sawyer and the Pine Woods|A true report-style story: Rebecca Sawyer, and nights when the ring of a small metal bell came from behind the trees.|2030
+story_forest_45|forest|The Rule of "Before midnight"|A statement by Douglas Kerr about the key without a gate and the rule "don't look at the southern trees"; a contract renewed every ten years.|2007
+story_forest_46|forest|Michael Trent and the Pine Woods|A statement by Michael Trent about the second footprint and the rule "don't answer the second footprint"; a contract renewed every ten years.|2045
+story_forest_47|forest|Road Number Seven of Pinewatch — 47|From the leaf circle to the tall man of the woods; this is Mateo Ortega's account from Pinewatch; without drama.|2012
+story_forest_48|forest|Road Number Seven of Hollow Pines — 48|It happened in Hollow Pines, in the last autumn of 2013; Nora Ellison wrote it three times; this is the third version.|2051
+story_forest_49|forest|Road Number Seven of Cider Mill — 49|It happened in Cider Mill, in the late autumn of 2016; William Grayson wrote it three times; this is the third version.|1962
+story_forest_50|forest|Callum Rhodes and the Pine Woods|A true report-style story: Callum Rhodes, and nights when leaves rustling on leaves came from behind the trees.|2017
+story_forest_51|forest|Carmen Iglesias and the Pine Woods|Woods that gained one tree every night; this is the account of the city hall clerk who wrote those nights down.|2002
+story_forest_52|forest|Road Number Seven of Pinewatch — 52|From a small cloth laugh to the extra curve of the seventh night; a first-hand report from the woods at the village edge; a village whose woods grew longer.|2033
+story_forest_53|forest|Road Number Seven of Briar Glen — 53|From the leaf circle to the tall man of the woods; this is Fiona Campbell's account from Briar Glen; without drama.|2026
+story_forest_54|forest|Ethan Cross and the Pine Woods|The account of Ethan Cross, the librarian's daughter, from the woods at the village edge in Hollow Pines; from the growing path to the peak at 5 AM; nothing left out.|1959
+story_forest_55|forest|Jonathan Pike and the Pine Woods|From the leaf circle to the tall man of the woods; this is Jonathan Pike's account from Cider Mill; without drama.|2026
+story_forest_56|forest|Road Number Seven of Cider Mill — 56|It happened in Cider Mill, in the midsummer of 2005; James Whitaker wrote it three times; this is the third version.|2031
+story_forest_57|forest|Eleanor Price and the Pine Woods|A true report-style story: Eleanor Price, and nights when the ring of a small metal bell came from behind the trees.|2040
+story_forest_58|forest|Road Number Seven of Briar Glen — 58|From the leaf circle to the tall man of the woods; this is Nathan Caldwell's account from Briar Glen; without drama.|1998
+story_forest_59|forest|Imogen Fletcher and the Pine Woods|From leaves rustling on leaves to the extra curve of the seventh night; a first-hand report from the woods below the stone mountain; a village whose woods grew longer.|2037
+story_forest_60|forest|Lars Andersen and the Pine Woods|From wordless humming to the extra curve of the seventh night; a first-hand report from the field of bent cedars; a village whose woods grew longer.|1982
+story_forest_61|forest|Melanie Stark and the Pine Woods|The complete account of Melanie Stark; from the lamp of road number seven to the peak at 3 AM; simple and documented.|2032
+story_forest_62|forest|Robert Kelsey and the Pine Woods|A statement by Robert Kelsey about the nightly map of the path and the rule "leave the woods before 5 AM"; a contract renewed every ten years.|2029
+story_forest_63|forest|Road Number Seven of Marlbrook — 63|A statement by Jonathan Pike about the nightly map of the path and the rule "don't look at the southern trees"; a contract renewed every ten years.|1981
+story_forest_64|forest|Road Number Seven of Cider Mill — 64|The account of Robert Kelsey, electrician, from the old lumberjack path in Cider Mill; from the growing path to the peak at 5 AM; nothing left out.|2031
+story_forest_65|forest|Road Number Seven of Pinewatch — 65|From the leaf circle to the tall man of the woods; this is Katya Orlova's account from Pinewatch; without drama.|2008
+story_forest_66|forest|Road Number Seven of Wolf Creek — 66|The account of Kenji Nakamura, auto mechanic, from forest road number seven in Wolf Creek; from the growing path to the peak at midnight; nothing left out.|2000
+story_forest_67|forest|Road Number Seven of Cider Mill — 67|From a small cloth laugh to the extra curve of the seventh night; a first-hand report from the woods at the village edge; a village whose woods grew longer.|1988
+story_forest_68|forest|Peter Winton and the Pine Woods|The account of Peter Winton, night-shift nurse, from the woods at the village edge in Pinewatch; from the growing path to the peak at midnight; nothing left out.|2005
+story_forest_69|forest|Otto Brandt and the Pine Woods|The account of Otto Brandt, old-book translator, from the field of bent cedars in Cider Mill; from the growing path to the peak at 3 AM; nothing left out.|1993
+story_forest_70|forest|Road Number Seven of Briar Glen — 70|It happened in Briar Glen, in the first winter of 1997; Eleanor Price wrote it three times; this is the third version.|2037
+story_forest_71|forest|Helen Marsh and the Pine Woods|The complete account of Helen Marsh; from the night book that turned back to the peak at the last dusk of autumn; simple and documented.|2011
+story_forest_72|forest|Road Number Seven of Pinewatch — 72|A true report-style story: Mateo Ortega, and nights when a rhythmless lullaby came from behind the trees.|1968
+story_forest_73|forest|Alice Pemberton and the Pine Woods|A true report-style story: Alice Pemberton, and nights when leaves rustling on leaves came from behind the trees.|2020
+story_forest_74|forest|Road Number Seven of Cider Mill — 74|A true report-style story: Robert Kelsey, and nights when the ring of a small metal bell came from behind the trees.|1991
+story_forest_75|forest|Arthur Blake and the Pine Woods|The account of Arthur Blake, archive clerk, from the woods at the village edge in Marlbrook; from the growing path to the peak at 3 AM; nothing left out.|2092
+story_forest_76|forest|Luca Ferretti and the Pine Woods|Woods that gained one tree every night; this is the account of the librarian's daughter who wrote those nights down.|2012
+story_forest_77|forest|Abigail Turner and the Pine Woods|A true report-style story: Abigail Turner, and nights when a rhythmless lullaby came from behind the trees.|1968
+story_forest_78|forest|Road Number Seven of Marlbrook — 78|The complete account of Michael Trent; from the nightly map of the path to the peak at 3 AM; simple and documented.|1968
+story_forest_79|forest|Road Number Seven of Briar Glen — 79|From the leaf circle to the tall man of the woods; this is Jonathan Pike's account from Briar Glen; without drama.|2010
+story_forest_80|forest|Road Number Seven of Pinewatch — 80|From the leaf circle to the tall man of the woods; this is Abigail Turner's account from Pinewatch; without drama.|1983
+story_forest_81|forest|Road Number Seven of Wolf Creek — 81|From the leaf circle to the tall man of the woods; this is Julia Fenwick's account from Wolf Creek; without drama.|1971
+story_forest_82|forest|Greta Schuller and the Pine Woods|A statement by Greta Schuller about the second footprint and the rule "don't answer the second footprint"; a contract renewed every ten years.|2016
+story_forest_83|forest|Road Number Seven of Cider Mill — 83|It happened in Cider Mill, in the midsummer of 2013; Nathan Caldwell wrote it three times; this is the third version.|1986
+story_forest_84|forest|Road Number Seven of Pinewatch — 84|The complete account of Arthur Blake; from the key without a gate to the peak at midnight; simple and documented.|2027
+story_forest_85|forest|Louise Gardiner and the Pine Woods|From wordless humming to the extra curve of the seventh night; a first-hand report from the woods at the village edge; a village whose woods grew longer.|2003
+story_forest_86|forest|Road Number Seven of Hollow Pines — 86|Woods that gained one tree every night; this is the account of the telephone company technician who wrote those nights down.|2040
+story_forest_87|forest|Road Number Seven of Wolf Creek — 87|Woods that gained one tree every night; this is the account of the late-night cafe owner who wrote those nights down.|2023
+story_forest_88|forest|Douglas Kerr and the Pine Woods|A statement by Douglas Kerr about the lamp of road number seven and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|2066
+story_forest_89|forest|Road Number Seven of Pinewatch — 89|A true report-style story: Arthur Blake, and nights when leaves rustling on leaves came from behind the trees.|1989
+story_forest_90|forest|Silas Grant and the Pine Woods|From a small cloth laugh to the extra curve of the seventh night; a first-hand report from the northern pine woods; a village whose woods grew longer.|2021
+story_forest_91|forest|Road Number Seven of Pinewatch — 91|The account of Imogen Fletcher, night guard, from the field of bent cedars in Pinewatch; from the growing path to the peak at 3 AM; nothing left out.|2047
+story_forest_92|forest|Road Number Seven of Hollow Pines — 92|It happened in Hollow Pines, in the last autumn of 1997; Lars Andersen wrote it three times; this is the third version.|2010
+story_forest_93|forest|Yuki Aoyama and the Pine Woods|From the leaf circle to the tall man of the woods; this is Yuki Aoyama's account from Cider Mill; without drama.|2015
+story_forest_94|forest|Road Number Seven of Briar Glen — 94|From the leaf circle to the tall man of the woods; this is Lars Andersen's account from Briar Glen; without drama.|2035
+story_forest_95|forest|Grace Ashford and the Pine Woods|The complete account of Grace Ashford; from the trunk note to the peak at midnight; simple and documented.|1953
+story_forest_96|forest|Nathaniel Ward and the Pine Woods|From a rhythmless lullaby to the extra curve of the seventh night; a first-hand report from the field of bent cedars; a village whose woods grew longer.|2027
+story_forest_97|forest|Road Number Seven of Wolf Creek — 97|The complete account of Sarah Whitmore; from the trunk note to the peak at 5 AM; simple and documented.|2015
+story_forest_98|forest|Alistair Murray and the Pine Woods|From a small cloth laugh to the extra curve of the seventh night; a first-hand report from forest road number seven; a village whose woods grew longer.|1979
+story_forest_99|forest|Road Number Seven of Briar Glen — 99|The account of Abigail Turner, magazine seller's sister, from the northern pine woods in Briar Glen; from the growing path to the peak at 3 AM; nothing left out.|2020
+story_forest_100|forest|Road Number Seven of Wolf Creek — 100|From the leaf circle to the tall man of the woods; this is Imogen Fletcher's account from Wolf Creek; without drama.|2012
+story_creature_01|creature|Douglas Kerr and the Northern Slope|The complete account of Douglas Kerr; from the key without a cabin to the peak at 2:20 AM; simple and documented.|2032
+story_creature_02|creature|The Voice Behind the Stones|From leaves rustling on leaves to the extra print of the seventh night; a first-hand report from the fishing cabin by the river; a village whose valley grew longer.|2089
+story_creature_03|creature|The Second Footprint|A valley that gained one step every night; this is the account of the archive clerk who wrote those nights down.|2056
+story_creature_04|creature|The Tall Man of Harbor's End's Valley|A statement by Sergei Malinov about the lamp of post number two and the rule "don't look at the northern stones"; a contract renewed every ten years.|2052
+story_creature_05|creature|The Hundred-Year Contract|From wet steps on stone to the extra print of the seventh night; a first-hand report from the northern slope of the stone mountain; a village whose valley grew longer.|2003
+story_creature_06|creature|The Cabin on Trail Three|The account of Grace Ashford, local reporter, from the fishing cabin by the river in Grayfield; from the growing print to the peak at 3:03 AM; nothing left out.|2034
+story_creature_07|creature|The Stone That Counted Short|A statement by Dimitri Volkov about the key without a cabin and the rule "don't answer the second footprint"; a contract renewed every ten years.|1937
+story_creature_08|creature|The Rule of "Before 2:20 AM"|It happened in Old Sutter, in the first winter of 2005; Carmen Iglesias wrote it three times; this is the third version.|2071
+story_creature_09|creature|The Tall Print of Harbor's End|The complete account of Liam O'Connor; from the second footprint to the peak at 4:40 AM; simple and documented.|2012
+story_creature_10|creature|The Tall Man of Old Sutter's Valley|It happened in Old Sutter, in the late autumn of 2011; Mateo Ortega wrote it three times; this is the third version.|2024
+story_creature_11|creature|Siobhan Byrne and the Northern Slope|A statement by Siobhan Byrne about the key without a cabin and the rule "don't answer the second footprint"; a contract renewed every ten years.|2017
+story_creature_12|creature|The Tall Print of Wolf Creek|The account of Carmen Iglesias, the librarian's daughter, from lookout post number two in Wolf Creek; from the growing print to the peak at 1:50 AM; nothing left out.|1980
+story_creature_13|creature|The Tall Print of Grayfield|The complete account of Robert Kelsey; from the key without a cabin to the peak at 1:50 AM; simple and documented.|2040
+story_creature_14|creature|The Tall Print of Pinewatch|A true report-style story: Imogen Fletcher, and nights when the ring of a small metal bell came from behind the stones.|2047
+story_creature_15|creature|Clara Sutton and the Northern Slope|From leaves rustling on leaves to the extra print of the seventh night; a first-hand report from the fishing cabin by the river; a village whose valley grew longer.|1983
+story_creature_16|creature|The Rule of "Before 1:50 AM"|The account of Vera Lindqvist, village forest ranger, from the farmhouse at the end of the valley in Wolf Creek; from the growing print to the peak at 1:50 AM; nothing left out.|2089
+story_creature_17|creature|The Tall Print of Fernvale|A statement by Imogen Fletcher about the key without a cabin and the rule "leave the valley before 1:50 AM"; a contract renewed every ten years.|2002
+story_creature_18|creature|The Path That Grew Longer|A statement by Alice Pemberton about the lamp of post number two and the rule "leave the valley before 2:20 AM"; a contract renewed every ten years.|1998
+story_creature_19|creature|Henry Basker and the Northern Slope|From the leaf circle to the tall man of the valley; this is Henry Basker's account from Pinewatch; without drama.|2046
+story_creature_20|creature|Alistair Murray and the Northern Slope|A statement by Alistair Murray about the second footprint and the rule "count the tall prints; don't forget to count the way back"; a contract renewed every ten years.|2027
+story_creature_21|creature|Arthur Blake and the Northern Slope|The complete account of Arthur Blake; from the lamp of post number two to the peak at 4:40 AM; simple and documented.|2003
+story_creature_22|creature|Aaron Bishop and the Northern Slope|A true report-style story: Aaron Bishop, and nights when the snap of a breaking branch came from behind the stones.|2049
+story_creature_23|creature|The Tall Man of Fernvale's Valley|The complete account of Nathaniel Ward; from the wall note to the peak at 4:40 AM; simple and documented.|1981
+story_creature_24|creature|Ingrid Sorensen and the Northern Slope|From the leaf circle to the tall man of the valley; this is Ingrid Sorensen's account from Harbor's End; without drama.|2025
+story_creature_25|creature|The Rule of "Before 3:03 AM"|From wet steps on stone to the extra print of the seventh night; a first-hand report from the wooden house at the woods' edge; a village whose valley grew longer.|1970
+story_creature_26|creature|The Tall Man of Pinewatch's Valley|A valley that gained one step every night; this is the account of the librarian's daughter who wrote those nights down.|2094
+story_creature_27|creature|The Tall Man of Wolf Creek's Valley|The complete account of William Grayson; from the wall note to the peak at 3:03 AM; simple and documented.|2039
+story_creature_28|creature|Emily Carter and the Northern Slope|The complete account of Emily Carter; from the nightly map of the path to the peak at 1:50 AM; simple and documented.|2031
+story_creature_29|creature|Carmen Iglesias and the Northern Slope|From the leaf circle to the tall man of the valley; this is Carmen Iglesias's account from Pinewatch; without drama.|1983
+story_creature_30|creature|The Rule of "Before 4:40 AM"|A statement by Fiona Campbell about the night book that turned back and the rule "don't answer the second footprint"; a contract renewed every ten years.|2049
+story_creature_31|creature|The Tall Man of Grayfield's Valley|A valley that gained one step every night; this is the account of the local reporter who wrote those nights down.|1998
+story_creature_32|creature|Walter Hodge and the Northern Slope|A valley that gained one step every night; this is the account of the schoolteacher who wrote those nights down.|1956
+story_creature_33|creature|Silas Grant and the Northern Slope|From the leaf circle to the tall man of the valley; this is Silas Grant's account from Grayfield; without drama.|2042
+story_creature_34|creature|Callum Rhodes and the Northern Slope|From wordless humming to the extra print of the seventh night; a first-hand report from lookout post number two; a village whose valley grew longer.|1989
+story_creature_35|creature|The Tall Print of Grayfield — 35|The complete account of Carmen Iglesias; from the lamp of post number two to the peak at 2:20 AM; simple and documented.|2015
+story_creature_36|creature|Robert Kelsey and the Northern Slope|The account of Robert Kelsey, night-shift nurse, from the northern slope of the stone mountain in Fernvale; from the growing print to the peak at 4:40 AM; nothing left out.|1974
+story_creature_37|creature|Michael Trent and the Northern Slope|A true report-style story: Michael Trent, and nights when the ring of a small metal bell came from behind the stones.|2045
+story_creature_38|creature|Grace Ashford and the Northern Slope|From a rhythmless lullaby to the extra print of the seventh night; a first-hand report from the farmhouse at the end of the valley; a village whose valley grew longer.|2129
+story_creature_39|creature|The Rule of "Before 3:33 AM"|From the leaf circle to the tall man of the valley; this is Callum Rhodes's account from Fernvale; without drama.|2062
+story_creature_40|creature|Lars Andersen and the Northern Slope|The account of Lars Andersen, magazine seller's sister, from the fishing cabin by the river in Harbor's End; from the growing print to the peak at 1:50 AM; nothing left out.|2027
+story_creature_41|creature|The Tall Print of Old Sutter|A true report-style story: Henry Basker, and nights when the snap of a breaking branch came from behind the stones.|2047
+story_creature_42|creature|The Tall Print of Fernvale — 42|The complete account of Douglas Kerr; from the lamp of post number two to the peak at 4:40 AM; simple and documented.|2093
+story_creature_43|creature|Hiroshi Tanaka and the Northern Slope|A true report-style story: Hiroshi Tanaka, and nights when the ring of a small metal bell came from behind the stones.|2035
+story_creature_44|creature|The Tall Print of Old Sutter — 44|The complete account of Lars Andersen; from the wall note to the peak at 4:40 AM; simple and documented.|2066
+story_creature_45|creature|Nathan Caldwell and the Northern Slope|A valley that gained one step every night; this is the account of the archive clerk who wrote those nights down.|2026
+story_creature_46|creature|Rebecca Sawyer and the Northern Slope|From the leaf circle to the tall man of the valley; this is Rebecca Sawyer's account from Wolf Creek; without drama.|2017
+story_creature_47|creature|Helen Marsh and the Northern Slope|It happened in Harbor's End, in the late autumn of 1999; Helen Marsh wrote it three times; this is the third version.|2082
+story_creature_48|creature|The Tall Print of Grayfield — 48|From the snap of a breaking branch to the extra print of the seventh night; a first-hand report from lookout post number two; a village whose valley grew longer.|2043
+story_creature_49|creature|The Tall Print of Grayfield — 49|From the leaf circle to the tall man of the valley; this is Robert Kelsey's account from Grayfield; without drama.|2001
+story_creature_50|creature|Bianca Moretti and the Northern Slope|It happened in Old Sutter, in the late autumn of 1999; Bianca Moretti wrote it three times; this is the third version.|2005
+story_creature_51|creature|Jonathan Pike and the Northern Slope|From the leaf circle to the tall man of the valley; this is Jonathan Pike's account from Grayfield; without drama.|2041
+story_creature_52|creature|The Tall Print of Wolf Creek — 52|A statement by Robert Kelsey about the night book that turned back and the rule "don't answer the second footprint"; a contract renewed every ten years.|1995
+story_creature_53|creature|Louise Gardiner and the Northern Slope|A true report-style story: Louise Gardiner, and nights when a rhythmless lullaby came from behind the stones.|2029
+story_creature_54|creature|Abigail Turner and the Northern Slope|The complete account of Abigail Turner; from the key without a cabin to the peak at 2:20 AM; simple and documented.|2023
+story_creature_55|creature|The Tall Print of Fernvale — 55|A statement by Arthur Blake about the second footprint and the rule "count the tall prints; don't forget to count the way back"; a contract renewed every ten years.|2135
+story_creature_56|creature|Vera Lindqvist and the Northern Slope|From the leaf circle to the tall man of the valley; this is Vera Lindqvist's account from Old Sutter; without drama.|2007
+story_creature_57|creature|The Tall Print of Pinewatch — 57|It happened in Pinewatch, in the late autumn of 2021; Carmen Iglesias wrote it three times; this is the third version.|2015
+story_creature_58|creature|Peter Winton and the Northern Slope|A statement by Peter Winton about the wall note and the rule "don't answer the second footprint"; a contract renewed every ten years.|2032
+story_creature_59|creature|The Tall Print of Fernvale — 59|From the leaf circle to the tall man of the valley; this is Douglas Kerr's account from Fernvale; without drama.|2058
+story_creature_60|creature|The Tall Print of Wolf Creek — 60|From the leaf circle to the tall man of the valley; this is Arthur Blake's account from Wolf Creek; without drama.|2102
+story_creature_61|creature|The Tall Print of Fernvale — 61|From wet steps on stone to the extra print of the seventh night; a first-hand report from ranger cabin on trail three; a village whose valley grew longer.|1973
+story_creature_62|creature|The Tall Print of Grayfield — 62|From wet steps on stone to the extra print of the seventh night; a first-hand report from the wooden house at the woods' edge; a village whose valley grew longer.|2003
+story_creature_63|creature|Mateo Ortega and the Northern Slope|A true report-style story: Mateo Ortega, and nights when a rhythmless lullaby came from behind the stones.|2011
+story_creature_64|creature|The Tall Print of Old Sutter — 64|From a rhythmless lullaby to the extra print of the seventh night; a first-hand report from the wooden house at the woods' edge; a village whose valley grew longer.|2069
+story_creature_65|creature|Daniel Croft and the Northern Slope|It happened in Grayfield, in the first winter of 2008; Daniel Croft wrote it three times; this is the third version.|2024
+story_creature_66|creature|The Tall Print of Harbor's End — 66|A valley that gained one step every night; this is the account of the magazine seller's sister who wrote those nights down.|2090
+story_creature_67|creature|Thomas Reed and the Northern Slope|The account of Thomas Reed, household goods seller, from the farmhouse at the end of the valley in Harbor's End; from the growing print to the peak at 3:33 AM; nothing left out.|2086
+story_creature_68|creature|William Grayson and the Northern Slope|It happened in Harbor's End, in the last autumn of 1997; William Grayson wrote it three times; this is the third version.|1992
+story_creature_69|creature|The Tall Print of Wolf Creek — 69|It happened in Wolf Creek, in the early spring of 2016; Emily Carter wrote it three times; this is the third version.|1989
+story_creature_70|creature|The Tall Print of Wolf Creek — 70|From the leaf circle to the tall man of the valley; this is William Grayson's account from Wolf Creek; without drama.|2014
+story_creature_71|creature|The Tall Print of Wolf Creek — 71|It happened in Wolf Creek, in the last autumn of 2021; Ingrid Sorensen wrote it three times; this is the third version.|2010
+story_creature_72|creature|The Tall Print of Harbor's End — 72|It happened in Harbor's End, in the first winter of 2005; Clara Sutton wrote it three times; this is the third version.|2057
+story_creature_73|creature|The Tall Print of Fernvale — 73|A true report-style story: Vera Lindqvist, and nights when leaves rustling on leaves came from behind the stones.|1994
+story_creature_74|creature|Yuki Aoyama and the Northern Slope|A valley that gained one step every night; this is the account of the night guard who wrote those nights down.|2007
+story_creature_75|creature|Melanie Stark and the Northern Slope|The complete account of Melanie Stark; from the night book that turned back to the peak at 3:33 AM; simple and documented.|2048
+story_creature_76|creature|The Tall Print of Wolf Creek — 76|A true report-style story: Melanie Stark, and nights when a rhythmless lullaby came from behind the stones.|2016
+story_creature_77|creature|The Tall Print of Pinewatch — 77|From the leaf circle to the tall man of the valley; this is Douglas Kerr's account from Pinewatch; without drama.|2010
+story_creature_78|creature|The Tall Print of Harbor's End — 78|A statement by Bianca Moretti about the nightly map of the path and the rule "don't answer the second footprint"; a contract renewed every ten years.|2016
+story_creature_79|creature|The Tall Print of Harbor's End — 79|From the leaf circle to the tall man of the valley; this is Vera Lindqvist's account from Harbor's End; without drama.|1981
+story_creature_80|creature|Greta Schuller and the Northern Slope|A statement by Greta Schuller about the key without a cabin and the rule "don't answer the second footprint"; a contract renewed every ten years.|1990
+story_creature_81|creature|The Tall Print of Harbor's End — 81|It happened in Harbor's End, in the late autumn of 1997; Helen Marsh wrote it three times; this is the third version.|2012
+story_creature_82|creature|Miles Harrow and the Northern Slope|From the snap of a breaking branch to the extra print of the seventh night; a first-hand report from lookout post number two; a village whose valley grew longer.|1992
+story_creature_83|creature|Sarah Whitmore and the Northern Slope|From the leaf circle to the tall man of the valley; this is Sarah Whitmore's account from Old Sutter; without drama.|2003
+story_creature_84|creature|Margaret Holloway and the Northern Slope|From a rhythmless lullaby to the extra print of the seventh night; a first-hand report from the farmhouse at the end of the valley; a village whose valley grew longer.|2039
+story_creature_85|creature|Sergei Malinov and the Northern Slope|A statement by Sergei Malinov about the night book that turned back and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|2013
+story_creature_86|creature|The Tall Print of Fernvale — 86|A statement by Emily Carter about the key without a cabin and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|1975
+story_creature_87|creature|The Tall Print of Old Sutter — 87|It happened in Old Sutter, in the early spring of 2011; Lars Andersen wrote it three times; this is the third version.|1947
+story_creature_88|creature|The Tall Print of Fernvale — 88|A true report-style story: Louise Gardiner, and nights when leaves rustling on leaves came from behind the stones.|1992
+story_creature_89|creature|Liam O'Connor and the Northern Slope|The complete account of Liam O'Connor; from the nightly map of the path to the peak at 3:33 AM; simple and documented.|2052
+story_creature_90|creature|Beatrice Lane and the Northern Slope|It happened in Grayfield, in the midsummer of 2008; Beatrice Lane wrote it three times; this is the third version.|1920
+story_creature_91|creature|Anya Petrova and the Northern Slope|It happened in Old Sutter, in the late autumn of 2013; Anya Petrova wrote it three times; this is the third version.|1994
+story_creature_92|creature|The Tall Print of Fernvale — 92|From leaves rustling on leaves to the extra print of the seventh night; a first-hand report from the fishing cabin by the river; a village whose valley grew longer.|1975
+story_creature_93|creature|Diego Salazar and the Northern Slope|A true report-style story: Diego Salazar, and nights when leaves rustling on leaves came from behind the stones.|2060
+story_creature_94|creature|The Tall Print of Old Sutter — 94|The complete account of Diego Salazar; from the nightly map of the path to the peak at 1:50 AM; simple and documented.|2043
+story_creature_95|creature|The Tall Print of Harbor's End — 95|A valley that gained one step every night; this is the account of the night guard who wrote those nights down.|2075
+story_creature_96|creature|The Tall Print of Grayfield — 96|A statement by Helen Marsh about the lamp of post number two and the rule "don't look at the northern stones"; a contract renewed every ten years.|2033
+story_creature_97|creature|Tessa Vernon and the Northern Slope|From wordless humming to the extra print of the seventh night; a first-hand report from the farmhouse at the end of the valley; a village whose valley grew longer.|2040
+story_creature_98|creature|The Tall Print of Wolf Creek — 98|It happened in Wolf Creek, in the early spring of 1997; Peter Winton wrote it three times; this is the third version.|2018
+story_creature_99|creature|The Tall Print of Pinewatch — 99|The complete account of Arthur Blake; from the night book that turned back to the peak at 4:40 AM; simple and documented.|1979
+story_creature_100|creature|The Tall Print of Pinewatch — 100|A statement by Robert Kelsey about the lamp of post number two and the rule "count the tall prints; don't forget to count the way back"; a contract renewed every ten years.|2087
+story_digital_01|digital|Ethan Cross and the Server Room|A true report-style story: Ethan Cross, and nights when the dry tapping of old wood came from behind the monitors.|2008
+story_digital_02|digital|The Camera That Knew Me|A true report-style story: Beatrice Lane, and nights when clicks from a switched-off phone came from behind the monitors.|1974
+story_digital_03|digital|The Voice Behind the Monitors|A true report-style story: Diego Salazar, and nights when clicks from a switched-off phone came from behind the monitors.|2024
+story_digital_04|digital|The Monitor That Wouldn't Turn Off|From a ship horn from a place with no sea to a monitor on without power; a first-hand report from the closed dental clinic; a building that grew longer at night.|1957
+story_digital_05|digital|The Tall Man of the telecom tower's monitoring room's Hallway|From the slow clink of cups to a monitor on without power; a first-hand report from the telecom tower's monitoring room; a building that grew longer at night.|2004
+story_digital_06|digital|The Clicks of the Switched-Off Phone|It happened in Grayfield, in the late autumn of 1997; Ethan Cross wrote it three times; this is the third version.|2064
+story_digital_07|digital|The Second Footprint in the Hallway|A hallway that gained one step every night; this is the account of the librarian's daughter who wrote those nights down.|2033
+story_digital_08|digital|The Hundred-Year Contract|The account of Luca Ferretti, cold-case researcher, from the third-floor tech office in Ashford; from the extra log to the peak at 3:03 AM; nothing left out.|1997
+story_digital_09|digital|The Tall Man of the town radio studio's Hallway|It happened in Grayfield, in the early spring of 1997; Bianca Moretti wrote it three times; this is the third version.|1962
+story_digital_10|digital|Silas Grant and the Server Room|From the log circle to the tall man of the hallway; this is Silas Grant's account from Cedar Falls; without drama.|2022
+story_digital_11|digital|The Tall Man of the server room of the old building's Hallway|A true report-style story: Daniel Croft, and nights when a ship horn from a place with no sea came from behind the monitors.|2065
+story_digital_12|digital|The Rule of "Before 2:40 AM"|The account of Thomas Reed, auto mechanic, from the evening newspaper office in Ridgeway; from the extra log to the peak at 2:40 AM; nothing left out.|1990
+story_digital_13|digital|Jonathan Pike and the Server Room|From the log circle to the tall man of the hallway; this is Jonathan Pike's account from Blackwater; without drama.|2004
+story_digital_14|digital|The Tall Man of the evening newspaper office's Hallway|It happened in Ashford, in the early spring of 2005; Clara Sutton wrote it three times; this is the third version.|2000
+story_digital_15|digital|Peter Winton and the Server Room|The account of Peter Winton, magazine seller's sister, from the evening newspaper office in Cedar Falls; from the extra log to the peak at 4:44 AM; nothing left out.|1976
+story_digital_16|digital|Michael Trent and the Server Room|A hallway that gained one step every night; this is the account of the medical device technician who wrote those nights down.|2037
+story_digital_17|digital|Eleanor Price and the Server Room|From the log circle to the tall man of the hallway; this is Eleanor Price's account from Cedar Falls; without drama.|1992
+story_digital_18|digital|The Night Log of Ridgeway|It happened in Ridgeway, in the last autumn of 2005; Rebecca Sawyer wrote it three times; this is the third version.|2005
+story_digital_19|digital|The Rule of "Before 3:13 AM"|A statement by Jonathan Pike about the second footprint and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|2000
+story_digital_20|digital|The Night Log of Cedar Falls|The account of Jonathan Pike, auto mechanic, from the evening newspaper office in Cedar Falls; from the extra log to the peak at 3:03 AM; nothing left out.|1996
+story_digital_21|digital|Kenji Nakamura and the Server Room|From the dry tapping of old wood to a monitor on without power; a first-hand report from the evening newspaper office; a building that grew longer at night.|1957
+story_digital_22|digital|The Tall Man of the third-floor tech office's Hallway|From the log circle to the tall man of the hallway; this is Eleanor Price's account from Cedar Falls; without drama.|1966
+story_digital_23|digital|The Night Log of Grayfield|From the log circle to the tall man of the hallway; this is Luca Ferretti's account from Grayfield; without drama.|1983
+story_digital_24|digital|The Rule of "Before 1:50 AM"|A true report-style story: Peter Winton, and nights when leaves rustling on leaves came from behind the monitors.|1963
+story_digital_25|digital|The Night Log of Millbrook|From the log circle to the tall man of the hallway; this is Imogen Fletcher's account from Millbrook; without drama.|1982
+story_digital_26|digital|The Night Log of Blackwater|A hallway that gained one step every night; this is the account of the household goods seller who wrote those nights down.|2033
+story_digital_27|digital|The Rule of "Before 4:44 AM"|A statement by Liam O'Connor about the key without a room and the rule "count the log; don't forget to count the way back"; a contract renewed every ten years.|1974
+story_digital_28|digital|Douglas Kerr and the Server Room|A true report-style story: Douglas Kerr, and nights when a rhythmless lullaby came from behind the monitors.|2032
+story_digital_29|digital|Aaron Bishop and the Server Room|The complete account of Aaron Bishop; from the second footprint to the peak at 4:44 AM; simple and documented.|1990
+story_digital_30|digital|George Mallory and the Server Room|It happened in Millbrook, in the last autumn of 1999; George Mallory wrote it three times; this is the third version.|2061
+story_digital_31|digital|Julia Fenwick and the Server Room|A statement by Julia Fenwick about the hallway camera and the rule "count the log; don't forget to count the way back"; a contract renewed every ten years.|2038
+story_digital_32|digital|The Tall Man of the closed dental clinic's Hallway|The complete account of Aaron Bishop; from the hallway camera to the peak at 3:13 AM; simple and documented.|2011
+story_digital_33|digital|The Rule of "Before 3:03 AM"|From leaves rustling on leaves to a monitor on without power; a first-hand report from the evening newspaper office; a building that grew longer at night.|1964
+story_digital_34|digital|Mateo Ortega and the Server Room|The complete account of Mateo Ortega; from the hallway camera to the peak at 1:50 AM; simple and documented.|1983
+story_digital_35|digital|Fiona Campbell and the Server Room|A statement by Fiona Campbell about the key without a room and the rule "count the log; don't forget to count the way back"; a contract renewed every ten years.|2007
+story_digital_36|digital|Nora Ellison and the Server Room|A statement by Nora Ellison about the second footprint and the rule "count the log; don't forget to count the way back"; a contract renewed every ten years.|2001
+story_digital_37|digital|The Night Log of Millbrook — 37|The account of Nora Ellison, archive clerk, from the server room of the old building in Millbrook; from the extra log to the peak at 2:40 AM; nothing left out.|2058
+story_digital_38|digital|James Whitaker and the Server Room|It happened in Grayfield, in the late autumn of 2013; James Whitaker wrote it three times; this is the third version.|2018
+story_digital_39|digital|Luca Ferretti and the Server Room|From the log circle to the tall man of the hallway; this is Luca Ferretti's account from Ridgeway; without drama.|2004
+story_digital_40|digital|Thomas Reed and the Server Room|From the log circle to the tall man of the hallway; this is Thomas Reed's account from Ridgeway; without drama.|1996
+story_digital_41|digital|Nathaniel Ward and the Server Room|A true report-style story: Nathaniel Ward, and nights when the dry tapping of old wood came from behind the monitors.|1969
+story_digital_42|digital|Margaret Holloway and the Server Room|A statement by Margaret Holloway about the nightly extra log and the rule "count the log; don't forget to count the way back"; a contract renewed every ten years.|1908
+story_digital_43|digital|The Night Log of Ridgeway — 43|A statement by Diego Salazar about the night book that turned back and the rule "if you hear the lullaby, stay home until morning"; a contract renewed every ten years.|2028
+story_digital_44|digital|Clara Sutton and the Server Room|The complete account of Clara Sutton; from the second footprint to the peak at 1:50 AM; simple and documented.|1958
+story_digital_45|digital|Alistair Murray and the Server Room|The complete account of Alistair Murray; from the hallway camera to the peak at 4:44 AM; simple and documented.|2027
+story_digital_46|digital|Arthur Blake and the Server Room|From the log circle to the tall man of the hallway; this is Arthur Blake's account from Ridgeway; without drama.|1986
+story_digital_47|digital|Liam O'Connor and the Server Room|The complete account of Liam O'Connor; from the night book that turned back to the peak at 3:03 AM; simple and documented.|1919
+story_digital_48|digital|The Night Log of Ridgeway — 48|The account of James Whitaker, magazine seller's sister, from the town radio studio in Ridgeway; from the extra log to the peak at 3:13 AM; nothing left out.|1993
+story_digital_49|digital|Ingrid Sorensen and the Server Room|A hallway that gained one step every night; this is the account of the night-shift nurse who wrote those nights down.|1937
+story_digital_50|digital|The Night Log of Grayfield — 50|The complete account of Julia Fenwick; from the nightly extra log to the peak at 3:03 AM; simple and documented.|1954
+story_digital_51|digital|Melanie Stark and the Server Room|From the log circle to the tall man of the hallway; this is Melanie Stark's account from Ashford; without drama.|1973
+story_digital_52|digital|The Night Log of Millbrook — 52|From the slow clink of cups to a monitor on without power; a first-hand report from the closed dental clinic; a building that grew longer at night.|1938
+story_digital_53|digital|Katya Orlova and the Server Room|A true report-style story: Katya Orlova, and nights when a rhythmless lullaby came from behind the monitors.|1976
+story_digital_54|digital|The Night Log of Grayfield — 54|It happened in Grayfield, in the midsummer of 2005; Julia Fenwick wrote it three times; this is the third version.|1960
+story_digital_55|digital|The Night Log of Ashford|A hallway that gained one step every night; this is the account of the magazine seller's sister who wrote those nights down.|1968
+story_digital_56|digital|The Night Log of Millbrook — 56|The account of Melanie Stark, medical device technician, from the town radio studio in Millbrook; from the extra log to the peak at 4:44 AM; nothing left out.|2007
+story_digital_57|digital|The Night Log of Ridgeway — 57|The account of Nora Ellison, night guard, from the evening newspaper office in Ridgeway; from the extra log to the peak at 3:13 AM; nothing left out.|2011
+story_digital_58|digital|Daniel Croft and the Server Room|A true report-style story: Daniel Croft, and nights when a rhythmless lullaby came from behind the monitors.|1969
+story_digital_59|digital|Grace Ashford and the Server Room|From the dry tapping of old wood to a monitor on without power; a first-hand report from the evening newspaper office; a building that grew longer at night.|2020
+story_digital_60|digital|The Night Log of Blackwater — 60|The account of Thomas Reed, cold-case researcher, from the third-floor tech office in Blackwater; from the extra log to the peak at 3:03 AM; nothing left out.|1949
+story_digital_61|digital|The Night Log of Cedar Falls — 61|From wordless humming to a monitor on without power; a first-hand report from the telecom tower's monitoring room; a building that grew longer at night.|1985
+story_digital_62|digital|Yuki Aoyama and the Server Room|From the log circle to the tall man of the hallway; this is Yuki Aoyama's account from Blackwater; without drama.|1954
+story_digital_63|digital|The Night Log of Millbrook — 63|The account of Clara Sutton, old-book translator, from the telecom tower's monitoring room in Millbrook; from the extra log to the peak at 3:13 AM; nothing left out.|2004
+story_digital_64|digital|The Night Log of Ridgeway — 64|A statement by Fiona Campbell about the key without a room and the rule "don't answer the clicks of the switched-off phone"; a contract renewed every ten years.|1992
+story_digital_65|digital|Anya Petrova and the Server Room|A true report-style story: Anya Petrova, and nights when a rhythmless lullaby came from behind the monitors.|1960
+story_digital_66|digital|Lars Andersen and the Server Room|From the log circle to the tall man of the hallway; this is Lars Andersen's account from Grayfield; without drama.|2015
+story_digital_67|digital|Callum Rhodes and the Server Room|From the log circle to the tall man of the hallway; this is Callum Rhodes's account from Blackwater; without drama.|1917
+story_digital_68|digital|The Night Log of Blackwater — 68|The account of Arthur Blake, cold-case researcher, from the town radio studio in Blackwater; from the extra log to the peak at 3:03 AM; nothing left out.|2035
+story_digital_69|digital|The Night Log of Ashford — 69|From the log circle to the tall man of the hallway; this is Ingrid Sorensen's account from Ashford; without drama.|1991
+story_digital_70|digital|The Night Log of Blackwater — 70|It happened in Blackwater, in the last autumn of 2016; Thomas Reed wrote it three times; this is the third version.|1955
+story_digital_71|digital|The Night Log of Ridgeway — 71|The complete account of Luca Ferretti; from the second footprint to the peak at 2:40 AM; simple and documented.|1895
+story_digital_72|digital|Emily Carter and the Server Room|From a ship horn from a place with no sea to a monitor on without power; a first-hand report from the evening newspaper office; a building that grew longer at night.|1978
+story_digital_73|digital|William Grayson and the Server Room|From a rhythmless lullaby to a monitor on without power; a first-hand report from the server room of the old building; a building that grew longer at night.|2001
+story_digital_74|digital|Imogen Fletcher and the Server Room|It happened in Ashford, in the late autumn of 2016; Imogen Fletcher wrote it three times; this is the third version.|2035
+story_digital_75|digital|The Night Log of Grayfield — 75|From wordless humming to a monitor on without power; a first-hand report from the telecom tower's monitoring room; a building that grew longer at night.|1968
+story_digital_76|digital|Carmen Iglesias and the Server Room|The complete account of Carmen Iglesias; from the second footprint to the peak at 1:50 AM; simple and documented.|1998
+story_digital_77|digital|The Night Log of Grayfield — 77|From the log circle to the tall man of the hallway; this is Melanie Stark's account from Grayfield; without drama.|2001
+story_digital_78|digital|The Night Log of Ashford — 78|From wet steps on the floor to a monitor on without power; a first-hand report from the server room of the old building; a building that grew longer at night.|1984
+story_digital_79|digital|Alice Pemberton and the Server Room|The account of Alice Pemberton, medical device technician, from the evening newspaper office in Millbrook; from the extra log to the peak at 3:03 AM; nothing left out.|1946
+story_digital_80|digital|Naoko Ishida and the Server Room|The account of Naoko Ishida, biology student, from the evening newspaper office in Ridgeway; from the extra log to the peak at 2:40 AM; nothing left out.|1964
+story_digital_81|digital|The Night Log of Millbrook — 81|The complete account of Ingrid Sorensen; from the hallway camera to the peak at 1:50 AM; simple and documented.|1994
+story_digital_82|digital|The Night Log of Blackwater — 82|A hallway that gained one step every night; this is the account of the biology student who wrote those nights down.|1973
+story_digital_83|digital|Siobhan Byrne and the Server Room|The account of Siobhan Byrne, medical device technician, from the telecom tower's monitoring room in Grayfield; from the extra log to the peak at 2:40 AM; nothing left out.|1941
+story_digital_84|digital|The Night Log of Grayfield — 84|A hallway that gained one step every night; this is the account of the auto mechanic who wrote those nights down.|2035
+story_digital_85|digital|The Night Log of Cedar Falls — 85|A true report-style story: Katya Orlova, and nights when wordless humming came from behind the monitors.|2008
+story_digital_86|digital|Robert Kelsey and the Server Room|It happened in Ashford, in the first winter of 2005; Robert Kelsey wrote it three times; this is the third version.|1956
+story_digital_87|digital|Rebecca Sawyer and the Server Room|From wet steps on the floor to a monitor on without power; a first-hand report from the evening newspaper office; a building that grew longer at night.|1973
+story_digital_88|digital|Vera Lindqvist and the Server Room|From the log circle to the tall man of the hallway; this is Vera Lindqvist's account from Grayfield; without drama.|2038
+story_digital_89|digital|Diego Salazar and the Server Room|A statement by Diego Salazar about the night book that turned back and the rule "leave the server room before 2:40 AM"; a contract renewed every ten years.|1952
+story_digital_90|digital|The Night Log of Millbrook — 90|The complete account of Kenji Nakamura; from the hallway camera to the peak at 3:03 AM; simple and documented.|2029
+story_digital_91|digital|The Night Log of Cedar Falls — 91|The complete account of Mateo Ortega; from the server-room lamp to the peak at 1:50 AM; simple and documented.|2062
+story_digital_92|digital|Dimitri Volkov and the Server Room|From the log circle to the tall man of the hallway; this is Dimitri Volkov's account from Blackwater; without drama.|2027
+story_digital_93|digital|The Night Log of Millbrook — 93|A true report-style story: Robert Kelsey, and nights when leaves rustling on leaves came from behind the monitors.|2039
+story_digital_94|digital|The Night Log of Cedar Falls — 94|It happened in Cedar Falls, in the early spring of 1999; Aaron Bishop wrote it three times; this is the third version.|2033
+story_digital_95|digital|The Night Log of Blackwater — 95|A statement by Douglas Kerr about the server-room lamp and the rule "don't look at the switched-off monitors"; a contract renewed every ten years.|2068
+story_digital_96|digital|The Night Log of Grayfield — 96|The complete account of George Mallory; from the second footprint to the peak at 3:13 AM; simple and documented.|2026
+story_digital_97|digital|The Night Log of Ashford — 97|From the log circle to the tall man of the hallway; this is George Mallory's account from Ashford; without drama.|1971
+story_digital_98|digital|Sarah Whitmore and the Server Room|The account of Sarah Whitmore, electrician, from the town radio studio in Grayfield; from the extra log to the peak at 2:40 AM; nothing left out.|1948
+story_digital_99|digital|The Night Log of Ridgeway — 99|The complete account of Thomas Reed; from the night book that turned back to the peak at 3:13 AM; simple and documented.|2002
+story_digital_100|digital|Abigail Turner and the Server Room|From the log circle to the tall man of the hallway; this is Abigail Turner's account from Ridgeway; without drama.|1945
+story_dream_01|dream|The Door That Counted Short|From the leaf circle to the tall man of the hallway; this is Miles Harrow's account from Harbor's End; without drama.|2045
+story_dream_02|dream|The Hundred-Year Contract|A true report-style story: Liam O'Connor, and nights when a broom on the floorboards came from behind the door.|2029
+story_dream_03|dream|Greta Schuller and the Sleep Hallway|A dream that gained one step every night; this is the account of the household goods seller who wrote those nights down.|2048
+story_dream_04|dream|The Tall Man of Ridgeway's Stairs|A true report-style story: Beatrice Lane, and nights when the slow clink of cups came from behind the door.|2033
+story_dream_05|dream|The Second Footprint of the Dream|From a piano nobody played to the extra step of the seventh night; a first-hand report from the house I was never in; a dream whose hallway grew longer.|2043
+story_dream_06|dream|The Stairs That Grew Longer|From the leaf circle to the tall man of the hallway; this is Nathan Caldwell's account from Ridgeway; without drama.|2026
+story_dream_07|dream|The Door of the Dream Room|From the leaf circle to the tall man of the hallway; this is Diego Salazar's account from Briar Glen; without drama.|2001
+story_dream_08|dream|Sarah Whitmore and the Sleep Hallway|From a piano nobody played to the extra step of the seventh night; a first-hand report from the hospital hallway of sleep; a dream whose hallway grew longer.|2050
+story_dream_09|dream|The Voice Behind the Door|The complete account of Henry Basker; from the key without a door to the peak at 1:11 AM; simple and documented.|2041
+story_dream_10|dream|The Rule of "Before 3:33 AM"|From the leaf circle to the tall man of the hallway; this is Clara Sutton's account from Maple Hollow; without drama.|2014
+story_dream_11|dream|The Long Hallway of Sleep in Ridgeway|A dream that gained one step every night; this is the account of the schoolteacher who wrote those nights down.|2040
+story_dream_12|dream|The Long Hallway of Sleep in Dunmore|A dream that gained one step every night; this is the account of the medical device technician who wrote those nights down.|2018
+story_dream_13|dream|The Long Hallway of Sleep in Millbrook|From a piano nobody played to the extra step of the seventh night; a first-hand report from the hospital hallway of sleep; a dream whose hallway grew longer.|2036
+story_dream_14|dream|The Rule of "Before 1:11 AM"|It happened in Millbrook, in the first winter of 1997; Henry Basker wrote it three times; this is the third version.|2017
+story_dream_15|dream|The Rule of "Before 4:44 AM"|A true report-style story: Nikolai Baranov, and nights when wordless humming came from behind the door.|1957
+story_dream_16|dream|The Tall Man of Harbor's End's Stairs|From wordless humming to the extra step of the seventh night; a first-hand report from stairs that never reached the top; a dream whose hallway grew longer.|2031
+story_dream_17|dream|The Long Hallway of Sleep in Briar Glen|A statement by Imogen Fletcher about the nightly map of the stairs and the rule "if you hear the lullaby, open your eyes; opening is the right answer"; a contract renewed every ten years.|2052
+story_dream_18|dream|The Tall Man of Dunmore's Stairs|The complete account of Julia Fenwick; from the key without a door to the peak at 3:33 AM; simple and documented.|2050
+story_dream_19|dream|The Long Hallway of Sleep in Harbor's End|A dream that gained one step every night; this is the account of the cold-case researcher who wrote those nights down.|2032
+story_dream_20|dream|Lars Andersen and the Sleep Hallway|The account of Lars Andersen, household goods seller, from the childhood room of the old house in Dunmore; from the growing stairs to the peak at 1:11 AM; nothing left out.|2086
+story_dream_21|dream|Beatrice Lane and the Sleep Hallway|The account of Beatrice Lane, telephone company technician, from the long hallway of sleep in Ridgeway; from the growing stairs to the peak at 3:33 AM; nothing left out.|2026
+story_dream_22|dream|Miles Harrow and the Sleep Hallway|From the latch of the house key to the extra step of the seventh night; a first-hand report from the school stairs of sleep; a dream whose hallway grew longer.|2000
+story_dream_23|dream|Michael Trent and the Sleep Hallway|It happened in Maple Hollow, in the late autumn of 2013; Michael Trent wrote it three times; this is the third version.|1974
+story_dream_24|dream|Fiona Campbell and the Sleep Hallway|From the slow clink of cups to the extra step of the seventh night; a first-hand report from stairs that never reached the top; a dream whose hallway grew longer.|2007
+story_dream_25|dream|Abigail Turner and the Sleep Hallway|The complete account of Abigail Turner; from the night book that turned back to the peak at 4:44 AM; simple and documented.|2020
+story_dream_26|dream|The Tall Man of Millbrook's Stairs|A statement by Diego Salazar about the nightly map of the stairs and the rule "if you hear the lullaby, open your eyes; opening is the right answer"; a contract renewed every ten years.|2036
+story_dream_27|dream|Rebecca Sawyer and the Sleep Hallway|From a rhythmless lullaby to the extra step of the seventh night; a first-hand report from the school stairs of sleep; a dream whose hallway grew longer.|1986
+story_dream_28|dream|Nathaniel Ward and the Sleep Hallway|From the leaf circle to the tall man of the hallway; this is Nathaniel Ward's account from Millbrook; without drama.|2031
+story_dream_29|dream|Liam O'Connor and the Sleep Hallway|From the leaf circle to the tall man of the hallway; this is Liam O'Connor's account from Millbrook; without drama.|2023
+story_dream_30|dream|Walter Hodge and the Sleep Hallway|From the leaf circle to the tall man of the hallway; this is Walter Hodge's account from Maple Hollow; without drama.|2045
+story_dream_31|dream|Sergei Malinov and the Sleep Hallway|A true report-style story: Sergei Malinov, and nights when a rhythmless lullaby came from behind the door.|2010
+story_dream_32|dream|Tessa Vernon and the Sleep Hallway|The complete account of Tessa Vernon; from the night book that turned back to the peak at 4:44 AM; simple and documented.|2027
+story_dream_33|dream|The Rule of "Before 2:20 AM"|From a dry cough from behind the door to the extra step of the seventh night; a first-hand report from the hospital hallway of sleep; a dream whose hallway grew longer.|2071
+story_dream_34|dream|Kenji Nakamura and the Sleep Hallway|From a broom on the floorboards to the extra step of the seventh night; a first-hand report from the long hallway of sleep; a dream whose hallway grew longer.|2015
+story_dream_35|dream|The Rule of "Before 3:04 AM"|The complete account of Sergei Malinov; from the nightly map of the stairs to the peak at 3:04 AM; simple and documented.|2007
+story_dream_36|dream|Diego Salazar and the Sleep Hallway|From the latch of the house key to the extra step of the seventh night; a first-hand report from the house I was never in; a dream whose hallway grew longer.|2076
+story_dream_37|dream|The Tall Man of Briar Glen's Stairs|From wordless humming to the extra step of the seventh night; a first-hand report from the long hallway of sleep; a dream whose hallway grew longer.|1968
+story_dream_38|dream|Clara Sutton and the Sleep Hallway|It happened in Millbrook, in the first winter of 2021; Clara Sutton wrote it three times; this is the third version.|2038
+story_dream_39|dream|The Long Hallway of Sleep in Maple Hollow|It happened in Maple Hollow, in the last autumn of 2003; Beatrice Lane wrote it three times; this is the third version.|2014
+story_dream_40|dream|Eleanor Price and the Sleep Hallway|A dream that gained one step every night; this is the account of the old-book translator who wrote those nights down.|1970
+story_dream_41|dream|Hiroshi Tanaka and the Sleep Hallway|A true report-style story: Hiroshi Tanaka, and nights when a piano nobody played came from behind the door.|2016
+story_dream_42|dream|The Long Hallway of Sleep in Dunmore — 42|From a rhythmless lullaby to the extra step of the seventh night; a first-hand report from the hospital hallway of sleep; a dream whose hallway grew longer.|1996
+story_dream_43|dream|Silas Grant and the Sleep Hallway|A true report-style story: Silas Grant, and nights when a piano nobody played came from behind the door.|2015
+story_dream_44|dream|The Long Hallway of Sleep in Harbor's End — 44|From the leaf circle to the tall man of the hallway; this is Hiroshi Tanaka's account from Harbor's End; without drama.|2059
+story_dream_45|dream|Henry Basker and the Sleep Hallway|A dream that gained one step every night; this is the account of the village forest ranger who wrote those nights down.|2062
+story_dream_46|dream|The Long Hallway of Sleep in Harbor's End — 46|It happened in Harbor's End, in the last autumn of 2003; Lars Andersen wrote it three times; this is the third version.|1990
+story_dream_47|dream|James Whitaker and the Sleep Hallway|The complete account of James Whitaker; from the second footprint to the peak at 3:04 AM; simple and documented.|2088
+story_dream_48|dream|Peter Winton and the Sleep Hallway|From a dry cough from behind the door to the extra step of the seventh night; a first-hand report from the hospital hallway of sleep; a dream whose hallway grew longer.|2099
+story_dream_49|dream|Margaret Holloway and the Sleep Hallway|The account of Margaret Holloway, biology student, from stairs that never reached the top in Briar Glen; from the growing stairs to the peak at 3:33 AM; nothing left out.|2087
+story_dream_50|dream|Katya Orlova and the Sleep Hallway|From the leaf circle to the tall man of the hallway; this is Katya Orlova's account from Ridgeway; without drama.|2031
+story_dream_51|dream|George Mallory and the Sleep Hallway|A true report-style story: George Mallory, and nights when wordless humming came from behind the door.|1996
+story_dream_52|dream|The Long Hallway of Sleep in Harbor's End — 52|A true report-style story: Fiona Campbell, and nights when a long breath fogging the window came from behind the door.|2052
+story_dream_53|dream|Douglas Kerr and the Sleep Hallway|It happened in Ridgeway, in the midsummer of 1999; Douglas Kerr wrote it three times; this is the third version.|2032
+story_dream_54|dream|The Long Hallway of Sleep in Millbrook — 54|A dream that gained one step every night; this is the account of the late-night cafe owner who wrote those nights down.|2037
+story_dream_55|dream|Arthur Blake and the Sleep Hallway|The account of Arthur Blake, medical device technician, from the house I was never in Dunmore; from the growing stairs to the peak at 2:20 AM; nothing left out.|2069
+story_dream_56|dream|Alistair Murray and the Sleep Hallway|From a dry cough from behind the door to the extra step of the seventh night; a first-hand report from the long hallway of sleep; a dream whose hallway grew longer.|2022
+story_dream_57|dream|Grace Ashford and the Sleep Hallway|From a broom on the floorboards to the extra step of the seventh night; a first-hand report from stairs that never reached the top; a dream whose hallway grew longer.|2094
+story_dream_58|dream|Nora Ellison and the Sleep Hallway|From wordless humming to the extra step of the seventh night; a first-hand report from stairs that never reached the top; a dream whose hallway grew longer.|2067
+story_dream_59|dream|Ethan Cross and the Sleep Hallway|From wordless humming to the extra step of the seventh night; a first-hand report from the childhood room of the old house; a dream whose hallway grew longer.|2040
+story_dream_60|dream|The Long Hallway of Sleep in Harbor's End — 60|A dream that gained one step every night; this is the account of the city hall clerk who wrote those nights down.|2086
+story_dream_61|dream|The Long Hallway of Sleep in Briar Glen — 61|It happened in Briar Glen, in the last autumn of 2005; Katya Orlova wrote it three times; this is the third version.|2056
+story_dream_62|dream|Nathan Caldwell and the Sleep Hallway|A true report-style story: Nathan Caldwell, and nights when wordless humming came from behind the door.|2048
+story_dream_63|dream|The Long Hallway of Sleep in Briar Glen — 63|From the leaf circle to the tall man of the hallway; this is Silas Grant's account from Briar Glen; without drama.|2093
+story_dream_64|dream|The Long Hallway of Sleep in Ridgeway — 64|The account of Abigail Turner, night guard, from the long hallway of sleep in Ridgeway; from the growing stairs to the peak at 2:20 AM; nothing left out.|2004
+story_dream_65|dream|Vera Lindqvist and the Sleep Hallway|A dream that gained one step every night; this is the account of the village forest ranger who wrote those nights down.|2085
+story_dream_66|dream|The Long Hallway of Sleep in Harbor's End — 66|A true report-style story: Tessa Vernon, and nights when a dry cough from behind the door came from behind the door.|2137
+story_dream_67|dream|The Tall Man of Maple Hollow's Stairs|It happened in Maple Hollow, in the first winter of 2008; William Grayson wrote it three times; this is the third version.|2079
+story_dream_68|dream|Anya Petrova and the Sleep Hallway|A true report-style story: Anya Petrova, and nights when a rhythmless lullaby came from behind the door.|2064
+story_dream_69|dream|The Long Hallway of Sleep in Harbor's End — 69|From the leaf circle to the tall man of the hallway; this is Lars Andersen's account from Harbor's End; without drama.|2118
+story_dream_70|dream|Mateo Ortega and the Sleep Hallway|From the leaf circle to the tall man of the hallway; this is Mateo Ortega's account from Dunmore; without drama.|2051
+story_dream_71|dream|Otto Brandt and the Sleep Hallway|It happened in Millbrook, in the last autumn of 2008; Otto Brandt wrote it three times; this is the third version.|2041
+story_dream_72|dream|Melanie Stark and the Sleep Hallway|A statement by Melanie Stark about the lamp of the sleep hallway and the rule "if you hear the lullaby, open your eyes; opening is the right answer"; a contract renewed every ten years.|2091
+story_dream_73|dream|Dimitri Volkov and the Sleep Hallway|From the leaf circle to the tall man of the hallway; this is Dimitri Volkov's account from Ridgeway; without drama.|2041
+story_dream_74|dream|Luca Ferretti and the Sleep Hallway|A true report-style story: Luca Ferretti, and nights when a rhythmless lullaby came from behind the door.|2051
+story_dream_75|dream|Nikolai Baranov and the Sleep Hallway|A true report-style story: Nikolai Baranov, and nights when a piano nobody played came from behind the door.|2061
+story_dream_76|dream|The Long Hallway of Sleep in Harbor's End — 76|A dream that gained one step every night; this is the account of the biology student who wrote those nights down.|2117
+story_dream_77|dream|The Long Hallway of Sleep in Harbor's End — 77|The complete account of Sarah Whitmore; from the second footprint to the peak at 1:11 AM; simple and documented.|2004
+story_dream_78|dream|The Long Hallway of Sleep in Briar Glen — 78|A statement by Beatrice Lane about the nightly map of the stairs and the rule "if you hear the lullaby, open your eyes; opening is the right answer"; a contract renewed every ten years.|2049
+story_dream_79|dream|The Long Hallway of Sleep in Maple Hollow — 79|The complete account of Miles Harrow; from the night book that turned back to the peak at 4:44 AM; simple and documented.|2066
+story_dream_80|dream|Helen Marsh and the Sleep Hallway|A dream that gained one step every night; this is the account of the village forest ranger who wrote those nights down.|2065
+story_dream_81|dream|The Long Hallway of Sleep in Harbor's End — 81|A dream that gained one step every night; this is the account of the auto mechanic who wrote those nights down.|2045
+story_dream_82|dream|The Long Hallway of Sleep in Maple Hollow — 82|The account of Beatrice Lane, magazine seller's sister, from the childhood room of the old house in Maple Hollow; from the growing stairs to the peak at 3:04 AM; nothing left out.|2090
+story_dream_83|dream|The Long Hallway of Sleep in Millbrook — 83|A dream that gained one step every night; this is the account of the telephone company technician who wrote those nights down.|2063
+story_dream_84|dream|Julia Fenwick and the Sleep Hallway|A dream that gained one step every night; this is the account of the village forest ranger who wrote those nights down.|2115
+story_dream_85|dream|The Long Hallway of Sleep in Dunmore — 85|A true report-style story: Otto Brandt, and nights when a piano nobody played came from behind the door.|1967
+story_dream_86|dream|Naoko Ishida and the Sleep Hallway|It happened in Ridgeway, in the late autumn of 1997; Naoko Ishida wrote it three times; this is the third version.|1995
+story_dream_87|dream|The Long Hallway of Sleep in Dunmore — 87|The complete account of Melanie Stark; from the key without a door to the peak at 1:11 AM; simple and documented.|2014
+story_dream_88|dream|Daniel Croft and the Sleep Hallway|It happened in Dunmore, in the first winter of 2013; Daniel Croft wrote it three times; this is the third version.|2068
+story_dream_89|dream|The Long Hallway of Sleep in Dunmore — 89|From the leaf circle to the tall man of the hallway; this is Diego Salazar's account from Dunmore; without drama.|1990
+story_dream_90|dream|Callum Rhodes and the Sleep Hallway|The complete account of Callum Rhodes; from the second footprint to the peak at 4:44 AM; simple and documented.|2010
+story_dream_91|dream|The Long Hallway of Sleep in Harbor's End — 91|It happened in Harbor's End, in the early spring of 2018; Eleanor Price wrote it three times; this is the third version.|2032
+story_dream_92|dream|The Long Hallway of Sleep in Ridgeway — 92|From a rhythmless lullaby to the extra step of the seventh night; a first-hand report from the childhood room of the old house; a dream whose hallway grew longer.|2120
+story_dream_93|dream|The Long Hallway of Sleep in Briar Glen — 93|A dream that gained one step every night; this is the account of the biology student who wrote those nights down.|1994
+story_dream_94|dream|The Long Hallway of Sleep in Maple Hollow — 94|A true report-style story: Walter Hodge, and nights when a rhythmless lullaby came from behind the door.|2028
+story_dream_95|dream|The Long Hallway of Sleep in Ridgeway — 95|The account of Hiroshi Tanaka, local reporter, from the house I was never in Ridgeway; from the growing stairs to the peak at 2:20 AM; nothing left out.|2049
+story_dream_96|dream|Imogen Fletcher and the Sleep Hallway|The account of Imogen Fletcher, old-book translator, from the childhood room of the old house in Harbor's End; from the growing stairs to the peak at 2:20 AM; nothing left out.|2071
+story_dream_97|dream|The Long Hallway of Sleep in Briar Glen — 97|The complete account of Clara Sutton; from the key without a door to the peak at 2:20 AM; simple and documented.|2075
+story_dream_98|dream|The Long Hallway of Sleep in Maple Hollow — 98|A true report-style story: Daniel Croft, and nights when a broom on the floorboards came from behind the door.|2042
+story_dream_99|dream|Robert Kelsey and the Sleep Hallway|It happened in Maple Hollow, in the last autumn of 2021; Robert Kelsey wrote it three times; this is the third version.|2001
+story_dream_100|dream|The Long Hallway of Sleep in Dunmore — 100|A true report-style story: Miles Harrow, and nights when a long breath fogging the window came from behind the door.|2023
