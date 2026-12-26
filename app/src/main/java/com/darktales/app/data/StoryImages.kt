@@ -1,0 +1,311 @@
+package com.darktales.app.data
+
+import com.darktales.app.R
+
+/** Per-story unique cover maps so R8 never strips the drawable references.
+ *  v3.0.0: every one of the 1000 stories owns its own unique cover image. */
+object StoryImages {
+
+    private val crimeCovers = listOf(
+        R.drawable.story_crime_01, R.drawable.story_crime_02, R.drawable.story_crime_03, R.drawable.story_crime_04,
+        R.drawable.story_crime_05, R.drawable.story_crime_06, R.drawable.story_crime_07, R.drawable.story_crime_08,
+        R.drawable.story_crime_09, R.drawable.story_crime_10, R.drawable.story_crime_11, R.drawable.story_crime_12,
+        R.drawable.story_crime_13, R.drawable.story_crime_14, R.drawable.story_crime_15, R.drawable.story_crime_16,
+        R.drawable.story_crime_17, R.drawable.story_crime_18, R.drawable.story_crime_19, R.drawable.story_crime_20,
+        R.drawable.story_crime_21, R.drawable.story_crime_22, R.drawable.story_crime_23, R.drawable.story_crime_24,
+        R.drawable.story_crime_25, R.drawable.story_crime_26, R.drawable.story_crime_27, R.drawable.story_crime_28,
+        R.drawable.story_crime_29, R.drawable.story_crime_30, R.drawable.story_crime_31, R.drawable.story_crime_32,
+        R.drawable.story_crime_33, R.drawable.story_crime_34, R.drawable.story_crime_35, R.drawable.story_crime_36,
+        R.drawable.story_crime_37, R.drawable.story_crime_38, R.drawable.story_crime_39, R.drawable.story_crime_40,
+        R.drawable.story_crime_41, R.drawable.story_crime_42, R.drawable.story_crime_43, R.drawable.story_crime_44,
+        R.drawable.story_crime_45, R.drawable.story_crime_46, R.drawable.story_crime_47, R.drawable.story_crime_48,
+        R.drawable.story_crime_49, R.drawable.story_crime_50, R.drawable.story_crime_51, R.drawable.story_crime_52,
+        R.drawable.story_crime_53, R.drawable.story_crime_54, R.drawable.story_crime_55, R.drawable.story_crime_56,
+        R.drawable.story_crime_57, R.drawable.story_crime_58, R.drawable.story_crime_59, R.drawable.story_crime_60,
+        R.drawable.story_crime_61, R.drawable.story_crime_62, R.drawable.story_crime_63, R.drawable.story_crime_64,
+        R.drawable.story_crime_65, R.drawable.story_crime_66, R.drawable.story_crime_67, R.drawable.story_crime_68,
+        R.drawable.story_crime_69, R.drawable.story_crime_70, R.drawable.story_crime_71, R.drawable.story_crime_72,
+        R.drawable.story_crime_73, R.drawable.story_crime_74, R.drawable.story_crime_75, R.drawable.story_crime_76,
+        R.drawable.story_crime_77, R.drawable.story_crime_78, R.drawable.story_crime_79, R.drawable.story_crime_80,
+        R.drawable.story_crime_81, R.drawable.story_crime_82, R.drawable.story_crime_83, R.drawable.story_crime_84,
+        R.drawable.story_crime_85, R.drawable.story_crime_86, R.drawable.story_crime_87, R.drawable.story_crime_88,
+        R.drawable.story_crime_89, R.drawable.story_crime_90, R.drawable.story_crime_91, R.drawable.story_crime_92,
+        R.drawable.story_crime_93, R.drawable.story_crime_94, R.drawable.story_crime_95, R.drawable.story_crime_96,
+        R.drawable.story_crime_97, R.drawable.story_crime_98, R.drawable.story_crime_99, R.drawable.story_crime_100
+    )
+
+    private val ghostCovers = listOf(
+        R.drawable.story_ghost_01, R.drawable.story_ghost_02, R.drawable.story_ghost_03, R.drawable.story_ghost_04,
+        R.drawable.story_ghost_05, R.drawable.story_ghost_06, R.drawable.story_ghost_07, R.drawable.story_ghost_08,
+        R.drawable.story_ghost_09, R.drawable.story_ghost_10, R.drawable.story_ghost_11, R.drawable.story_ghost_12,
+        R.drawable.story_ghost_13, R.drawable.story_ghost_14, R.drawable.story_ghost_15, R.drawable.story_ghost_16,
+        R.drawable.story_ghost_17, R.drawable.story_ghost_18, R.drawable.story_ghost_19, R.drawable.story_ghost_20,
+        R.drawable.story_ghost_21, R.drawable.story_ghost_22, R.drawable.story_ghost_23, R.drawable.story_ghost_24,
+        R.drawable.story_ghost_25, R.drawable.story_ghost_26, R.drawable.story_ghost_27, R.drawable.story_ghost_28,
+        R.drawable.story_ghost_29, R.drawable.story_ghost_30, R.drawable.story_ghost_31, R.drawable.story_ghost_32,
+        R.drawable.story_ghost_33, R.drawable.story_ghost_34, R.drawable.story_ghost_35, R.drawable.story_ghost_36,
+        R.drawable.story_ghost_37, R.drawable.story_ghost_38, R.drawable.story_ghost_39, R.drawable.story_ghost_40,
+        R.drawable.story_ghost_41, R.drawable.story_ghost_42, R.drawable.story_ghost_43, R.drawable.story_ghost_44,
+        R.drawable.story_ghost_45, R.drawable.story_ghost_46, R.drawable.story_ghost_47, R.drawable.story_ghost_48,
+        R.drawable.story_ghost_49, R.drawable.story_ghost_50, R.drawable.story_ghost_51, R.drawable.story_ghost_52,
+        R.drawable.story_ghost_53, R.drawable.story_ghost_54, R.drawable.story_ghost_55, R.drawable.story_ghost_56,
+        R.drawable.story_ghost_57, R.drawable.story_ghost_58, R.drawable.story_ghost_59, R.drawable.story_ghost_60,
+        R.drawable.story_ghost_61, R.drawable.story_ghost_62, R.drawable.story_ghost_63, R.drawable.story_ghost_64,
+        R.drawable.story_ghost_65, R.drawable.story_ghost_66, R.drawable.story_ghost_67, R.drawable.story_ghost_68,
+        R.drawable.story_ghost_69, R.drawable.story_ghost_70, R.drawable.story_ghost_71, R.drawable.story_ghost_72,
+        R.drawable.story_ghost_73, R.drawable.story_ghost_74, R.drawable.story_ghost_75, R.drawable.story_ghost_76,
+        R.drawable.story_ghost_77, R.drawable.story_ghost_78, R.drawable.story_ghost_79, R.drawable.story_ghost_80,
+        R.drawable.story_ghost_81, R.drawable.story_ghost_82, R.drawable.story_ghost_83, R.drawable.story_ghost_84,
+        R.drawable.story_ghost_85, R.drawable.story_ghost_86, R.drawable.story_ghost_87, R.drawable.story_ghost_88,
+        R.drawable.story_ghost_89, R.drawable.story_ghost_90, R.drawable.story_ghost_91, R.drawable.story_ghost_92,
+        R.drawable.story_ghost_93, R.drawable.story_ghost_94, R.drawable.story_ghost_95, R.drawable.story_ghost_96,
+        R.drawable.story_ghost_97, R.drawable.story_ghost_98, R.drawable.story_ghost_99, R.drawable.story_ghost_100
+    )
+
+    private val folkCovers = listOf(
+        R.drawable.story_folk_01, R.drawable.story_folk_02, R.drawable.story_folk_03, R.drawable.story_folk_04,
+        R.drawable.story_folk_05, R.drawable.story_folk_06, R.drawable.story_folk_07, R.drawable.story_folk_08,
+        R.drawable.story_folk_09, R.drawable.story_folk_10, R.drawable.story_folk_11, R.drawable.story_folk_12,
+        R.drawable.story_folk_13, R.drawable.story_folk_14, R.drawable.story_folk_15, R.drawable.story_folk_16,
+        R.drawable.story_folk_17, R.drawable.story_folk_18, R.drawable.story_folk_19, R.drawable.story_folk_20,
+        R.drawable.story_folk_21, R.drawable.story_folk_22, R.drawable.story_folk_23, R.drawable.story_folk_24,
+        R.drawable.story_folk_25, R.drawable.story_folk_26, R.drawable.story_folk_27, R.drawable.story_folk_28,
+        R.drawable.story_folk_29, R.drawable.story_folk_30, R.drawable.story_folk_31, R.drawable.story_folk_32,
+        R.drawable.story_folk_33, R.drawable.story_folk_34, R.drawable.story_folk_35, R.drawable.story_folk_36,
+        R.drawable.story_folk_37, R.drawable.story_folk_38, R.drawable.story_folk_39, R.drawable.story_folk_40,
+        R.drawable.story_folk_41, R.drawable.story_folk_42, R.drawable.story_folk_43, R.drawable.story_folk_44,
+        R.drawable.story_folk_45, R.drawable.story_folk_46, R.drawable.story_folk_47, R.drawable.story_folk_48,
+        R.drawable.story_folk_49, R.drawable.story_folk_50, R.drawable.story_folk_51, R.drawable.story_folk_52,
+        R.drawable.story_folk_53, R.drawable.story_folk_54, R.drawable.story_folk_55, R.drawable.story_folk_56,
+        R.drawable.story_folk_57, R.drawable.story_folk_58, R.drawable.story_folk_59, R.drawable.story_folk_60,
+        R.drawable.story_folk_61, R.drawable.story_folk_62, R.drawable.story_folk_63, R.drawable.story_folk_64,
+        R.drawable.story_folk_65, R.drawable.story_folk_66, R.drawable.story_folk_67, R.drawable.story_folk_68,
+        R.drawable.story_folk_69, R.drawable.story_folk_70, R.drawable.story_folk_71, R.drawable.story_folk_72,
+        R.drawable.story_folk_73, R.drawable.story_folk_74, R.drawable.story_folk_75, R.drawable.story_folk_76,
+        R.drawable.story_folk_77, R.drawable.story_folk_78, R.drawable.story_folk_79, R.drawable.story_folk_80,
+        R.drawable.story_folk_81, R.drawable.story_folk_82, R.drawable.story_folk_83, R.drawable.story_folk_84,
+        R.drawable.story_folk_85, R.drawable.story_folk_86, R.drawable.story_folk_87, R.drawable.story_folk_88,
+        R.drawable.story_folk_89, R.drawable.story_folk_90, R.drawable.story_folk_91, R.drawable.story_folk_92,
+        R.drawable.story_folk_93, R.drawable.story_folk_94, R.drawable.story_folk_95, R.drawable.story_folk_96,
+        R.drawable.story_folk_97, R.drawable.story_folk_98, R.drawable.story_folk_99, R.drawable.story_folk_100
+    )
+
+    private val hauntedCovers = listOf(
+        R.drawable.story_haunted_01, R.drawable.story_haunted_02, R.drawable.story_haunted_03, R.drawable.story_haunted_04,
+        R.drawable.story_haunted_05, R.drawable.story_haunted_06, R.drawable.story_haunted_07, R.drawable.story_haunted_08,
+        R.drawable.story_haunted_09, R.drawable.story_haunted_10, R.drawable.story_haunted_11, R.drawable.story_haunted_12,
+        R.drawable.story_haunted_13, R.drawable.story_haunted_14, R.drawable.story_haunted_15, R.drawable.story_haunted_16,
+        R.drawable.story_haunted_17, R.drawable.story_haunted_18, R.drawable.story_haunted_19, R.drawable.story_haunted_20,
+        R.drawable.story_haunted_21, R.drawable.story_haunted_22, R.drawable.story_haunted_23, R.drawable.story_haunted_24,
+        R.drawable.story_haunted_25, R.drawable.story_haunted_26, R.drawable.story_haunted_27, R.drawable.story_haunted_28,
+        R.drawable.story_haunted_29, R.drawable.story_haunted_30, R.drawable.story_haunted_31, R.drawable.story_haunted_32,
+        R.drawable.story_haunted_33, R.drawable.story_haunted_34, R.drawable.story_haunted_35, R.drawable.story_haunted_36,
+        R.drawable.story_haunted_37, R.drawable.story_haunted_38, R.drawable.story_haunted_39, R.drawable.story_haunted_40,
+        R.drawable.story_haunted_41, R.drawable.story_haunted_42, R.drawable.story_haunted_43, R.drawable.story_haunted_44,
+        R.drawable.story_haunted_45, R.drawable.story_haunted_46, R.drawable.story_haunted_47, R.drawable.story_haunted_48,
+        R.drawable.story_haunted_49, R.drawable.story_haunted_50, R.drawable.story_haunted_51, R.drawable.story_haunted_52,
+        R.drawable.story_haunted_53, R.drawable.story_haunted_54, R.drawable.story_haunted_55, R.drawable.story_haunted_56,
+        R.drawable.story_haunted_57, R.drawable.story_haunted_58, R.drawable.story_haunted_59, R.drawable.story_haunted_60,
+        R.drawable.story_haunted_61, R.drawable.story_haunted_62, R.drawable.story_haunted_63, R.drawable.story_haunted_64,
+        R.drawable.story_haunted_65, R.drawable.story_haunted_66, R.drawable.story_haunted_67, R.drawable.story_haunted_68,
+        R.drawable.story_haunted_69, R.drawable.story_haunted_70, R.drawable.story_haunted_71, R.drawable.story_haunted_72,
+        R.drawable.story_haunted_73, R.drawable.story_haunted_74, R.drawable.story_haunted_75, R.drawable.story_haunted_76,
+        R.drawable.story_haunted_77, R.drawable.story_haunted_78, R.drawable.story_haunted_79, R.drawable.story_haunted_80,
+        R.drawable.story_haunted_81, R.drawable.story_haunted_82, R.drawable.story_haunted_83, R.drawable.story_haunted_84,
+        R.drawable.story_haunted_85, R.drawable.story_haunted_86, R.drawable.story_haunted_87, R.drawable.story_haunted_88,
+        R.drawable.story_haunted_89, R.drawable.story_haunted_90, R.drawable.story_haunted_91, R.drawable.story_haunted_92,
+        R.drawable.story_haunted_93, R.drawable.story_haunted_94, R.drawable.story_haunted_95, R.drawable.story_haunted_96,
+        R.drawable.story_haunted_97, R.drawable.story_haunted_98, R.drawable.story_haunted_99, R.drawable.story_haunted_100
+    )
+
+    private val ritualCovers = listOf(
+        R.drawable.story_ritual_01, R.drawable.story_ritual_02, R.drawable.story_ritual_03, R.drawable.story_ritual_04,
+        R.drawable.story_ritual_05, R.drawable.story_ritual_06, R.drawable.story_ritual_07, R.drawable.story_ritual_08,
+        R.drawable.story_ritual_09, R.drawable.story_ritual_10, R.drawable.story_ritual_11, R.drawable.story_ritual_12,
+        R.drawable.story_ritual_13, R.drawable.story_ritual_14, R.drawable.story_ritual_15, R.drawable.story_ritual_16,
+        R.drawable.story_ritual_17, R.drawable.story_ritual_18, R.drawable.story_ritual_19, R.drawable.story_ritual_20,
+        R.drawable.story_ritual_21, R.drawable.story_ritual_22, R.drawable.story_ritual_23, R.drawable.story_ritual_24,
+        R.drawable.story_ritual_25, R.drawable.story_ritual_26, R.drawable.story_ritual_27, R.drawable.story_ritual_28,
+        R.drawable.story_ritual_29, R.drawable.story_ritual_30, R.drawable.story_ritual_31, R.drawable.story_ritual_32,
+        R.drawable.story_ritual_33, R.drawable.story_ritual_34, R.drawable.story_ritual_35, R.drawable.story_ritual_36,
+        R.drawable.story_ritual_37, R.drawable.story_ritual_38, R.drawable.story_ritual_39, R.drawable.story_ritual_40,
+        R.drawable.story_ritual_41, R.drawable.story_ritual_42, R.drawable.story_ritual_43, R.drawable.story_ritual_44,
+        R.drawable.story_ritual_45, R.drawable.story_ritual_46, R.drawable.story_ritual_47, R.drawable.story_ritual_48,
+        R.drawable.story_ritual_49, R.drawable.story_ritual_50, R.drawable.story_ritual_51, R.drawable.story_ritual_52,
+        R.drawable.story_ritual_53, R.drawable.story_ritual_54, R.drawable.story_ritual_55, R.drawable.story_ritual_56,
+        R.drawable.story_ritual_57, R.drawable.story_ritual_58, R.drawable.story_ritual_59, R.drawable.story_ritual_60,
+        R.drawable.story_ritual_61, R.drawable.story_ritual_62, R.drawable.story_ritual_63, R.drawable.story_ritual_64,
+        R.drawable.story_ritual_65, R.drawable.story_ritual_66, R.drawable.story_ritual_67, R.drawable.story_ritual_68,
+        R.drawable.story_ritual_69, R.drawable.story_ritual_70, R.drawable.story_ritual_71, R.drawable.story_ritual_72,
+        R.drawable.story_ritual_73, R.drawable.story_ritual_74, R.drawable.story_ritual_75, R.drawable.story_ritual_76,
+        R.drawable.story_ritual_77, R.drawable.story_ritual_78, R.drawable.story_ritual_79, R.drawable.story_ritual_80,
+        R.drawable.story_ritual_81, R.drawable.story_ritual_82, R.drawable.story_ritual_83, R.drawable.story_ritual_84,
+        R.drawable.story_ritual_85, R.drawable.story_ritual_86, R.drawable.story_ritual_87, R.drawable.story_ritual_88,
+        R.drawable.story_ritual_89, R.drawable.story_ritual_90, R.drawable.story_ritual_91, R.drawable.story_ritual_92,
+        R.drawable.story_ritual_93, R.drawable.story_ritual_94, R.drawable.story_ritual_95, R.drawable.story_ritual_96,
+        R.drawable.story_ritual_97, R.drawable.story_ritual_98, R.drawable.story_ritual_99, R.drawable.story_ritual_100
+    )
+
+    private val dollCovers = listOf(
+        R.drawable.story_doll_01, R.drawable.story_doll_02, R.drawable.story_doll_03, R.drawable.story_doll_04,
+        R.drawable.story_doll_05, R.drawable.story_doll_06, R.drawable.story_doll_07, R.drawable.story_doll_08,
+        R.drawable.story_doll_09, R.drawable.story_doll_10, R.drawable.story_doll_11, R.drawable.story_doll_12,
+        R.drawable.story_doll_13, R.drawable.story_doll_14, R.drawable.story_doll_15, R.drawable.story_doll_16,
+        R.drawable.story_doll_17, R.drawable.story_doll_18, R.drawable.story_doll_19, R.drawable.story_doll_20,
+        R.drawable.story_doll_21, R.drawable.story_doll_22, R.drawable.story_doll_23, R.drawable.story_doll_24,
+        R.drawable.story_doll_25, R.drawable.story_doll_26, R.drawable.story_doll_27, R.drawable.story_doll_28,
+        R.drawable.story_doll_29, R.drawable.story_doll_30, R.drawable.story_doll_31, R.drawable.story_doll_32,
+        R.drawable.story_doll_33, R.drawable.story_doll_34, R.drawable.story_doll_35, R.drawable.story_doll_36,
+        R.drawable.story_doll_37, R.drawable.story_doll_38, R.drawable.story_doll_39, R.drawable.story_doll_40,
+        R.drawable.story_doll_41, R.drawable.story_doll_42, R.drawable.story_doll_43, R.drawable.story_doll_44,
+        R.drawable.story_doll_45, R.drawable.story_doll_46, R.drawable.story_doll_47, R.drawable.story_doll_48,
+        R.drawable.story_doll_49, R.drawable.story_doll_50, R.drawable.story_doll_51, R.drawable.story_doll_52,
+        R.drawable.story_doll_53, R.drawable.story_doll_54, R.drawable.story_doll_55, R.drawable.story_doll_56,
+        R.drawable.story_doll_57, R.drawable.story_doll_58, R.drawable.story_doll_59, R.drawable.story_doll_60,
+        R.drawable.story_doll_61, R.drawable.story_doll_62, R.drawable.story_doll_63, R.drawable.story_doll_64,
+        R.drawable.story_doll_65, R.drawable.story_doll_66, R.drawable.story_doll_67, R.drawable.story_doll_68,
+        R.drawable.story_doll_69, R.drawable.story_doll_70, R.drawable.story_doll_71, R.drawable.story_doll_72,
+        R.drawable.story_doll_73, R.drawable.story_doll_74, R.drawable.story_doll_75, R.drawable.story_doll_76,
+        R.drawable.story_doll_77, R.drawable.story_doll_78, R.drawable.story_doll_79, R.drawable.story_doll_80,
+        R.drawable.story_doll_81, R.drawable.story_doll_82, R.drawable.story_doll_83, R.drawable.story_doll_84,
+        R.drawable.story_doll_85, R.drawable.story_doll_86, R.drawable.story_doll_87, R.drawable.story_doll_88,
+        R.drawable.story_doll_89, R.drawable.story_doll_90, R.drawable.story_doll_91, R.drawable.story_doll_92,
+        R.drawable.story_doll_93, R.drawable.story_doll_94, R.drawable.story_doll_95, R.drawable.story_doll_96,
+        R.drawable.story_doll_97, R.drawable.story_doll_98, R.drawable.story_doll_99, R.drawable.story_doll_100
+    )
+
+    private val forestCovers = listOf(
+        R.drawable.story_forest_01, R.drawable.story_forest_02, R.drawable.story_forest_03, R.drawable.story_forest_04,
+        R.drawable.story_forest_05, R.drawable.story_forest_06, R.drawable.story_forest_07, R.drawable.story_forest_08,
+        R.drawable.story_forest_09, R.drawable.story_forest_10, R.drawable.story_forest_11, R.drawable.story_forest_12,
+        R.drawable.story_forest_13, R.drawable.story_forest_14, R.drawable.story_forest_15, R.drawable.story_forest_16,
+        R.drawable.story_forest_17, R.drawable.story_forest_18, R.drawable.story_forest_19, R.drawable.story_forest_20,
+        R.drawable.story_forest_21, R.drawable.story_forest_22, R.drawable.story_forest_23, R.drawable.story_forest_24,
+        R.drawable.story_forest_25, R.drawable.story_forest_26, R.drawable.story_forest_27, R.drawable.story_forest_28,
+        R.drawable.story_forest_29, R.drawable.story_forest_30, R.drawable.story_forest_31, R.drawable.story_forest_32,
+        R.drawable.story_forest_33, R.drawable.story_forest_34, R.drawable.story_forest_35, R.drawable.story_forest_36,
+        R.drawable.story_forest_37, R.drawable.story_forest_38, R.drawable.story_forest_39, R.drawable.story_forest_40,
+        R.drawable.story_forest_41, R.drawable.story_forest_42, R.drawable.story_forest_43, R.drawable.story_forest_44,
+        R.drawable.story_forest_45, R.drawable.story_forest_46, R.drawable.story_forest_47, R.drawable.story_forest_48,
+        R.drawable.story_forest_49, R.drawable.story_forest_50, R.drawable.story_forest_51, R.drawable.story_forest_52,
+        R.drawable.story_forest_53, R.drawable.story_forest_54, R.drawable.story_forest_55, R.drawable.story_forest_56,
+        R.drawable.story_forest_57, R.drawable.story_forest_58, R.drawable.story_forest_59, R.drawable.story_forest_60,
+        R.drawable.story_forest_61, R.drawable.story_forest_62, R.drawable.story_forest_63, R.drawable.story_forest_64,
+        R.drawable.story_forest_65, R.drawable.story_forest_66, R.drawable.story_forest_67, R.drawable.story_forest_68,
+        R.drawable.story_forest_69, R.drawable.story_forest_70, R.drawable.story_forest_71, R.drawable.story_forest_72,
+        R.drawable.story_forest_73, R.drawable.story_forest_74, R.drawable.story_forest_75, R.drawable.story_forest_76,
+        R.drawable.story_forest_77, R.drawable.story_forest_78, R.drawable.story_forest_79, R.drawable.story_forest_80,
+        R.drawable.story_forest_81, R.drawable.story_forest_82, R.drawable.story_forest_83, R.drawable.story_forest_84,
+        R.drawable.story_forest_85, R.drawable.story_forest_86, R.drawable.story_forest_87, R.drawable.story_forest_88,
+        R.drawable.story_forest_89, R.drawable.story_forest_90, R.drawable.story_forest_91, R.drawable.story_forest_92,
+        R.drawable.story_forest_93, R.drawable.story_forest_94, R.drawable.story_forest_95, R.drawable.story_forest_96,
+        R.drawable.story_forest_97, R.drawable.story_forest_98, R.drawable.story_forest_99, R.drawable.story_forest_100
+    )
+
+    private val creatureCovers = listOf(
+        R.drawable.story_creature_01, R.drawable.story_creature_02, R.drawable.story_creature_03, R.drawable.story_creature_04,
+        R.drawable.story_creature_05, R.drawable.story_creature_06, R.drawable.story_creature_07, R.drawable.story_creature_08,
+        R.drawable.story_creature_09, R.drawable.story_creature_10, R.drawable.story_creature_11, R.drawable.story_creature_12,
+        R.drawable.story_creature_13, R.drawable.story_creature_14, R.drawable.story_creature_15, R.drawable.story_creature_16,
+        R.drawable.story_creature_17, R.drawable.story_creature_18, R.drawable.story_creature_19, R.drawable.story_creature_20,
+        R.drawable.story_creature_21, R.drawable.story_creature_22, R.drawable.story_creature_23, R.drawable.story_creature_24,
+        R.drawable.story_creature_25, R.drawable.story_creature_26, R.drawable.story_creature_27, R.drawable.story_creature_28,
+        R.drawable.story_creature_29, R.drawable.story_creature_30, R.drawable.story_creature_31, R.drawable.story_creature_32,
+        R.drawable.story_creature_33, R.drawable.story_creature_34, R.drawable.story_creature_35, R.drawable.story_creature_36,
+        R.drawable.story_creature_37, R.drawable.story_creature_38, R.drawable.story_creature_39, R.drawable.story_creature_40,
+        R.drawable.story_creature_41, R.drawable.story_creature_42, R.drawable.story_creature_43, R.drawable.story_creature_44,
+        R.drawable.story_creature_45, R.drawable.story_creature_46, R.drawable.story_creature_47, R.drawable.story_creature_48,
+        R.drawable.story_creature_49, R.drawable.story_creature_50, R.drawable.story_creature_51, R.drawable.story_creature_52,
+        R.drawable.story_creature_53, R.drawable.story_creature_54, R.drawable.story_creature_55, R.drawable.story_creature_56,
+        R.drawable.story_creature_57, R.drawable.story_creature_58, R.drawable.story_creature_59, R.drawable.story_creature_60,
+        R.drawable.story_creature_61, R.drawable.story_creature_62, R.drawable.story_creature_63, R.drawable.story_creature_64,
+        R.drawable.story_creature_65, R.drawable.story_creature_66, R.drawable.story_creature_67, R.drawable.story_creature_68,
+        R.drawable.story_creature_69, R.drawable.story_creature_70, R.drawable.story_creature_71, R.drawable.story_creature_72,
+        R.drawable.story_creature_73, R.drawable.story_creature_74, R.drawable.story_creature_75, R.drawable.story_creature_76,
+        R.drawable.story_creature_77, R.drawable.story_creature_78, R.drawable.story_creature_79, R.drawable.story_creature_80,
+        R.drawable.story_creature_81, R.drawable.story_creature_82, R.drawable.story_creature_83, R.drawable.story_creature_84,
+        R.drawable.story_creature_85, R.drawable.story_creature_86, R.drawable.story_creature_87, R.drawable.story_creature_88,
+        R.drawable.story_creature_89, R.drawable.story_creature_90, R.drawable.story_creature_91, R.drawable.story_creature_92,
+        R.drawable.story_creature_93, R.drawable.story_creature_94, R.drawable.story_creature_95, R.drawable.story_creature_96,
+        R.drawable.story_creature_97, R.drawable.story_creature_98, R.drawable.story_creature_99, R.drawable.story_creature_100
+    )
+
+    private val digitalCovers = listOf(
+        R.drawable.story_digital_01, R.drawable.story_digital_02, R.drawable.story_digital_03, R.drawable.story_digital_04,
+        R.drawable.story_digital_05, R.drawable.story_digital_06, R.drawable.story_digital_07, R.drawable.story_digital_08,
+        R.drawable.story_digital_09, R.drawable.story_digital_10, R.drawable.story_digital_11, R.drawable.story_digital_12,
+        R.drawable.story_digital_13, R.drawable.story_digital_14, R.drawable.story_digital_15, R.drawable.story_digital_16,
+        R.drawable.story_digital_17, R.drawable.story_digital_18, R.drawable.story_digital_19, R.drawable.story_digital_20,
+        R.drawable.story_digital_21, R.drawable.story_digital_22, R.drawable.story_digital_23, R.drawable.story_digital_24,
+        R.drawable.story_digital_25, R.drawable.story_digital_26, R.drawable.story_digital_27, R.drawable.story_digital_28,
+        R.drawable.story_digital_29, R.drawable.story_digital_30, R.drawable.story_digital_31, R.drawable.story_digital_32,
+        R.drawable.story_digital_33, R.drawable.story_digital_34, R.drawable.story_digital_35, R.drawable.story_digital_36,
+        R.drawable.story_digital_37, R.drawable.story_digital_38, R.drawable.story_digital_39, R.drawable.story_digital_40,
+        R.drawable.story_digital_41, R.drawable.story_digital_42, R.drawable.story_digital_43, R.drawable.story_digital_44,
+        R.drawable.story_digital_45, R.drawable.story_digital_46, R.drawable.story_digital_47, R.drawable.story_digital_48,
+        R.drawable.story_digital_49, R.drawable.story_digital_50, R.drawable.story_digital_51, R.drawable.story_digital_52,
+        R.drawable.story_digital_53, R.drawable.story_digital_54, R.drawable.story_digital_55, R.drawable.story_digital_56,
+        R.drawable.story_digital_57, R.drawable.story_digital_58, R.drawable.story_digital_59, R.drawable.story_digital_60,
+        R.drawable.story_digital_61, R.drawable.story_digital_62, R.drawable.story_digital_63, R.drawable.story_digital_64,
+        R.drawable.story_digital_65, R.drawable.story_digital_66, R.drawable.story_digital_67, R.drawable.story_digital_68,
+        R.drawable.story_digital_69, R.drawable.story_digital_70, R.drawable.story_digital_71, R.drawable.story_digital_72,
+        R.drawable.story_digital_73, R.drawable.story_digital_74, R.drawable.story_digital_75, R.drawable.story_digital_76,
+        R.drawable.story_digital_77, R.drawable.story_digital_78, R.drawable.story_digital_79, R.drawable.story_digital_80,
+        R.drawable.story_digital_81, R.drawable.story_digital_82, R.drawable.story_digital_83, R.drawable.story_digital_84,
+        R.drawable.story_digital_85, R.drawable.story_digital_86, R.drawable.story_digital_87, R.drawable.story_digital_88,
+        R.drawable.story_digital_89, R.drawable.story_digital_90, R.drawable.story_digital_91, R.drawable.story_digital_92,
+        R.drawable.story_digital_93, R.drawable.story_digital_94, R.drawable.story_digital_95, R.drawable.story_digital_96,
+        R.drawable.story_digital_97, R.drawable.story_digital_98, R.drawable.story_digital_99, R.drawable.story_digital_100
+    )
+
+    private val dreamCovers = listOf(
+        R.drawable.story_dream_01, R.drawable.story_dream_02, R.drawable.story_dream_03, R.drawable.story_dream_04,
+        R.drawable.story_dream_05, R.drawable.story_dream_06, R.drawable.story_dream_07, R.drawable.story_dream_08,
+        R.drawable.story_dream_09, R.drawable.story_dream_10, R.drawable.story_dream_11, R.drawable.story_dream_12,
+        R.drawable.story_dream_13, R.drawable.story_dream_14, R.drawable.story_dream_15, R.drawable.story_dream_16,
+        R.drawable.story_dream_17, R.drawable.story_dream_18, R.drawable.story_dream_19, R.drawable.story_dream_20,
+        R.drawable.story_dream_21, R.drawable.story_dream_22, R.drawable.story_dream_23, R.drawable.story_dream_24,
+        R.drawable.story_dream_25, R.drawable.story_dream_26, R.drawable.story_dream_27, R.drawable.story_dream_28,
+        R.drawable.story_dream_29, R.drawable.story_dream_30, R.drawable.story_dream_31, R.drawable.story_dream_32,
+        R.drawable.story_dream_33, R.drawable.story_dream_34, R.drawable.story_dream_35, R.drawable.story_dream_36,
+        R.drawable.story_dream_37, R.drawable.story_dream_38, R.drawable.story_dream_39, R.drawable.story_dream_40,
+        R.drawable.story_dream_41, R.drawable.story_dream_42, R.drawable.story_dream_43, R.drawable.story_dream_44,
+        R.drawable.story_dream_45, R.drawable.story_dream_46, R.drawable.story_dream_47, R.drawable.story_dream_48,
+        R.drawable.story_dream_49, R.drawable.story_dream_50, R.drawable.story_dream_51, R.drawable.story_dream_52,
+        R.drawable.story_dream_53, R.drawable.story_dream_54, R.drawable.story_dream_55, R.drawable.story_dream_56,
+        R.drawable.story_dream_57, R.drawable.story_dream_58, R.drawable.story_dream_59, R.drawable.story_dream_60,
+        R.drawable.story_dream_61, R.drawable.story_dream_62, R.drawable.story_dream_63, R.drawable.story_dream_64,
+        R.drawable.story_dream_65, R.drawable.story_dream_66, R.drawable.story_dream_67, R.drawable.story_dream_68,
+        R.drawable.story_dream_69, R.drawable.story_dream_70, R.drawable.story_dream_71, R.drawable.story_dream_72,
+        R.drawable.story_dream_73, R.drawable.story_dream_74, R.drawable.story_dream_75, R.drawable.story_dream_76,
+        R.drawable.story_dream_77, R.drawable.story_dream_78, R.drawable.story_dream_79, R.drawable.story_dream_80,
+        R.drawable.story_dream_81, R.drawable.story_dream_82, R.drawable.story_dream_83, R.drawable.story_dream_84,
+        R.drawable.story_dream_85, R.drawable.story_dream_86, R.drawable.story_dream_87, R.drawable.story_dream_88,
+        R.drawable.story_dream_89, R.drawable.story_dream_90, R.drawable.story_dream_91, R.drawable.story_dream_92,
+        R.drawable.story_dream_93, R.drawable.story_dream_94, R.drawable.story_dream_95, R.drawable.story_dream_96,
+        R.drawable.story_dream_97, R.drawable.story_dream_98, R.drawable.story_dream_99, R.drawable.story_dream_100
+    )
+
+    private val byCat: Map<String, List<Int>> = mapOf(
+        "crime" to crimeCovers,
+        "ghost" to ghostCovers,
+        "folk" to folkCovers,
+        "haunted" to hauntedCovers,
+        "ritual" to ritualCovers,
+        "doll" to dollCovers,
+        "forest" to forestCovers,
+        "creature" to creatureCovers,
+        "digital" to digitalCovers,
+        "dream" to dreamCovers,
+    )
+
+    private val fallback: Int = R.drawable.cat_crime
+
+    fun imageFor(id: String): Int {
+        val parts = id.split('_')
+        if (parts.size < 3) return fallback
+        val list = byCat[parts[1]] ?: return fallback
+        val num = (parts[2].toIntOrNull() ?: 1).coerceIn(1, list.size)
+        return list[num - 1]
+    }
+}
